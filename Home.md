@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 #Welcome to the GRIME Lab wiki!
 
-![](https://github.com/JohnStranzl/GRIME-Lab/blob/c7159a5ffc192cdc1c5c23b34a8d487b943576d5/graphics/GRIME-AI%20Logo.png)
+    <p align="center">
+      <img src="graphics/GRIME-AI Logo.png" alt="GRIME AI Logo">
+    </p>
 
 <html lang="en">
 <head>
