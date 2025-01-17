@@ -3,7 +3,8 @@
 
 #Welcome to the GRIME Lab wiki!
 
-<div class="toc"> <p align="center"> <img src="[graphics/GRIME-AI Logo.png](https://github.com/JohnStranzl/GRIME-Lab/blob/c7159a5ffc192cdc1c5c23b34a8d487b943576d5/graphics/GRIME-AI%20Logo.png)" alt="GRIME AI Logo"></p>
+<div class="toc">
+<p align="center"><img src="[graphics/GRIME-AI Logo.png](https://github.com/JohnStranzl/GRIME-Lab/blob/c7159a5ffc192cdc1c5c23b34a8d487b943576d5/graphics/GRIME-AI%20Logo.png)" alt="GRIME AI Logo"></p>
 
 <h2>Table of Contents</h2>
 <ul>
