@@ -20,12 +20,6 @@
 <div class="content">
     <h2 id="section1">Overview</h2>
     <p>GRIME-AI is an open-source software package developed to support ecohydrological research and education. The software leverages ground-based time-lapse imagery to provide scientists and researchers with efficient workflows for data retrieval, preparation, exploration, and model building. </p>
-
-    <h2 id="section2">Section 2</h2>
-    <p>This is the content of section 2.</p>
-
-    <h2 id="section3">Section 3</h2>
-    <p>This is the content of section 3.</p>
 </div>
 
 </body>
