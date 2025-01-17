@@ -8,9 +8,11 @@
 
 <h2>Table of Contents</h2>
 <ul>
-<li><a href="#section1">Section 1</a></li>
-<li><a href="#section2">Section 2</a></li>
-<li><a href="#section3">Section 3</a></li>
+<li><a href="#section1">Data Retrieval</a></li>
+<li><a href="#section2">Data Preparation</a></li>
+<li><a href="#section3">Data Exploration</a></li>
+<li><a href="#section3">Model Building</a></li>
+<li><a href="#section3">Model Deployment</a></li>
 </ul>
 
 </div>
