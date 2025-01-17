@@ -4,7 +4,7 @@
 #Welcome to the GRIME Lab wiki!
 
 <div class="toc">
-![GRIME-AI Logo](https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png)
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png]]
 
 <h2>Table of Contents</h2>
 <ul>
