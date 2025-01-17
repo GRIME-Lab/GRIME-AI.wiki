@@ -32,9 +32,10 @@
     </style>
 </head>
 
-<body>
 #Welcome to the GRIME Lab wiki!
 <img src="graphics/GRIME-AI Logo.png" alt="GRIME AI Logo">
+
+<body>
 
 <div class="toc">
     <h2>Table of Contents</h2>
