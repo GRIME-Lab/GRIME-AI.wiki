@@ -1,11 +1,8 @@
 <!DOCTYPE html>
 #Welcome to the GRIME Lab wiki!
 
-    <p align="center">
-      <img src="graphics/GRIME-AI Logo.png" alt="GRIME AI Logo">
-    </p>
-
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -37,6 +34,10 @@
     </style>
 </head>
 <body>
+    <p align="center">
+      <img src="graphics/GRIME-AI Logo.png" alt="GRIME AI Logo">
+    </p>
+
 
 <div class="toc">
     <h2>Table of Contents</h2>
