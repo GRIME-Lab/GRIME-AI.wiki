@@ -20,6 +20,8 @@
 <div class="content">
     <h2 id="section1">Overview</h2>
     <p>GRIME-AI is an open-source software package developed to support ecohydrological research and education. The software leverages ground-based time-lapse imagery to provide scientists and researchers with efficient workflows for data retrieval, preparation, exploration, and model building. </p>
+    <h2 id="section2">Background</h2>
+    <p>GRIME-AI is the result of a collaboration with the University of Nebraska-Lincoln (UNL), University of Nebraska at Kearney (UNK), and the United States Geological Survey (USGS). It was started as the PhD project of John Stranzl. The development team includes specialists in hydrology, computer science, and communications.</p>
 </div>
 
 </body>
