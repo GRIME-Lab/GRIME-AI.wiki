@@ -3,17 +3,8 @@
 
 #Welcome to the GRIME Lab wiki!
 
-<img src='https://github.com/JohnStranzl/GRIME-Lab/tree/c7159a5ffc192cdc1c5c23b34a8d487b943576d5/graphics' alt="GRIME AI Logo">
+<div class="toc"> <p align="center"> <img src="graphics/GRIME-AI Logo.png" alt="GRIME AI Logo"> </p> <h2>Table of Contents</h2> <ul> <li><a href="#section1">Section 1</a></li> <li><a href="#section2">Section 2</a></li> <li><a href="#section3">Section 3</a></li> </ul>
 
-<body>
-
-<div class="toc">
-    <h2>Table of Contents</h2>
-    <ul>
-        <li><a href="#section1">Section 1</a></li>
-        <li><a href="#section2">Section 2</a></li>
-        <li><a href="#section3">Section 3</a></li>
-    </ul>
 </div>
 
 <div class="content">
