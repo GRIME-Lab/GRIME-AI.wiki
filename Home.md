@@ -36,10 +36,6 @@
 #Welcome to the GRIME Lab wiki!
 
 <div class="toc">
-    <p align="center">
-      <img src="graphics/GRIME-AI Logo.png" alt="GRIME AI Logo">
-    </p>
-
     <h2>Table of Contents</h2>
     <ul>
         <li><a href="#section1">Section 1</a></li>
