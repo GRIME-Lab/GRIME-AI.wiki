@@ -33,7 +33,8 @@
 </head>
 
 #Welcome to the GRIME Lab wiki!
-<img src="graphics/GRIME-AI Logo.png" alt="GRIME AI Logo">
+
+<img src='https://github.com/JohnStranzl/GRIME-Lab/tree/c7159a5ffc192cdc1c5c23b34a8d487b943576d5/graphics' alt="GRIME AI Logo">
 
 <body>
 
