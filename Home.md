@@ -1,6 +1,4 @@
 <!DOCTYPE html>
-#Welcome to the GRIME Lab wiki!
-
 <html lang="en">
 
 <head>
@@ -34,6 +32,8 @@
     </style>
 </head>
 <body>
+
+#Welcome to the GRIME Lab wiki!
 
 <div class="toc">
     <p align="center">
