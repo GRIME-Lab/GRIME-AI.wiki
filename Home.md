@@ -34,12 +34,12 @@
     </style>
 </head>
 <body>
+
+<div class="toc">
     <p align="center">
       <img src="graphics/GRIME-AI Logo.png" alt="GRIME AI Logo">
     </p>
 
-
-<div class="toc">
     <h2>Table of Contents</h2>
     <ul>
         <li><a href="#section1">Section 1</a></li>
