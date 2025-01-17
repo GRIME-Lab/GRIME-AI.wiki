@@ -1,5 +1,5 @@
 <h2>Data Preparation Index</h2>
-<p>Below are the tools associated with data preparation in GRIME-AI.</p>
+<p><em>Below are the tools associated with data preparation in GRIME-AI:</em></p>
 <ul>
 <li><a href="#Data Retrieval">Image Slice</a></li>
 <li><a href="#section2">Image Triage</a></li>
