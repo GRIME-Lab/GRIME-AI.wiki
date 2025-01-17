@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<h2>Welcome to the GRIME Lab Wiki!</h2>
+<h2>Welcome to the GRIME Lab wiki!</h2>
 
 <div class="toc">
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png]]
