@@ -1,1 +1,20 @@
-<p>Testing</p>
+<h2>Data Exploration Index</h2>
+<p><em>Below are the tools associated with data exploration in GRIME-AI:</em></p>
+<ul>
+<li><a href="#Data Retrieval">Feature Extraction</a></li>
+<li><a href="#section2">Mask Generation</a></li>
+<li><a href="#section3">Edge Detection</a></li>
+<li><a href="#section3">Water Level</a></li>
+</ul>
+
+<h2>Feature Extraction</h2>
+<p>Lorem ipsum dolar so mit.</p>
+
+<h2>Mask Generation</h2>
+<p>Lorem ipsum dolar so mit.</p>
+
+<h2>Edge Detection</h2>
+<p>Lorem ipsum dolar so mit.</p>
+
+<h2>Water Level</h2>
+<p>Lorem ipsum dolar so mit.</p>
