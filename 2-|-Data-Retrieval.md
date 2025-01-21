@@ -6,7 +6,7 @@
 <li><a href="#section3">Local Files</a></li>
 </ul>
 
-# 1.1 [Header](#1.1)   
+[Header](#1.1)   
 
 ...some text...
 
