@@ -2,9 +2,10 @@
 <html lang="en">
 
 <h2>Welcome to the GRIME Lab wiki!</h2>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png]]
+
 
 <div class="toc">
-[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png]]
 
 <h2>Table of Contents</h2>
 <ul>
