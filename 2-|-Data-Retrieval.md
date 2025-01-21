@@ -1,7 +1,7 @@
 <h2>Data Retrieval Index</h2>
 <p><em>Below are the tools associated with data retrieval in GRIME-AI:</em></p>
 <ul>
-<li><a href="#2.1">NEON Downloader</a></li>
+<li><a href="#2.1">USGS Downloader</a></li>
 <li><a href="#section2">NEON Downloader</a></li>
 <li><a href="#section3">Local Files</a></li>
 </ul>
