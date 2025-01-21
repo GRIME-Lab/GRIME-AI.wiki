@@ -9,12 +9,12 @@
 
 <h2>Table of Contents</h2>
 <ul>
-<li><a href="#Home">Home</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%7C-Home">Home</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%7C-Data-Retrieval">Data Retrieval</a></li>
-<li><a href="#section2">Data Preparation</a></li>
-<li><a href="#section3">Data Exploration</a></li>
-<li><a href="#section3">Model Building</a></li>
-<li><a href="#section3">Model Deployment</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%7C-Data-Preparation">Data Preparation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%7C-Data-Exploration">Data Exploration</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%7C-Model-Building">Model Building</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%7C-Model-Deployment">Model Deployment</a></li>
 </ul>
 
 </div>
