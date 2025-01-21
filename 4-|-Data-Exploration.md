@@ -18,3 +18,5 @@
 
 <h2>Water Level</h2>
 <p>Lorem ipsum dolar so mit.</p>
+
+<br><p><a href="#start-of-content">Back to Top</a></p>
