@@ -11,8 +11,9 @@
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png]]
 
 <h2>NEON Downloader</h2>
-<p>The NEON Downloader tab allows you to select a site for image and data product extraction from hundreds of other sites, including the Phenocam network.</p>
+<p>The NEON Downloader tab allows you to select a site for image and data product extraction from other sites, including the Phenocam network.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png]]
 
 <h2>Local Files</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>Certain features of GRIME-AI allow the user to upload their own images for data analysis- like the Data Exploration tool, which will be further explained later in this document.</p><br>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png]]
