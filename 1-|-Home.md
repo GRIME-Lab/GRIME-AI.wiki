@@ -26,5 +26,7 @@
     <p>GRIME-AI is an open-source software package developed to support ecohydrological research and education. The software leverages ground-based time-lapse imagery to provide scientists and researchers with efficient workflows for data retrieval, preparation, exploration, and model building. </p>
 </div>
 
+<br><p><a href="#start-of-content">Back to Top</a></p>
+
 </body>
 </html>
