@@ -10,8 +10,8 @@
 <p>The tools in this section are all found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png]]
 
-<h2>Image Slice</h2>
-<p>The Image Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
+<h2>Composite Slice</h2>
+<p>The Composite Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
 
 <h2>Image Triage</h2>
 <p>Image Triage allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
