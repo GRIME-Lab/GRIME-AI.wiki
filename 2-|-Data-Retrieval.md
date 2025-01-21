@@ -7,7 +7,10 @@
 </ul>
 
 <h2>USGS Downloader</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>The USGS Downloader tab allows you to select a site for image and data extraction from hundreds of sites on the USGS HIVIS network.</p><br>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png]]
+
+
 
 <h2>NEON Downloader</h2>
 <p>Lorem ipsum dolar so mit.</p>
