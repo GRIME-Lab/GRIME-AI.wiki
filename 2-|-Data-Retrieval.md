@@ -18,4 +18,4 @@
 <p>Certain features of GRIME-AI allow the user to upload their own images for data analysis- like the Data Exploration tool, which will be further explained later in this document.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png]]
 
-<p><a href="#start-of-content">Back to Top</a></p>
+<br><p><a href="#start-of-content">Back to Top</a></p>
