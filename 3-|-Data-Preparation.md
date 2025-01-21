@@ -7,7 +7,7 @@
 <li><a href="#section3">Image Sets</a></li>
 </ul>
 
-<p>The tools in this section are all found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
+<p>A number of tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png]]
 
 <h2>Composite Slice</h2>
