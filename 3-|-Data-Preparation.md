@@ -29,4 +29,5 @@
 <p>Similar to Image Triage, Image Alignment helps with preparing images for analysis. Image Alignment can help normalize images that are skewed, and make them consistent with one another.</p>
 
 <h2>Image Sets</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>After clicking Fetch Image List, a user should see the window below.</p>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png]]
