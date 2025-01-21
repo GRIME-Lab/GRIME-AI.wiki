@@ -8,7 +8,7 @@
 </ul>
 
 <h2>Feature Extraction</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>Feature Extraction is a tool for extracting visual information like color, </p>
 
 <h2>Mask Generation</h2>
 <p>Lorem ipsum dolar so mit.</p>
