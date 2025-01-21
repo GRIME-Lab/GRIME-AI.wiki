@@ -8,13 +8,13 @@
 </ul>
 
 <h2>Image Slice</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>The Image Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
 
 <h2>Image Triage</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>Image Triage allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
 
 <h2>Image Alignment</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>Similar to Image Triage, Image Alignment helps with preparing images for analysis. Image Alignment can help normalize images that are skewed, and make them consistent with one another.</p>
 
 <h2>Image Sets</h2>
 <p>Lorem ipsum dolar so mit.</p>
