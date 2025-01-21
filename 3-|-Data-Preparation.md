@@ -7,6 +7,9 @@
 <li><a href="#section3">Image Sets</a></li>
 </ul>
 
+<p>The tools in this section are all found in the Data Exploration window, which can be accessed through the navigation bar.</p>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png]]
+
 <h2>Image Slice</h2>
 <p>The Image Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
 
