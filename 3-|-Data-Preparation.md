@@ -31,3 +31,5 @@
 <h2>Image Sets</h2>
 <p>After clicking Fetch Image List, a user should see the window below.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png]]
+
+<br><p><a href="#start-of-content">Back to Top</a></p>
