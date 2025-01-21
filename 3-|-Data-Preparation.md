@@ -12,6 +12,7 @@
 
 <h2>Composite Slice</h2>
 <p>The Composite Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Composite-Slice-Ex1.png]]
 
 <h2>Image Triage</h2>
 <p>Image Triage allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
