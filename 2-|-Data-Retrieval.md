@@ -1,12 +1,12 @@
 <h2>Data Retrieval Index</h2>
 <p><em>Below are the tools associated with data retrieval in GRIME-AI:</em></p>
 <ul>
-<li></li>
+<li><a href="#2.1">NEON Downloader</a></li>
 <li><a href="#section2">NEON Downloader</a></li>
 <li><a href="#section3">Local Files</a></li>
 </ul>
 
-<h2 id="2.1">USGS Downloader</h2>
+<h2>USGS Downloader</h2><a id='2.1'></a>
 <p>The USGS Downloader tab allows you to select a site for image and data product extraction from hundreds of sites on the USGS HIVIS network.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png]]
 
