@@ -6,7 +6,7 @@
 <li><a href="#section3">Local Files</a></li>
 </ul>
 
-## [USGS Downloader]
+## USGS Downloader
 <p>The USGS Downloader tab allows you to select a site for image and data product extraction from hundreds of sites on the USGS HIVIS network.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png]]
 
