@@ -7,13 +7,12 @@
 </ul>
 
 <h2>USGS Downloader</h2>
-<p>The USGS Downloader tab allows you to select a site for image and data extraction from hundreds of sites on the USGS HIVIS network.</p><br>
+<p>The USGS Downloader tab allows you to select a site for image and data product extraction from hundreds of sites on the USGS HIVIS network.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png]]
 
-
-
 <h2>NEON Downloader</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>The NEON Downloader tab allows you to select a site for image and data product extraction from hundreds of other sites, including the Phenocam network.</p>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png]]
 
 <h2>Local Files</h2>
 <p>Lorem ipsum dolar so mit.</p>
