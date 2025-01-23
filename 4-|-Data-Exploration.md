@@ -22,6 +22,6 @@
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Edge-Detection-Methods-Ex.PNG]]
 
 <h2>Water Level</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>Feature coming soon.</p>
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
