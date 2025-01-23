@@ -19,6 +19,9 @@
 <p>After selecting a site to extract images from using either the NEON or USGS sites list, go to to the corresponding Download Manager.</p>
 <p>Below is an example of the NEON Download Manager.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG]]
+<p></p>
+[[https://github.com/user-attachments/assets/895ff440-5331-462c-9eda-1568e2242695]]
+
 
 <a id='2.4'></a><h2>Local Files</h2>
 <p>Certain features of GRIME-AI allow the user to upload their own images for data analysis- like the Data Exploration tool, which will be further explained later in this document.</p><br>
