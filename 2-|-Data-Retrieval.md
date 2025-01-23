@@ -20,7 +20,7 @@
 <p>Below is an example of the NEON Download Manager.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG]]
 <p></p>
-[[https://github.com/user-attachments/assets/895ff440-5331-462c-9eda-1568e2242695]]
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG]]
 
 
 <a id='2.4'></a><h2>Local Files</h2>
