@@ -11,7 +11,7 @@
 <p>Feature Extraction is a tool for extracting visual information like color, </p>
 
 <h2>Mask Generation</h2>
-<p>Lorem ipsum dolar so mit.</p>
+<p>Mask generation allows a user to generate COCO format binary masks, which is used in machine learning applications.</p>
 
 <h2>Edge Detection</h2>
 <p>Lorem ipsum dolar so mit.</p>
