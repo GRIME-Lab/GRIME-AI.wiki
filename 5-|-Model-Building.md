@@ -7,6 +7,7 @@
 
 <a id="5.1"></a><h2>Extract Masks</h2>
 <p>Lorem ipsum dolar so mit.</p>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Utilities-Ex.PNG]]
 
 <a id="5.2"></a><h2>Mask Editor</h2>
 <p>Lorem ipsum dolar so mit.</p>
