@@ -13,7 +13,6 @@
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG]]
 
 <a id="4.2"></a><h2>Mask Generation</h2>
-<p>Mask generation allows a user to generate COCO format binary masks, which is used in machine learning applications.</p>
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Editor-Tab.png]]
 
