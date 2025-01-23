@@ -3,7 +3,8 @@
 <ul>
 <li><a href="#2.1">USGS Downloader</a></li>
 <li><a href="#2.2">NEON Downloader</a></li>
-<li><a href="#2.3">Local Files</a></li>
+<li><a href="#2.3">How to use Downloaders</a></li>
+<li><a href="#2.4">Local Files</a></li>
 </ul>
 
 <a id='2.1'></a><h2>USGS Downloader</h2>
@@ -14,7 +15,12 @@
 <p>The NEON Downloader tab allows you to select a site for image and data product extraction from other sites, including the Phenocam network.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png]]
 
-<a id='2.3'></a><h2>Local Files</h2>
+<a id='2.3'></a><h2>How to use Downloaders</h2>
+<p>After selecting a site to extract images from using either the NEON or USGS sites list, go to to the corresponding Download Manager.</p>
+<p>Below is an example of the NEON Download Manager.</p>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG]]
+
+<a id='2.4'></a><h2>Local Files</h2>
 <p>Certain features of GRIME-AI allow the user to upload their own images for data analysis- like the Data Exploration tool, which will be further explained later in this document.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png]]
 
