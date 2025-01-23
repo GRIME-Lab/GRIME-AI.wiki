@@ -8,7 +8,9 @@
 </ul>
 
 <h2>Feature Extraction</h2>
-<p>Feature Extraction is a tool for extracting visual information like color, </p>
+<p>Feature Extraction is a tool for extracting visual information like color, intensity, and texture from a region of interest in an image.</p>
+<p>After clicking the Color Segmentation button on the navigation bar, the below window should popup.</p>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG]]
 
 <h2>Mask Generation</h2>
 <p>Mask generation allows a user to generate COCO format binary masks, which is used in machine learning applications.</p>
