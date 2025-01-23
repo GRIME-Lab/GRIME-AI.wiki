@@ -1,12 +1,12 @@
 <h2>Data Retrieval Index</h2>
 <p><em>Below are the tools associated with model building in GRIME-AI:</em></p>
 <ul>
-<li><a href="#Data Retrieval">Extract Masks</a></li>
-<li><a href="#section2">Mask Editor</a></li>
+<li><a href="#5.1">Extract Masks</a></li>
+<li><a href="#5.2">Mask Editor</a></li>
 </ul>
 
-<h2>Extract Masks</h2>
+<a id="5.1"></a><h2>Extract Masks</h2>
 <p>Lorem ipsum dolar so mit.</p>
 
-<h2>Mask Editor</h2>
+<a id="5.2"></a><h2>Mask Editor</h2>
 <p>Lorem ipsum dolar so mit.</p>
