@@ -19,7 +19,8 @@
 <p>After selecting a site to extract images from using either the NEON or USGS sites list, go to to the corresponding Download Manager.</p>
 <p>Below is an example of the NEON Download Manager.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG]]
-<p></p>
+
+<p>Before downloading images, a time frame must be selected. A start and end date can be selected from the corresponding dropdowns, as seen in the image below. A start and end time for each day can also be selected. Leaving the start and end time at 0 pulls all images from each day.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG]]
 
 
