@@ -22,6 +22,7 @@
 
 <p>Before downloading images, a time frame must be selected. A start and end date can be selected from the corresponding dropdowns, as seen in the image below. A start and end time for each day can also be selected. Leaving the start and end time at 0 pulls all images from each day.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG]]
+<p>To download the images, choose a file path using the Browse button, and then click Download.</p>
 
 
 <a id='2.4'></a><h2>Local Files</h2>
