@@ -10,7 +10,7 @@
 <a id="4.1"></a><h2>Feature Extraction</h2>
 <p>Feature Extraction is a tool for extracting visual information like color, intensity, and texture from a region of interest in an image.</p>
 <p>After clicking the Color Segmentation button on the navigation bar, the below window should popup.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG" width="50%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG" width="30%">
 
 <a id="4.2"></a><h2>Mask Generation</h2>
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
