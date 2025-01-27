@@ -9,8 +9,7 @@
 </ul>
 
 <p>A number of tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="200px">
-[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png]]
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="600px">
 
 <a id="3.0"></a><h2>Create GIF</h2>
 <p>The Create GIF button makes a GIF using the folder that's selected under the Images Folder path.</p>
