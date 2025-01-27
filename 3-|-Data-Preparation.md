@@ -1,6 +1,7 @@
 <h2>Data Preparation Index</h2>
 <p><em>Below are the tools associated with data preparation in GRIME-AI:</em></p>
 <ul>
+<li><a href="#3.0">Create GIF</a></li>
 <li><a href="#3.1">Composite Slice</a></li>
 <li><a href="#3.2">Image Triage</a></li>
 <li><a href="#3.3">Image Alignment</a></li>
@@ -9,6 +10,10 @@
 
 <p>A number of tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png]]
+
+<a id="3.0"></a><h2>Create GIF</h2>
+<p>The Create GIF button makes a GIF using the folder that's selected under the Images Folder path.</p>
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_creategifbutton_ex.gif]]
 
 <a id="3.1"></a><h2>Composite Slice</h2>
 <p>The Composite Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
