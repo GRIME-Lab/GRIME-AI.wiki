@@ -14,7 +14,7 @@
 <a id="3.0"></a><h2>Create GIF</h2>
 <p>The Create GIF button makes a GIF using the folder that's selected under the Images Folder path.</p>
 <p>The below GIF was created from a folder of 104 images using this feature.</p>
-[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_creategifbutton_ex.gif]]
+[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_creategifbutton_ex_infiniteloop.gif]]
 
 <a id="3.1"></a><h2>Composite Slice</h2>
 <p>The Composite Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
