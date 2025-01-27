@@ -24,7 +24,7 @@
 <br>
 
 <p>After choosing the position to create columns from, and the width of the slices, you can export the image. Below is an example of an image created using the Composite Slice feature.</p>
-[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg]]
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg" width="70%">
 
 <a id="3.2"></a><h2>Image Triage</h2>
 <p>Image Triage allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
