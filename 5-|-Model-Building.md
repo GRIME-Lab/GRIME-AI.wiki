@@ -7,7 +7,7 @@
 
 <a id="5.1"></a><h2>Extract Masks</h2>
 <p>Mask generation allows a user to generate COCO format binary masks, which is used in machine learning applications.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Utilities-Ex.PNG" width="40%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Utilities-Ex.PNG" width="60%">
 
 <a id="5.2"></a><h2>Mask Editor</h2>
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
