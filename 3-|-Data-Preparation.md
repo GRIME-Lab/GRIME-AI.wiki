@@ -31,7 +31,7 @@
 <p>Below is the popup window that opens when clicking the Image Triage button.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="60%">
 <p>By selecting Generate Report, the user will receive a csv file with information on the visual characteristics of the images they selected.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="70%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="80%">
 
 <a id="3.3"></a><h2>Image Alignment</h2>
 <p>Similar to Image Triage, Image Alignment helps with preparing images for analysis. Image Alignment can help normalize images that are skewed, and make them consistent with one another.</p>
