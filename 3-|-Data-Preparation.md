@@ -29,7 +29,7 @@
 <a id="3.2"></a><h2>Image Triage</h2>
 <p>Image Triage allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
 <p>Below is the popup window that opens when clicking the Image Triage button.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="90%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="50%">
 
 <a id="3.3"></a><h2>Image Alignment</h2>
 <p>Similar to Image Triage, Image Alignment helps with preparing images for analysis. Image Alignment can help normalize images that are skewed, and make them consistent with one another.</p>
