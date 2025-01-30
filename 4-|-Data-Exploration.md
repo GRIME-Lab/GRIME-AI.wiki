@@ -12,6 +12,8 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Window.png" width="80%"><br>
 <p>After clicking the Color Segmentation button on the navigation bar, the below window should popup.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG" width="30%">
+<p>To preview a mask, hit the Generate Mask button. A new image window will appear under the labeling window, as seen below.</p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Binary-Mask-Window-Ex.PNG" width="30%">
 
 <a id="4.2"></a><h2>Mask Generation</h2>
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
