@@ -25,6 +25,8 @@
 <a id="4.3"></a><h2>Edge Detection</h2>
 <p>The Edge Detection Methods tool is found on the navigation bar and is used to automatically detect edges of streams and foliage lines in images using a variety of computer vision approaches. The example window can be found below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Edge-Detection-Methods-Ex.PNG" width="30%">
+<p>Each radio button in the menu corresponds to a different edge detection method.</p>
+<p>Canny is the standard edge detection algorithm. It has a high computing cost, but can be more accurate than Sobel.</p>
 
 <a id="4.4"></a><h2>Water Level</h2>
 <p>Feature coming soon.</p>
