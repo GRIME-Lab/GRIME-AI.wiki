@@ -21,7 +21,7 @@
 <p>The final fields are for quality of life.</p>
 <p><strong>Display ROIs</strong> displays an outline of the ROI on the left window of the Image Analysis tab. <strong>Display ROI Colors</strong> displays the colors from the color cluster in the right window of the Image Analysis tab. <strong>Delete All ROIs</strong> wipes all current ROIs.<p>
 
-<hr width="100%" size="1"/>
+<hr>
 
 <p>Several pieces of visual data can be extracted from a whole image or from a ROI within an image.</p>
 <p><strong>Feature Calculations</strong> gives all current options for visual feature extraction.</p>
