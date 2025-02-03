@@ -36,7 +36,7 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="80%">
 <li><strong>Move Bad Images</strong> moves filtered images to a separate folder, rather than deleting them.</li>
 <li><strong>Save Polylines</strong> saves the lines used in the processing of skewed images, for visual reference.</li>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Polyline_Ex1.jpg" width="60%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Polyline_Ex1.jpg" width="80%">
 <li><strong>Correct Alignment</strong> automatically un-skews images by rotating them.</li>
 </ul>
 <a id="3.3"></a><h2>Image Alignment</h2>
