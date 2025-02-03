@@ -31,7 +31,8 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="60%">
 <p><strong>Triage Options</strong> gives a handful of options for the output of filtered images.</strong></p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Triage_Options_Screenshot.png" width="20%">
-<p>By selecting <strong>Generate Report</strong>, the user will receive a csv file with information on the visual characteristics of the images they selected.</p>
+<ul>
+<li><strong>Generate Report</strong>creates a CSV file with information on the visual characteristics of the images within the selected folder.</li>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="80%">
 
 <a id="3.3"></a><h2>Image Alignment</h2>
