@@ -44,7 +44,7 @@
 <li><strong>NDVI (Norm. Dif. Veg. Index)</strong></li>
 </ol>
 </ul>
-<p><storng>Build Feature File</strong> creates a CSV with all selected features after being analyzed.</p>
+<p><strong>Build Feature File</strong> creates a CSV with all selected features after being analyzed.</p>
 <a id="4.2"></a><h2>Mask Generation</h2>
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Editor-Tab.png" width="40%">
