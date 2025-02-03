@@ -43,8 +43,8 @@
 <hr>
 <p><strong>Image Transformation</strong> gives several options for parameters that Image Triage will follow.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Transformation_Screenshot.png" width="35%">
-<p>Using <strong>Select Reference Image</strong>, an image from the selected folder must be used for calibration of all other images within that folder.</p>
-
+<p>Using <strong>Select Reference Image</strong>, an image from the selected folder must be used for calibration for all other images within that folder.</p>
+<ul><li><strong>Rotation Threshold</strong> sets the limits on how much rotation flags an image as 'bad'.</li></ul>
 <a id="3.3"></a><h2>Image Alignment</h2>
 <p><strong>Image Alignment</strong> helps with preparing images for analysis by normalizing images that are skewed, and make them consistent with one another.</p>
 
