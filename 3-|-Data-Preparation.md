@@ -27,7 +27,7 @@
 <p>The below GIF was created from a folder of 104 images using this feature.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_creategifbutton_ex_infiniteloop.gif]]
 
-<a id="3.1"></a><h2>Create Video</h2>
+<a id="3.2"></a><h2>Create Video</h2>
 <p>Lorem ipsum.</p>
 
 <a id="3.3"></a><h2>Composite Slice</h2>
