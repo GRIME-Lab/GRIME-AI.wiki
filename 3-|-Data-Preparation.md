@@ -6,7 +6,6 @@
 <li><a href="#3.2">Composite Slice</a></li>
 <li><a href="#3.3">Image Triage</a></li>
 <li><a href="#3.4">Image Alignment</a></li>
-<li><a href="#3.5">Image Sets</a></li>
 </ul>
 
 <p>A number of tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
@@ -69,8 +68,5 @@
 <li><strong>MAX</strong> </li>
 </ul>
 
-<a id="3.5"></a><h2>Image Sets</h2>
-<p>After clicking <strong>Fetch Image List</strong>, a user should see the window below.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png" width="35%">
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
