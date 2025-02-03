@@ -12,6 +12,7 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Window.png" width="80%"><br>
 <p>After clicking the Color Segmentation button on the navigation bar, the below window should popup.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG" width="30%">
+<hr>
 <p>This window has several options, which will be broken down into detail, starting with the <strong>Define ROI</strong> field.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_select_features_top_portion.PNG" width="30%">
 <p>A ROI is a <em>region of interest</em> used for visual analysis. Any number of ROIs can be created, to analyze different sections of an image.</p>
