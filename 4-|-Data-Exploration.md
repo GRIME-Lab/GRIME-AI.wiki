@@ -37,6 +37,7 @@
 </ul>
 </p>
 <p>An upper:lower ratio between 2:1 and 3:1 is recommended.</p>
+<p>See <a href="https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html">here</a> for more information on Canny.</p>
 <p><strong>Sobel</strong> is the second built-in edge detection method. It works by calculating the edges within an image as derivatives.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_sobel_window_screenshot.png">
 <p>It comes with 4 editable options (which correspond to direction of the derivative): Sobel X, Sobel Y, Sobel XY, and Kernel Size.</p>
