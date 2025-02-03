@@ -33,7 +33,9 @@
 <li>If a pixel gradient is higher than the upper threshold, the pixel is accepted as an edge.</li>
 <li>If a pixel gradient value is below the lower threshold, then it is rejected.</li>
 <li>If the pixel gradient is between the two thresholds, then it will be accepted only if it is connected to a pixel that is above the upper threshold.</li>
-</ul></p>
+</ul>
+An upper:lower ratio between 2:1 and 3:1 is recommended.
+</p>
 
 
 <a id="4.4"></a><h2>Water Level</h2>
