@@ -28,7 +28,8 @@
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_creategifbutton_ex_infiniteloop.gif]]
 
 <a id="3.2"></a><h2>Create Video</h2>
-<p>Lorem ipsum.</p>
+<p>The <strong>Create Video</strong> button automatically creates a timelapse video using the images in the Images Folder path.</p>
+<p>The video can be found in the <em>Videos</em> folder, which is created after the first time the button is used. The new folder will be located in the Images Folder path.</p>
 
 <a id="3.3"></a><h2>Composite Slice</h2>
 <p>The <strong>Composite Slice</strong> tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
