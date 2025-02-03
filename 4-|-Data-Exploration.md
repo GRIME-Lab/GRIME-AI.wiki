@@ -36,6 +36,12 @@
 <li><strong>Texture</strong></li>
 </ol>
 <li><strong>Greenness</strong></li>
+<ol>
+<li><strong>GCC (Greenness Index)</strong></li>
+<li><strong>GLI (Green Leaf Index)</strong></li>
+<li><strong>ExG (Excess Green Index)</strong></li>
+<li><strong>NDVI (Norm. Dif. Veg. Index)</strong></li>
+</ol>
 </ul>
 
 <a id="4.2"></a><h2>Mask Generation</h2>
