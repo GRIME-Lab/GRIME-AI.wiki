@@ -34,10 +34,10 @@
 <ul>
 <li><strong>Generate Report</strong> creates a CSV file with information on the visual characteristics of the images within the selected folder.</li>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="80%">
-<li><strong>Move Bad Images</strong> moves filtered images to a separate folder, rather than deleting them. The default folder name for bad images in <em>warp</em>.</li>
+<li><strong>Move Bad Images</strong> moves filtered images to a separate folder, rather than deleting them. If no 'bad' images are detected, a window will appear to inform the user.</li>
 <li><strong>Save Polylines</strong> saves the lines used in the processing of skewed images, for visual reference.</li>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Polyline_Ex1.jpg" width="80%">
-<li><strong>Correct Alignment</strong> automatically un-skews images by rotating them.</li>
+<li><strong>Correct Alignment</strong> automatically un-skews images by rotating them. The default folder name for the images' location is <em>warp</em>.</li>
 </ul>
 <a id="3.3"></a><h2>Image Alignment</h2>
 <p><strong>Image Alignment</strong> helps with preparing images for analysis by normalizing images that are skewed, and make them consistent with one another.</p>
