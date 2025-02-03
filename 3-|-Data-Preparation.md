@@ -8,7 +8,7 @@
 <li><a href="#3.4">Image Alignment</a></li>
 </ul>
 
-<p>A number of tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
+<p>Most tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="70%">
 
 <a id="3.0"></a><h2>Fetch Image List</h2>
