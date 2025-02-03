@@ -28,6 +28,7 @@
 <p>Each radio button in the menu corresponds to a different edge detection method.</p>
 <p>Canny is the standard edge detection algorithm. It has a high computing cost, but can be more accurate than Sobel. It works by first applying a Gaussian filter to an image, and then finding edges by comparing gradients of pixels in the image.</p>
 <p>Three values are adjustable under the Canny edge detection method: HIGH Threshold, Low Threshold, and Order of Kernel.</p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_canny_window_screenshot.png" width="70%">
 <p>The process of finding the upper and lower thresholds is called <em>hysteresis</em>. It's also the final process in Canny edge detection.</p>
 <p>From the OpenCV official documentation:<ul>
 <li>If a pixel gradient is higher than the upper threshold, the pixel is accepted as an edge.</li>
