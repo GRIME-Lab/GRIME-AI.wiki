@@ -47,6 +47,16 @@
 <ul><li><strong>Rotation Threshold</strong> sets the limits on how much rotation flags an image as 'bad'.</li></ul>
 <a id="3.3"></a><h2>Image Alignment</h2>
 <p><strong>Image Alignment</strong> helps with preparing images for analysis by normalizing images that are skewed, and make them consistent with one another.</p>
+<p><strong>Blur</strong> takes out blurry, obstructed images.</p>
+<ul>
+<li><strong>Treshold</strong> </li>
+<li><strong>Shift Size</strong> </li>
+</ul>
+<p><strong>Brightness</strong> takes out over or under exposed images.</p>
+<ul>
+<li><strong>min</strong> </li>
+<li><strong>MAX</strong> </li>
+</ul>
 
 <a id="3.4"></a><h2>Image Sets</h2>
 <p>After clicking <strong>Fetch Image List</strong>, a user should see the window below.</p>
