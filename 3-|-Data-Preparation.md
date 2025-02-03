@@ -18,12 +18,10 @@
 
 <a id="3.1"></a><h2>Composite Slice</h2>
 <p>The Composite Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
-
-<br><p>After clicking the Composite Slice button on the Data Exploration window, you should be met with the window below.</p>
+<p>After clicking the Composite Slice button on the Data Exploration window, you should be met with the window below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Composite-Slice-Ex1.png" width="50%">
-<br>
 
-<p>After choosing the position to create columns from, and the width of the slices, you can export the image. Below is an example of an image created using the Composite Slice feature.</p>
+<p>After choosing the position to create columns from, and the width of the slices, you can export the image. Below is an example of an image created using the Composite Slice feature, with the column in the center of the image.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg" width="70%">
 
 <a id="3.2"></a><h2>Image Triage</h2>
