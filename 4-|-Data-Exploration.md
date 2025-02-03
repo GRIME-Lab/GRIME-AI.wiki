@@ -26,14 +26,14 @@
 <p>The Edge Detection Methods tool is found on the navigation bar and is used to automatically detect edges of streams and foliage lines in images using a variety of computer vision approaches. The example window can be found below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Edge-Detection-Methods-Ex.PNG" width="30%">
 <p>Each radio button in the menu corresponds to a different edge detection method.</p>
-<p>Canny is the standard edge detection algorithm. It has a high computing cost, but can be more accurate than Sobel. It works by first applying a Gaussian filter to an image, and then finding edges by comparing gradients of pixels in the image.</p>
+<p><strong>Canny</strong> is the standard edge detection algorithm. It has a high computing cost, but can be more accurate than Sobel. It works by first applying a Gaussian filter to an image, and then finding edges by comparing gradients of pixels in the image.</p>
 <p>Three values are adjustable under the Canny edge detection method: HIGH Threshold, Low Threshold, and Order of Kernel.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_canny_window_screenshot.png">
 <p>The process of finding the upper and lower thresholds is called <em>hysteresis</em>. It's also the final process in Canny edge detection.</p>
 <p>From the OpenCV official documentation:<ul>
-<li>If a pixel gradient is higher than the upper threshold, the pixel is accepted as an edge.</li>
-<li>If a pixel gradient value is below the lower threshold, then it is rejected.</li>
-<li>If the pixel gradient is between the two thresholds, then it will be accepted only if it is connected to a pixel that is above the upper threshold.</li>
+<li><strong>HIGH Threshold: </strong>If a pixel gradient is higher than the upper threshold, the pixel is accepted as an edge.</li>
+<li><strong>Low Threshold: </strong>If a pixel gradient value is below the lower threshold, then it is rejected.</li>
+<li><strong>Order of Kernel: </strong>If the pixel gradient is between the two thresholds, then it will be accepted only if it is connected to a pixel that is above the upper threshold.</li>
 </ul>
 </p>
 <p>An upper:lower ratio between 2:1 and 3:1 is recommended.</p>
