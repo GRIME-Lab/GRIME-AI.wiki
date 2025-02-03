@@ -29,6 +29,8 @@
 <p><strong>Image Triage</strong> allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
 <p>Below is the popup window that opens when clicking the Image Triage button.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="60%">
+<p><strong>Triage Options gives a handful of options for the output of filtered images.</strong></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Triage_Options_Screenshot.png" width="30%">
 <p>By selecting <strong>Generate Report</strong>, the user will receive a csv file with information on the visual characteristics of the images they selected.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="80%">
 
