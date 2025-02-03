@@ -36,7 +36,7 @@
 <li>If the pixel gradient is between the two thresholds, then it will be accepted only if it is connected to a pixel that is above the upper threshold.</li>
 </ul>
 An upper:lower ratio between 2:1 and 3:1 is recommended.
-</p>
+</p><br>
 <p>Sobel is the second built-in edge detection method. It comes with 4 editable options: Sobel X, Sobel Y, Sobel XY, and Kernel Size.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_sobel_window_screenshot.png">
 
