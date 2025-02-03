@@ -24,7 +24,7 @@
 <a id="4.2"></a><h2>Mask Generation</h2>
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Editor-Tab.png" width="40%">
-<p>Editing with the mask editor requires an image to be open in the Image Analysis tab, just like with Feature Extraction.</p>
+<p>Editing with the mask editor requires an image to be open in the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, just like with Feature Extraction.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Image-Analysis-Ex1.PNG" width="60%">
 <p>To preview a mask, hit the Generate Mask button. A new image window will appear under the labeling window, as seen below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Mask_Generation_Screenshot.png" width="60%">
