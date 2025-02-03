@@ -25,6 +25,7 @@
 <hr>
 
 <p>Several pieces of visual data can be extracted from a whole image or from a ROI within an image.</p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Feature_Calculations_Screenshot.PNG" width="30%">
 <p><strong>Feature Calculations</strong> gives all current options for visual feature extraction.</p>
 <ul>
 <li><strong>Region Select</strong> allows for the selection of either the entire image, or a ROI for feature extraction.</li>
