@@ -37,8 +37,9 @@
 </ul>
 </p>
 <p>An upper:lower ratio between 2:1 and 3:1 is recommended.</p>
-<p>Sobel is the second built-in edge detection method. It works by calculating the edges within an image as derivatives. It comes with 4 editable options (which correspond to direction of the derivative): Sobel X, Sobel Y, Sobel XY, and Kernel Size.</p>
+<p>Sobel is the second built-in edge detection method. It works by calculating the edges within an image as derivatives.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_sobel_window_screenshot.png">
+<p>It comes with 4 editable options (which correspond to direction of the derivative): Sobel X, Sobel Y, Sobel XY, and Kernel Size.</p>
 <ul>
 <li>Sobel X scans the image on the X-axis, and is concerned with horizontal changes in the pixel gradient.</li>
 <li>Sobel Y scans the image on the Y-axis, and is concerned with vertical changes in the pixel gradient.</li>
