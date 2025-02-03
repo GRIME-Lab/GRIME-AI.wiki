@@ -1,22 +1,26 @@
 <h2>Data Preparation Index</h2>
 <p><em>Below are the tools associated with data preparation in GRIME-AI:</em></p>
 <ul>
-<li><a href="#3.0">Create GIF</a></li>
-<li><a href="#3.1">Composite Slice</a></li>
-<li><a href="#3.2">Image Triage</a></li>
-<li><a href="#3.3">Image Alignment</a></li>
-<li><a href="#3.4">Image Sets</a></li>
+<li><a href="#3.0">Fetch Image List</a></li>
+<li><a href="#3.1">Create GIF</a></li>
+<li><a href="#3.2">Composite Slice</a></li>
+<li><a href="#3.3">Image Triage</a></li>
+<li><a href="#3.4">Image Alignment</a></li>
+<li><a href="#3.5">Image Sets</a></li>
 </ul>
 
 <p>A number of tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="80%">
 
 <a id="3.0"></a><h2>Create GIF</h2>
+
+
+<a id="3.1"></a><h2>Create GIF</h2>
 <p>The <strong>Create GIF</strong> button makes a GIF using the folder that's selected under the Images Folder path.</p>
 <p>The below GIF was created from a folder of 104 images using this feature.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_creategifbutton_ex_infiniteloop.gif]]
 
-<a id="3.1"></a><h2>Composite Slice</h2>
+<a id="3.2"></a><h2>Composite Slice</h2>
 <p>The <strong>Composite Slice</strong> tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
 <p>After clicking the Composite Slice button on the Data Exploration window, you should be met with the window below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Composite-Slice-Ex1.png" width="50%">
@@ -25,7 +29,7 @@
 <p>Below is an example of an image created using the Composite Slice feature, with the column in the center of the image.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg" width="70%">
 
-<a id="3.2"></a><h2>Image Triage</h2>
+<a id="3.3"></a><h2>Image Triage</h2>
 <p><strong>Image Triage</strong> allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
 <p>Below is the popup window that opens when clicking the Image Triage button.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="60%">
@@ -45,7 +49,7 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Transformation_Screenshot.png" width="35%">
 <p>Using <strong>Select Reference Image</strong>, an image from the selected folder must be used for calibration for all other images within that folder.</p>
 <ul><li><strong>Rotation Threshold</strong> sets the limits on how much rotation flags an image as 'bad'.</li></ul>
-<a id="3.3"></a><h2>Image Alignment</h2>
+<a id="3.4"></a><h2>Image Alignment</h2>
 <p><strong>Image Alignment</strong> helps with preparing images for analysis by normalizing images that are skewed, and make them consistent with one another.</p>
 <p><strong>Blur</strong> takes out blurry, obstructed images.</p>
 <ul>
@@ -58,7 +62,7 @@
 <li><strong>MAX</strong> </li>
 </ul>
 
-<a id="3.4"></a><h2>Image Sets</h2>
+<a id="3.5"></a><h2>Image Sets</h2>
 <p>After clicking <strong>Fetch Image List</strong>, a user should see the window below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png" width="35%">
 
