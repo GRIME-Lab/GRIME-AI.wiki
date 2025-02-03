@@ -48,6 +48,8 @@
 <p>Kernel size can be set to 1, 3, 5, or 7. A change in the kernel size corresponds to a change in the matrix size used in the differentiation operation.</p>
 <p>Three additional edge detection methods are featured in GRIME-AI: Laplacian, SIFT, and ORB.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_laplacian_sift_orb.png">
+<p><strong>Laplacian</strong> is a derivative of the Sobel derivative. It uses one symmetrical kernel, whereas Sobel uses X and Y.</p>
+<p><strong>SIFT</strong>: For more information on Sift, see <a href="https://github.com/huajh/sift/blob/master/Distinctive%20image%20features%20from%20scale-invariant%20keypoints%20-%20Lowe%20-%20ijcv04.pdf">this paper</a>.</p>
 
 <a id="4.4"></a><h2>Water Level</h2>
 <p>Feature coming soon.</p>
