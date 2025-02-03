@@ -10,7 +10,7 @@
 <a id="4.1"></a><h2>Feature Extraction</h2>
 <p>Feature Extraction is a tool for extracting visual information like color, intensity, and texture from a region of interest in an image. The Feature Extraction tool works in tandem with the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, so both must be opened to extract image features. Before utilizing Feature Extraction, a reference folder must also be chosen in the Data Exploration tab. Below is an example of the Image Analysis tab open with a successful image fetch.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Window.png" width="80%"><br>
-<p>After clicking the Color Segmentation button on the navigation bar, the below window should popup.</p>
+<p>After clicking the Color Segmentation button on the navigation bar, the below window should appear.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG" width="30%">
 <hr>
 <p>This window has several options, which will be broken down into detail, starting with the <strong>Define ROI</strong> field.</p>
