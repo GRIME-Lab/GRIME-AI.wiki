@@ -32,9 +32,12 @@
 <p><strong>Triage Options</strong> gives a handful of options for the output of filtered images.</strong></p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Triage_Options_Screenshot.png" width="20%">
 <ul>
-<li><strong>Generate Report</strong>creates a CSV file with information on the visual characteristics of the images within the selected folder.</li>
+<li><strong>Generate Report</strong> creates a CSV file with information on the visual characteristics of the images within the selected folder.</li>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="80%">
-
+<li><strong>Move Bad Images</strong> moves filtered images to a separate folder, rather than deleting them.</li>
+<li><strong>Save Polylines</strong> saves the lines used in the processing of skewed images, for visual reference.</li>
+<li><strong>Correct Alignment</strong> automatically un-skews images by rotating them.</li>
+</ul>
 <a id="3.3"></a><h2>Image Alignment</h2>
 <p><strong>Image Alignment</strong> helps with preparing images for analysis by normalizing images that are skewed, and make them consistent with one another.</p>
 
