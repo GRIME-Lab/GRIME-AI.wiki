@@ -49,6 +49,6 @@
 
 <a id="3.4"></a><h2>Image Sets</h2>
 <p>After clicking <strong>Fetch Image List</strong>, a user should see the window below.</p>
-[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png]]
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png> width="35%">
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
