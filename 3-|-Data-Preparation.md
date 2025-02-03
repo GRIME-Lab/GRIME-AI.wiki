@@ -12,12 +12,12 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="80%">
 
 <a id="3.0"></a><h2>Create GIF</h2>
-<p>The Create GIF button makes a GIF using the folder that's selected under the Images Folder path.</p>
+<p>The <strong>Create GIF</strong> button makes a GIF using the folder that's selected under the Images Folder path.</p>
 <p>The below GIF was created from a folder of 104 images using this feature.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_creategifbutton_ex_infiniteloop.gif]]
 
 <a id="3.1"></a><h2>Composite Slice</h2>
-<p>The Composite Slice tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
+<p>The <strong>Composite Slice</strong> tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
 <p>After clicking the Composite Slice button on the Data Exploration window, you should be met with the window below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Composite-Slice-Ex1.png" width="50%">
 
@@ -26,17 +26,17 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg" width="70%">
 
 <a id="3.2"></a><h2>Image Triage</h2>
-<p>Image Triage allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
+<p><strong>Image Triage</strong> allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
 <p>Below is the popup window that opens when clicking the Image Triage button.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="60%">
 <p>By selecting Generate Report, the user will receive a csv file with information on the visual characteristics of the images they selected.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="80%">
 
 <a id="3.3"></a><h2>Image Alignment</h2>
-<p>Similar to Image Triage, Image Alignment helps with preparing images for analysis. Image Alignment can help normalize images that are skewed, and make them consistent with one another.</p>
+<p><strong>Image Alignment</strong> helps with preparing images for analysis by normalizing images that are skewed, and make them consistent with one another.</p>
 
 <a id="3.4"></a><h2>Image Sets</h2>
-<p>After clicking Fetch Image List, a user should see the window below.</p>
+<p>After clicking <strong>Fetch Image List</strong>, a user should see the window below.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png]]
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
