@@ -20,6 +20,19 @@
 <p>The <strong>Shape</strong> field changes the shape of the ROI to be used. Currently there are two options: Rectangle, and Ellipse. These are self explanatory, and one can be chosen per ROI.</p>
 <p>The final fields are for quality of life.</p>
 <p><strong>Display ROIs</strong> displays an outline of the ROI on the left window of the Image Analysis tab. <strong>Display ROI Colors</strong> displays the colors from the color cluster in the right window of the Image Analysis tab. <strong>Delete All ROIs</strong> wipes all current ROIs.<p>
+<p>Several pieces of visual data can be extracted from a whole image or from a ROI within an image.</p>
+<p><strong>Feature Calculations</strong> gives all current options for visual feature extraction.</p>
+<ul>
+<li><strong>Region Select</strong> allows for the selection of either the entire image, or a ROI for feature extraction.</li>
+<li><strong>Feature Select</strong> gives a number of options for types of visual data to be extracted.</li>
+<ol>
+<li><strong>Shannon Entropy</strong></li>
+<li><strong>Intensity</strong></li>
+<li><strong>Color (HSV)</strong></li>
+<li><strong>Texture</strong></li>
+</ol>
+<li><strong>Greenness</strong></li>
+</ul>
 
 <a id="4.2"></a><h2>Mask Generation</h2>
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
