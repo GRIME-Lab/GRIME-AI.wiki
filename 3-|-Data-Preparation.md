@@ -21,7 +21,8 @@
 <p>After clicking the Composite Slice button on the Data Exploration window, you should be met with the window below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Composite-Slice-Ex1.png" width="50%">
 
-<p>After choosing the position to create columns from, and the width of the slices, you can export the image. Below is an example of an image created using the Composite Slice feature, with the column in the center of the image.</p>
+<p>After choosing the position to create columns from, and the width of the slices, you can export the image.</p>
+<p>Below is an example of an image created using the Composite Slice feature, with the column in the center of the image.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg" width="70%">
 
 <a id="3.2"></a><h2>Image Triage</h2>
