@@ -50,6 +50,7 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_laplacian_sift_orb.png">
 <p><strong>Laplacian</strong> is a derivative of the Sobel derivative. It uses one symmetrical kernel, whereas Sobel uses X and Y.</p>
 <p><strong>SIFT</strong>: For more information on Sift, see <a href="https://github.com/huajh/sift/blob/master/Distinctive%20image%20features%20from%20scale-invariant%20keypoints%20-%20Lowe%20-%20ijcv04.pdf">this paper</a>.</p>
+<p><strong>ORB</strong> is an unpatented alternative to SIFT. See <a href="https://docs.opencv.org/4.x/d1/d89/tutorial_py_orb.html">here</a> for more information.</p>
 
 <a id="4.4"></a><h2>Water Level</h2>
 <p>Feature coming soon.</p>
