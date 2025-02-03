@@ -37,9 +37,12 @@
 </ul>
 An upper:lower ratio between 2:1 and 3:1 is recommended.
 </p><br>
-<p>Sobel is the second built-in edge detection method. It comes with 4 editable options: Sobel X, Sobel Y, Sobel XY, and Kernel Size.</p>
+<p>Sobel is the second built-in edge detection method. It works by calculating the edges within an image as derivatives. It comes with 4 editable options (which correspond to direction of the derivative): Sobel X, Sobel Y, Sobel XY, and Kernel Size.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_sobel_window_screenshot.png">
-
+<p>Sobel X scans the image on the X-axis, and is concerned with horizontal changes in the pixel gradient.</p>
+<p>Sobel Y scans the image on the Y-axis, and is concerned with vertical changes in the pixel gradient.</p>
+<p>Sobel XY scans the image on a diagonal axis, and is concerned with diagonal changes in the pixel gradient.</p>
+<p>Kernel size can be set to 1, 3, 5, or 7. A change in the kernel size corresponds to a change in the matrix size used in the differentiation operation.</p>
 
 <a id="4.4"></a><h2>Water Level</h2>
 <p>Feature coming soon.</p>
