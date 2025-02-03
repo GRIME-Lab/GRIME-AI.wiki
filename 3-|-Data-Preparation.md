@@ -11,10 +11,12 @@
 
 <p>A number of tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="70%">
+
 <a id="3.0"></a><h2>Fetch Image List</h2>
 <p><strong>Fetch Image List</strong> grabs a chosen folder to be used for several processes within GRIME-AI.</p>
 <p>After selecting a folder and hitting Fetch Image List, a progress bar should appear. When the progress bar is completed, the following window should appear:</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png]]
+<p><strong>Image Index</strong> corresponds to the current image within the folder. To preview the image of the selected index, go to the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, located on the navigation bar.</p>
 
 <a id="3.1"></a><h2>Create GIF</h2>
 <p>The <strong>Create GIF</strong> button makes a GIF using the folder that's selected under the Images Folder path.</p>
