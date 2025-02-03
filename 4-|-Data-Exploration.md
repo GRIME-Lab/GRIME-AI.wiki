@@ -50,6 +50,7 @@
 <p>The Edge Detection Methods tool is found on the navigation bar and is used to automatically detect edges of streams and foliage lines in images using a variety of computer vision approaches. The example window can be found below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Edge-Detection-Methods-Ex.PNG" width="30%">
 <p>Each radio button in the menu corresponds to a different edge detection method.</p>
+<hr>
 <p><strong>Canny</strong> is the standard edge detection algorithm. It has a high computing cost, but can be more accurate than Sobel. It works by first applying a Gaussian filter to an image, and then finding edges by comparing gradients of pixels in the image.</p>
 <p>Three values are adjustable under the Canny edge detection method: HIGH Threshold, Low Threshold, and Order of Kernel.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_canny_window_screenshot.png">
@@ -62,6 +63,7 @@
 </p>
 <p>An upper:lower ratio between 2:1 and 3:1 is recommended.</p>
 <p>See <a href="https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html">here</a> for more information on Canny.</p>
+<hr>
 <p><strong>Sobel</strong> is the second built-in edge detection method. It works by calculating the edges within an image as derivatives.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_sobel_window_screenshot.png">
 <p>It comes with 4 editable options (which correspond to direction of the derivative): Sobel X, Sobel Y, Sobel XY, and Kernel Size.</p>
@@ -72,6 +74,7 @@
 </ul>
 <p>Kernel size can be set to 1, 3, 5, or 7. A change in the kernel size corresponds to a change in the matrix size used in the differentiation operation.</p>
 <p>See <a href="https://docs.opencv.org/3.4/d2/d2c/tutorial_sobel_derivatives.html">here</a> for more information on Sobel.</p>
+<hr>
 <p>Three additional edge detection methods are featured in GRIME-AI: Laplacian, SIFT, and ORB.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_laplacian_sift_orb.png">
 <p><strong>Laplacian</strong> is a derivative of the Sobel derivative. It uses one symmetrical kernel, whereas Sobel uses X and Y. See <a href="https://docs.opencv.org/4.x/d5/d0f/tutorial_py_gradients.html">here</a> for more information.</p></p>
