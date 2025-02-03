@@ -13,7 +13,7 @@
 <p>After clicking the Color Segmentation button on the navigation bar, the below window should popup.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG" width="30%">
 <p>This window has several options, which will be broken down into some detail, starting with the Define ROI field.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_select_features_top_portion.PNG">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_select_features_top_portion.PNG" width="30%">
 <p></p>
 
 
