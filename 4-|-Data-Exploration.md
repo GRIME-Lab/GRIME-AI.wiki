@@ -15,7 +15,7 @@
 <p>This window has several options, which will be broken down into detail, starting with the <strong>Define ROI</strong> field.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_select_features_top_portion.PNG" width="30%">
 <p>A ROI is a <em>region of interest</em> used for visual analysis. Any number of ROIs can be created, to analyze different sections of an image.</p>
-<p>Each ROI should be given a name, which should typed into the <strong>Name</strong> field. Although the names are arbitrary, descriptive names are recommended.</p>
+<p>Each ROI should be given a name, to be typed into the <strong>Name</strong> field. Although the names are arbitrary, descriptive names are recommended.</p>
 <p><strong>Color Clusters</strong>, located to the left of the Name field, are used to find average colors within the ROI. By increasing or decreasing the amount, more or less color clusters will be shown.</p>
 <p>The <strong>Shape</strong> field changes the shape of the ROI to be used. Currently there are two options: Rectangle, and Ellipse. These are self explanatory, and one can be chosen per ROI.</p>
 <p>The final fields are for quality of life.</p>
