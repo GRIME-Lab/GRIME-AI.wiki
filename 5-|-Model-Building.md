@@ -15,6 +15,7 @@
 <p>Editing with the mask editor requires an image to be open in the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, just like with Feature Extraction.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Image-Analysis-Ex1.PNG" width="60%">
 <p>A <strong>Line Color</strong> must be chosen under the <strong>Drawing</strong> option for each mask polygon.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Editor-Colors-Closeup-Screenshot.png" width="35%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Editor-Colors-Closeup-Screenshot.png" width="25%">
+<p>The <strong>Fill Polygon</strong> option fills the user's polygon mask with the chosen color. <em>(As of version 0.0.5.11c, this option seems to cause crashing.)</em></p>
 <p>To preview a mask, hit the Generate Mask button. A new image window will appear under the labeling window, as seen below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Mask_Generation_Screenshot.png" width="60%">
