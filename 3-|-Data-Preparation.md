@@ -63,8 +63,8 @@
 <ul><li><strong>Rotation Threshold</strong> sets the limits on how much rotation flags an image as 'bad'.</li></ul>
 <p><strong>Blur</strong> takes out blurry, obstructed images.</p>
 <ul>
-<li><strong>Treshold</strong> refers to the acceptable amount of blur in an image.</li>
-<li><strong>Shift Size</strong> refers to the area of the blur.</li>
+<li><strong>Threshold</strong> refers to the acceptable amount of blur in an image. When trying to filter out images with moderate blur, water spots, or flare, the default parameters may not suffice. It may be valuable to opt for a value of 30-40 or higher.</li>
+<li><strong>Shift Size</strong> refers to the area of the blur. A higher value may help with filtering out images with only certain areas affected by blur, without having to boost Threshold.</li>
 </ul>
 <p><strong>Brightness</strong> takes out over or under exposed images.</p>
 <ul>
