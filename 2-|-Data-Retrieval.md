@@ -8,11 +8,11 @@
 </ul>
 
 <a id='2.1'></a><h2>USGS Downloader</h2>
-<p>The USGS Downloader tab allows you to select a site for image and data product extraction from hundreds of sites on the USGS HIVIS network.</p><br>
+<p>The <strong>USGS Downloader</strong> tab allows you to select a site for image and data product extraction from dozens of sites on the USGS HIVIS network.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png" width="65%">
 
 <a id='2.2'></a><h2>NEON Downloader</h2>
-<p>The NEON Downloader tab allows you to select a site and its corresponding data for local download.</p><br>
+<p>The <strong>NEON Downloader</strong> tab allows you to select from one of dozens of NEON sites and select its corresponding data for local download.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png" width="65%">
 
 <a id='2.3'></a><h2>How to use Downloaders</h2>
