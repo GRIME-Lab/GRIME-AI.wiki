@@ -20,12 +20,12 @@
 <p>Below is an example of the NEON Download Manager.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG]]
 
-<p>Before downloading images, a time frame must be selected. A start and end date can be selected from the corresponding dropdowns, as seen in the image below. A start and end time for each day can also be selected. Leaving the start and end time at 0 pulls all images from each day.</p>
-[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG]]
-<p>To download the images, choose a file path using the Browse button, and then click Download.</p>
+<p>When using the NEON Downloader, data from the rightmost column on the NEON tab can be selected. Then, proceed to the NEON Downloader, where a data and time range must be selected. See the below image for the steps involved in NEON site downloading.</p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_NEON_FullWindow_Visual.jpg" width="80%">
 
-<p>When using the NEON Downloader, data from the rightmost column on the NEON tab can also be selected. Then, proceed to the NEON Downloader, where a data and time range must be selected. See the below image for the steps involved in NEON site downloading.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_NEON_FullWindow_Visual.jpg" width="60%">
+<p>A start and end date must be selected from the corresponding dropdowns, as seen in the image below. Leaving the start and end time at 0 pulls all available images and data from each day in the selected time range.</p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG" width="80%">
+<p>To download the images, choose a file path using the Browse button, and then click Download.</p>
 
 
 <a id='2.4'></a><h2>Local Files</h2>
