@@ -43,7 +43,7 @@
 <p><strong>Image Triage</strong> allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
 <p>Image Triage can be found using the <strong>Folder Operations</strong> button in the Navbar, as previously mentioned, or found under the <strong>Tools</strong> option on the top of the GRIME-AI window (see below image).</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Triage_Images_Tools_Screenshot.png" width="20%">
-<p>Below is the popup window that opens when clicking the Image Triage button.</p>
+<p>The below window should be seen when opening Image Triage.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="60%">
 <hr>
 <p><strong>Triage Options</strong> gives a handful of options for the output of filtered images.</strong></p>
