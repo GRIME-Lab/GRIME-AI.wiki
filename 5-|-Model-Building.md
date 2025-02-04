@@ -17,5 +17,6 @@
 <p>A <strong>Line Color</strong> must be chosen under the <strong>Drawing</strong> option for each mask polygon.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Editor-Colors-Closeup-Screenshot.png" width="25%">
 <p>The <strong>Fill Polygon</strong> option fills the user's polygon mask with the chosen color. <em>(As of version 0.0.5.11c, this option seems to cause crashing.)</em></p>
-<p>To preview a mask, hit the Generate Mask button. A new image window will appear under the labeling window, as seen below.</p>
+<p>To preview a mask, hit the <strong>Generate Mask</strong> button. A new image window will appear under the labeling window, as seen below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Mask_Generation_Screenshot.png" width="60%">
+<p>Currently <em>(version 0.0.5.11c)</em>, there are several bugs associated with the mask tool. It is recommended to label images outside of GRIME-AI and then upload the COCO file(s) to GRIME-AI for machine learning applications within the Deep Learning window. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-%7C-Model-Deployment">See here for GRIME-AI Model Deployment.</a></p>
