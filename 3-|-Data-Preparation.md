@@ -39,7 +39,7 @@
 <p>Below is an example of an image created using the Composite Slice feature, with the column in the center of the image.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg" width="70%">
 
-<a id="3.4"></a><h2>Image Triage</h2>
+<a id="3.4"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Triage_Nav_Thumb.png' width="4%"> Image Triage</h2>
 <p><strong>Image Triage</strong> allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
 <p>Image Triage can be found in the <strong>Folder Operations</strong> button in the Navbar, as previously mentioned, or found under the <strong>Tools</strong> option on the top of the GRIME-AI window (see below image).</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Triage_Images_Tools_Screenshot.png" width="20%">
