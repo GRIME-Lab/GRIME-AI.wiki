@@ -17,10 +17,10 @@
 
 <a id='2.3'></a><h2>How to use Downloaders</h2>
 <p>After selecting a site to extract images from using either the NEON or USGS sites list, go to to the corresponding Download Manager tab.</p>
-<p>Below is an example of the NEON Download Manager.</p>
+<p>Below is an example of the <strong>NEON Download Manager</strong>.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG" width="45%">
 
-<p>When using the NEON Downloader, data from the rightmost column on the NEON tab can be selected. See the below image for the steps involved in NEON site downloading.</p>
+<p>When using the NEON Download Manager, data from the rightmost column on the NEON tab can be selected. See the below image for the steps involved in NEON site downloading.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_NEON_FullWindow_Visual.jpg" width="90%">
 <p>Next, proceed to the <strong>NEON Download Manager</strong> tab, where a date and time range must be selected.</p>
 <p>A start and end date must be selected from the corresponding dropdown menus, as seen in the image below. Leaving the start and end time at 0 pulls all available images and data from each day in the selected time range.</p>
