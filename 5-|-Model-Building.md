@@ -10,6 +10,8 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Extract_Masks_Tool_Dropdown_Screenshot.png" width="20%">
 <p>Mask generation allows a user to generate COCO <em>(Common Objects in Context)</em> format binary masks, which is used in machine learning applications.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Utilities-Ex.PNG" width="70%">
+<p>A <strong>COCO Annotation File</strong> can be uploaded to the corresponding field. After much experimenting, the GRIME-AI team found <a href="https://www.cvat.ai/>CVAT</a> to be the most seamless annotation tool for a hydrology based machine learning approach. After annotating in CVAT, a COCO file can be exported and uploaded to GRIME-AI.</p>
+<p><strong>Annotation Images</strong> corresponding to the correct annotation file is also needed. A folder with the associated images should be selected.</p>
 
 <a id="5.2"></a><h2>Mask Editor</h2>
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
