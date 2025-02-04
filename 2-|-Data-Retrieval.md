@@ -21,10 +21,10 @@
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG]]
 
 <p>When using the NEON Downloader, data from the rightmost column on the NEON tab can be selected. Then, proceed to the NEON Downloader, where a data and time range must be selected. See the below image for the steps involved in NEON site downloading.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_NEON_FullWindow_Visual.jpg" width="80%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_NEON_FullWindow_Visual.jpg" width="85%">
 
 <p>A start and end date must be selected from the corresponding dropdowns, as seen in the image below. Leaving the start and end time at 0 pulls all available images and data from each day in the selected time range.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG" width="80%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG" width="85%">
 <p>To download the images, choose a file path using the Browse button, and then click Download.</p>
 
 
