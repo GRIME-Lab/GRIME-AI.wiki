@@ -6,6 +6,8 @@
 </ul>
 
 <a id="5.1"></a><h2>Extract Masks</h2>
+<p>The <strong>Extract COCO Masks</strong> feature can be found under the Tools option at the top of GRIME-AI.</p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Extract_Masks_Tool_Dropdown_Screenshot.png" width="20%">
 <p>Mask generation allows a user to generate COCO <em>(Common Objects in Context)</em> format binary masks, which is used in machine learning applications.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Utilities-Ex.PNG" width="70%">
 
