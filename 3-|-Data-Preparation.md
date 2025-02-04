@@ -63,13 +63,13 @@
 <ul><li><strong>Rotation Threshold</strong> sets the limits on how much rotation flags an image as 'bad'.</li></ul>
 <p><strong>Blur</strong> takes out blurry, obstructed images.</p>
 <ul>
-<li><strong>Treshold</strong> </li>
-<li><strong>Shift Size</strong> </li>
+<li><strong>Treshold</strong> refers to the acceptable amount of blur in an image.</li>
+<li><strong>Shift Size</strong> refers to the area of the blur.</li>
 </ul>
 <p><strong>Brightness</strong> takes out over or under exposed images.</p>
 <ul>
-<li><strong>min</strong> </li>
-<li><strong>MAX</strong> </li>
+<li><strong>min</strong> is the minimum acceptable brightness.</li>
+<li><strong>MAX</strong> is the maximum acceptable brightness.</li>
 </ul>
 
 
