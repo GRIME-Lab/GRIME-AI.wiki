@@ -9,7 +9,7 @@
 
 <a id='2.1'></a><h2>USGS Downloader</h2>
 <p>The USGS Downloader tab allows you to select a site for image and data product extraction from hundreds of sites on the USGS HIVIS network.</p><br>
-[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png]]
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png" width="65%">
 
 <a id='2.2'></a><h2>NEON Downloader</h2>
 <p>The NEON Downloader tab allows you to select a site and its corresponding data for local download.</p><br>
