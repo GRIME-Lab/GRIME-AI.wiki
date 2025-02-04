@@ -2,7 +2,7 @@
 <html lang="en">
 
 ## Welcome to the GRIME Lab wiki!
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png" width="50%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png" width="60%">
 
 
 <div class="toc">
