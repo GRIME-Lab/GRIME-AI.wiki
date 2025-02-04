@@ -12,9 +12,14 @@
 <ul>
 <li>Two <strong>Options</strong> are available for the labeling process</li>
 <ul><li><strong>Save Model Masks</strong> lets the user save the masks that the model generates during the labeling process.</li>
-<li><strong>Copy Original Model Images</strong></li>
+<li><strong>Copy Original Model Images</strong> </li>
 </ul>
 </ul>
 
+<p>The <strong>Model Building</strong> tab allows for the building of automatic image segmentation models using a ground truth annotation file (in COCO format).</p>
+<ul>
+<li>From the <strong>Training Images Folder</strong> a user can select the images associated with their ground truth annotations.</li>
+<li>An <strong>Annotation File (COCO)</strong> can be chosen under the associated field, which should correspond to the images in the Training Images Folder, and is used as the ground truth for the model building.</li>
+</ul>
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
