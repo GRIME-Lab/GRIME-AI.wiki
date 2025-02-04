@@ -12,7 +12,7 @@
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png]]
 
 <a id='2.2'></a><h2>NEON Downloader</h2>
-<p>The NEON Downloader tab allows you to select a site for image and data product extraction from other sites, including the Phenocam network.</p><br>
+<p>The NEON Downloader tab allows you to select a site and its corresponding data for local download.</p><br>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png]]
 
 <a id='2.3'></a><h2>How to use Downloaders</h2>
@@ -23,6 +23,9 @@
 <p>Before downloading images, a time frame must be selected. A start and end date can be selected from the corresponding dropdowns, as seen in the image below. A start and end time for each day can also be selected. Leaving the start and end time at 0 pulls all images from each day.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG]]
 <p>To download the images, choose a file path using the Browse button, and then click Download.</p>
+
+<p>When using the NEON Downloader, data from the rightmost column on the NEON tab can also be selected. Then, proceed to the NEON Downloader, where a data and time range must be selected. See the below image for the steps involved in NEON site downloading.</p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_NEON_FullWindow_Visual.jpg" width="60%">
 
 
 <a id='2.4'></a><h2>Local Files</h2>
