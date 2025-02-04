@@ -6,7 +6,6 @@
 <li><a href="#3.2">Create Video</a></li>
 <li><a href="#3.3">Composite Slice</a></li>
 <li><a href="#3.4">Image Triage</a></li>
-<li><a href="#3.5">Image Alignment</a></li>
 </ul>
 
 <p>Most tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
@@ -60,9 +59,6 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Transformation_Screenshot.png" width="35%">
 <p>Using <strong>Select Reference Image</strong>, an image from the selected folder must be used for calibration for all other images within that folder.</p>
 <ul><li><strong>Rotation Threshold</strong> sets the limits on how much rotation flags an image as 'bad'.</li></ul>
-
-<a id="3.5"></a><h2>Image Alignment</h2>
-<p><strong>Image Alignment</strong> helps with preparing images for analysis by normalizing images that are skewed, and make them consistent with one another.</p>
 <p><strong>Blur</strong> takes out blurry, obstructed images.</p>
 <ul>
 <li><strong>Treshold</strong> </li>
