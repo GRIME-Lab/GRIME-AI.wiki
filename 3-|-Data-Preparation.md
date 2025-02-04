@@ -9,7 +9,7 @@
 </ul>
 
 <p>Most tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="70%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="80%">
 
 <a id="3.0"></a><h2>Fetch Image List</h2>
 <p><strong>Fetch Image List</strong> grabs a chosen folder to be used for several processes within GRIME-AI.</p>
