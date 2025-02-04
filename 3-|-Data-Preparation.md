@@ -8,7 +8,7 @@
 <li><a href="#3.4">Image Triage</a></li>
 </ul>
 
-<p>Most tools referenced on this page can be found in the Data Exploration window, which can be accessed through the navigation bar. Reference the image below.</p><br>
+<p>Most tools referenced on this page can be found in the Data Exploration window<img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Folder_Operations_Nav_Thumb.png' width="4%">, which can be accessed through the navigation bar. Reference the image below.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="80%">
 
 <a id="3.0"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Navigation_Nav_Thumb.png' width="4%"> Fetch Image List</h2>
