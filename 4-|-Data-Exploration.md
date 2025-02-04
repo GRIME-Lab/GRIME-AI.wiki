@@ -45,7 +45,7 @@
 </ul>
 <p><strong>Build Feature File</strong> creates a CSV with all selected features after being analyzed.</p>
 
-<a id="4.2"></a><h2>Edge Detection</h2>
+<a id="4.2"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Edge_Detection_Nav_Thumb.png' width="4%"> Edge Detection</h2>
 <p>The Edge Detection Methods tool is found on the navigation bar and is used to automatically detect edges of streams and foliage lines in images using a variety of computer vision approaches. The example window can be found below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Edge-Detection-Methods-Ex.PNG" width="30%">
 <p>Each radio button in the menu corresponds to a different edge detection method.</p>
