@@ -13,7 +13,7 @@
 
 <a id='2.2'></a><h2>NEON Downloader</h2>
 <p>The NEON Downloader tab allows you to select a site and its corresponding data for local download.</p><br>
-[[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png]]
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png" width="70">
 
 <a id='2.3'></a><h2>How to use Downloaders</h2>
 <p>After selecting a site to extract images from using either the NEON or USGS sites list, go to to the corresponding Download Manager tab.</p>
