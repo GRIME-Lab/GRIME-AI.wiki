@@ -2,9 +2,8 @@
 <p><em>Below are the tools associated with data exploration in GRIME-AI:</em></p>
 <ul>
 <li><a href="#4.1">Feature Extraction</a></li>
-<li><a href="#4.2">Mask Generation</a></li>
-<li><a href="#4.3">Edge Detection</a></li>
-<li><a href="#4.4">Water Level</a></li>
+<li><a href="#4.2">Edge Detection</a></li>
+<li><a href="#4.3">Water Level</a></li>
 </ul>
 
 <a id="4.1"></a><h2>Feature Extraction</h2>
@@ -46,16 +45,7 @@
 </ul>
 <p><strong>Build Feature File</strong> creates a CSV with all selected features after being analyzed.</p>
 
-<a id="4.2"></a><h2>Mask Generation</h2>
-<p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Editor-Tab.png" width="40%">
-<p>Editing with the mask editor requires an image to be open in the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, just like with Feature Extraction.</p>
-<p>A <strong>Line Color</strong> must be chosen under the <strong>Drawing</strong> option for each mask polygon.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Mask-Image-Analysis-Ex1.PNG" width="60%">
-<p>To preview a mask, hit the Generate Mask button. A new image window will appear under the labeling window, as seen below.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Mask_Generation_Screenshot.png" width="60%">
-
-<a id="4.3"></a><h2>Edge Detection</h2>
+<a id="4.2"></a><h2>Edge Detection</h2>
 <p>The Edge Detection Methods tool is found on the navigation bar and is used to automatically detect edges of streams and foliage lines in images using a variety of computer vision approaches. The example window can be found below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Edge-Detection-Methods-Ex.PNG" width="30%">
 <p>Each radio button in the menu corresponds to a different edge detection method.</p>
@@ -90,7 +80,7 @@
 <p><strong>SIFT</strong>: For more information on Sift, see <a href="https://github.com/huajh/sift/blob/master/Distinctive%20image%20features%20from%20scale-invariant%20keypoints%20-%20Lowe%20-%20ijcv04.pdf">this paper</a>.</p>
 <p><strong>ORB</strong> is an unpatented alternative to SIFT. See <a href="https://docs.opencv.org/4.x/d1/d89/tutorial_py_orb.html">here</a> for more information.</p>
 
-<a id="4.4"></a><h2>Water Level</h2>
+<a id="4.3"></a><h2>Water Level</h2>
 <p>Feature coming soon.</p>
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
