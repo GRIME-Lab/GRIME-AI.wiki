@@ -3,7 +3,7 @@
 
 ## Welcome to the GRIME Lab wiki!
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png" width="60%">
-
+<p><em>Current version: 0.0.5.11d</em></p>
 
 <div class="toc">
 
