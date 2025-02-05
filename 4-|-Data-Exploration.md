@@ -9,7 +9,7 @@
 <a id="4.1"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Color_Segmentation_Nav_Thumb.png' width="4%"> Color Segmentation</h2>
 <p><strong>Color Segmentation</strong> is a tool for extracting visual information like color, intensity, and texture from a region of interest in an image. The Color Segmentation tool works in tandem with the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, so both must be opened to extract image features. Before utilizing Color Segmentation, a reference folder must also be chosen in the Data Exploration tab. Below is an example of the Image Analysis tab open with a successful image fetch.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Window.png" width="80%"><br>
-<p>After clicking the Color Segmentation button on the navigation bar, the below window should appear.</p>
+<p>After clicking the <strong>Color Segmentation</strong> <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Color_Segmentation_Nav_Thumb.png' width="2.5%"> button on the navigation bar, the below window should appear.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Capture.PNG" width="30%">
 <hr>
 <p>This window has several options, which will be broken down into detail, starting with the <strong>Define ROI</strong> field.</p>
