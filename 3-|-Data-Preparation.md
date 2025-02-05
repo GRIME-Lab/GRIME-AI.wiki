@@ -17,7 +17,7 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png" width="35%">
 <p><strong>Image Index</strong> corresponds to the current image within the folder. To preview the image of the selected index, go to the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, located on the navigation bar.</p>
 <p>The <strong>Reset Index</strong> button sets the Image Index back to 1.</p>
-<p><strong>Play</strong> increases the index incrementally until it reaches the max value, or is stopped by the <strong>STOP</strong> button.</p>
+<p><strong>Play</strong> increases the index incrementally until it reaches the max value, or is stopped by the <strong>STOP</strong> button. <em>(Feature not working as of 0.0.5.11d)</em></p>
 <p><strong>Images Retrieved</strong> displays the number of images retrieved from the selected folder.</p>
 <p><strong>Close</strong> exits the current window.</p>
 
