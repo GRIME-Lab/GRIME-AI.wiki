@@ -7,7 +7,7 @@
 <a id="6.0"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Green_Brain_Nav_Thumb.png' width="4%"> Model Training</h2>
 <p><strong>Model Training</strong> allows users to segment images and build models using the corresponding tab within the Model Training window.</p>
 
-<p>The <strong>Segment Images</strong> tab allows for automatic segmentation of images using locally stored machine learning models.</p>
+<p>The <strong>Segment Images</strong> tab allows for automatic segmentation of images using locally stored machine learning models. Currently two model related file formats are supported: <em>.torch</em> and <em>.pth</em></p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Model_Training_Screenshot.png" width="70%">
 
 <ul>
