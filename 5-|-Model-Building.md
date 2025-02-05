@@ -23,7 +23,7 @@
 <p>The <strong>Fill Polygon</strong> option fills the user's polygon mask with the chosen color. <em>(As of version 0.0.5.11d, this option seems to cause crashing.)</em></p>
 <p>To preview a mask, hit the <strong>Generate Mask</strong> button. A new image window will appear under the labeling window, as seen below.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Mask_Generation_Screenshot.png" width="60%">
-<p>Currently <em>(version 0.0.5.11d)</em>, there are several bugs associated with the mask tool. It is recommended to label images outside of GRIME-AI and then upload the COCO file(s) to GRIME-AI for machine learning applications with the <strong>Deep Learning</strong> <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Green_Brain_Nav_Thumb.png' width="2.5%"> tools. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-%7C-Model-Deployment">See here for GRIME-AI Model Deployment.</a></p>
+<p>Currently <em>(version 0.0.5.11d)</em>, there are several bugs associated with the mask tool (like the Reset button not working as intended). It is recommended to label images outside of GRIME-AI and then upload the COCO file(s) to GRIME-AI for machine learning applications with the <strong>Deep Learning</strong> <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Green_Brain_Nav_Thumb.png' width="2.5%"> tools. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-%7C-Model-Deployment">See here for GRIME-AI Model Deployment.</a></p>
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
 
