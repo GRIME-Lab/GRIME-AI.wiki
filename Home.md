@@ -9,7 +9,7 @@
 
 <h2>Table of Contents</h2>
 <ul>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%7C-Home">Home</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki">Home</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%7C-Data-Retrieval">Data Retrieval</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%7C-Data-Preparation">Data Preparation</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-%7C-Data-Exploration">Data Exploration</a></li>
