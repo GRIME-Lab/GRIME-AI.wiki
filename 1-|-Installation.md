@@ -1,1 +1,11 @@
-# Installation
+<h2>Installation Index</h2>
+<p><em>Below are the steps involved with installing GRIME-AI:</em></p>
+<ul>
+<li><a href="#2.1">Downloading GRIME-AI</a></li>
+<li><a href="#2.2">Install Wizard</a></li>
+<li><a href="#2.3">Installing R</a></li>
+</ul>
+
+<a id='2.1'></a><h2>Downloading GRIME-AI</h2>
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png" width="65%">
