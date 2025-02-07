@@ -5,6 +5,8 @@
 <li><a href="#2.2">Install Wizard</a></li>
 <li><a href="#2.3">Installing R</a></li>
 <li><a href="#2.4">Launching GRIME-AI</a></li>
+<li><a href="#2.5">Uninstalling GRIME-AI</a></li>
+
 </ul>
 
 <a id='2.1'></a><h2>Downloading GRIME-AI</h2>
