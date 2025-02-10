@@ -10,7 +10,7 @@
 </ul>
 
 <a id='2.1'></a><h2>Downloading GRIME-AI</h2>
-<p>Currently there is not a publicly available build of GRIME-AI. <!-- <a href="">click here</a></p>/>
+<p>Currently there is not a publicly available build of GRIME-AI. <!-- <a href="">click here</a></p> -->
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Install_Ex1.png" width="40%">
 
 <a id='2.2'></a><h2>Install Wizard</h2>
