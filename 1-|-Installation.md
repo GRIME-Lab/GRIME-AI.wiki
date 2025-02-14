@@ -11,11 +11,6 @@
 
 <a id='2.1'></a><h2>Downloading GRIME-AI</h2>
 <p>Currently there is not a publicly available build of GRIME-AI.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_1.jpg" width="40%">
-<p>Currently there is not a publicly available build of GRIME-AI.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_2.jpg" width="40%">
-<p>Currently there is not a publicly available build of GRIME-AI.</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_3.jpg" width="40%">
 
 <a id='2.2'></a><h2>Install Wizard</h2>
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
