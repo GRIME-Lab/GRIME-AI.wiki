@@ -15,6 +15,12 @@
 <a id='2.2'></a><h2>Install Wizard</h2>
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Install_Ex1.png" width="40%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_4.jpg" width="40%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_5.jpg" width="40%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_6.jpg" width="40%">
 
 <a id='2.3'></a><h2>Installing R</h2>
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
