@@ -45,7 +45,11 @@
 
 <a id='2.4'></a><h2>Launching GRIME-AI</h2>
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Install_Ex1.png" width="40%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_18.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_19.jpg" width="60%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_20.jpg" width="60%">
 
 <a id='2.5'></a><h2>Uninstalling GRIME-AI</h2>
 <p>To uninstall GRIME-AI and all of its components, start by going to 'Add or Remove Programs'.</p>
