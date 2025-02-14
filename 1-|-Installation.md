@@ -13,15 +13,15 @@
 <p>Currently there is not a publicly available build of GRIME-AI.</p>
 
 <a id='2.2'></a><h2>Install Wizard</h2>
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>Select the language in which you would like the installer to use during the installation process.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Install_Ex1.png" width="40%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>The installation is password-protected. Enter the required password in the provided field and click Next to proceed.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_4.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>Choose any optional tasks, such as creating a desktop shortcut. If you don’t need one, leave it unchecked and click Next.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_5.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>The setup confirms that everything is ready for installation. Click Install to begin the process.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_6.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>The setup will extract and install files for GRIME-AI. Wait for the progress bar to complete.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_7.jpg" width="50%">
 
 <a id='2.3'></a><h2>Installing R</h2>
