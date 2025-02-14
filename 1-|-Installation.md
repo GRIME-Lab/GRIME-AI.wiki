@@ -21,10 +21,24 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_5.jpg" width="50%">
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_6.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_7.jpg" width="50%">
 
 <a id='2.3'></a><h2>Installing R</h2>
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Install_Ex1.png" width="40%">
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_8.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_9.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_10.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_11.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_12.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_13.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_14.jpg" width="50%">
 
 <a id='2.4'></a><h2>Launching GRIME-AI</h2>
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
