@@ -39,6 +39,14 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_13.jpg" width="50%">
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_14.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_15.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_16.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_17.jpg" width="50%">
+<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_18.jpg" width="50%">
 
 <a id='2.4'></a><h2>Launching GRIME-AI</h2>
 <p>GRIME-AI can be found here: <a href="">click here</a></p>
