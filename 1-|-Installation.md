@@ -25,12 +25,12 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Install_Ex1.png" width="40%">
 
 <a id='2.5'></a><h2>Uninstalling GRIME-AI</h2>
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>To uninstall GRIME-AI and all of its components, start by going to 'Add or Remove Programs'.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Uninstall_Ex1.png" width="40%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>Next, in the search bar, type in 'GRIME-AI'.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Uninstall_Ex2.png" width="40%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>On the right side of the GRIME-AI icon, select the icon with three dots. This should prompt a dropdown menu. From there, click 'uninstall'.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Uninstall_Ex3.png" width="40%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>By clicking the uninstall button, GRIME-AI's native uninstaller will open.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Uninstall_Ex4.png" width="40%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>Finally, select 'Yes' when asked if you would like to uninstall GRIME-AI.</p>
