@@ -44,12 +44,13 @@
 
 
 <a id='2.4'></a><h2>Launching GRIME-AI</h2>
-<p>R launches in a terminal, confirming successful installation.</p>
+<p>The GRIME-AI installation finishes. Click Finish to exit, and then start GRIME-AI. Or check 'Launch GRIME-AI' and click Finish.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_18.jpg" width="50%">
-<p>The GRIME-AI installation finishes. Click Finish to exit.</p>
+<p>GRIME-AI starts, displaying a terminal window and the startup logo.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_19.jpg" width="60%">
-<p>GRIME-AI starts, displaying the startup logo.</p>
+<p>The software interface appears, allowing access to various tools and datasets.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_20.jpg" width="60%">
+<p>Congratulations, GRIME-AI has been installed!</p>
 
 <a id='2.5'></a><h2>Uninstalling GRIME-AI</h2>
 <p>To uninstall GRIME-AI and all of its components, start by going to 'Add or Remove Programs'.</p>
