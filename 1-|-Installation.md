@@ -25,30 +25,30 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_7.jpg" width="50%">
 
 <a id='2.3'></a><h2>Installing R</h2>
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>R is a free, open-source programming language for statistical analysis, data visualization, and machine learning. The GRIME-AI installation requires R for Windows. Read the information provided and click Next.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_8.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>The default installation location for R is shown. If you want a different location, browse and select a folder, then click Next.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_9.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>If R is already installed, the setup will ask if you want to continue installing in the same folder. Click Yes to proceed.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_10.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>Choose which components of R to install. The default selection includes main files, 64-bit files, and message translations. Click Next to continue.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_11.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>Choose whether to customize the R startup options. Select No (accept defaults) unless you have specific preferences, then click Next.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_12.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>Select additional tasks like associating R with .RData files and saving the version number in the registry.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_13.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>The setup extracts and installs R files. Wait for the process to finish.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_14.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>The R installation is complete. Click Finish.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_15.jpg" width="50%">
 
 
 <a id='2.4'></a><h2>Launching GRIME-AI</h2>
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>R launches in a terminal, confirming successful installation.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_18.jpg" width="50%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>The GRIME-AI installation finishes. Click Finish to exit.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_19.jpg" width="60%">
-<p>GRIME-AI can be found here: <a href="">click here</a></p>
+<p>GRIME-AI starts, displaying the startup logo.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_20.jpg" width="60%">
 
 <a id='2.5'></a><h2>Uninstalling GRIME-AI</h2>
