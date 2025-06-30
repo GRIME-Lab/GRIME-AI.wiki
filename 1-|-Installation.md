@@ -47,7 +47,7 @@
 <a id='2.4'></a><h2>Launching GRIME AI</h2>
 <p>The GRIME AI installation finishes. Click Finish to exit, and then start GRIME AI. Or check 'Launch GRIME AI' and click Finish.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_18.jpg" width="50%">
-<p>GRIME-AI starts, displaying a terminal window and the startup logo.</p>
+<p>GRIME AI starts, displaying a terminal window and the startup logo.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_19.jpg" width="60%">
 <p>The software interface appears, allowing access to various tools and datasets.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_20.jpg" width="60%">
