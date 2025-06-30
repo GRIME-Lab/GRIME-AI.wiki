@@ -13,10 +13,10 @@
 
 <a id="3.0"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Folder_Operations_Nav_Thumb.png' width="4%"> Fetch Image List</h2>
 <p><strong>Fetch Image List</strong> grabs a chosen folder to be used for several processes within GRIME AI.</p>
-<p>The <strong>Fetch Image List</strong> tool can also be accessed from the navigation bar: <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Navigation_Nav_Thumb.png' width="4%"></p>
 <p>After selecting a folder and hitting Fetch Image List, a progress bar should appear. When the progress bar is completed, the following window should appear:</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png" width="35%">
 <p><strong>Image Index</strong> corresponds to the current image within the folder. To preview the image of the selected index, go to the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, located on the navigation bar.</p>
+<p>The <strong>Image Navigation</strong> tool can also be accessed from the navigation bar: <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Navigation_Nav_Thumb.png' width="4%"></p>
 <p>The <strong>Reset Index</strong> button sets the Image Index back to 1.</p>
 <p><strong>Play</strong> increases the index incrementally until it reaches the max value, or is stopped by the <strong>STOP</strong> button. <em>(Feature not working as of 0.0.5.11d)</em></p>
 <p><strong>Images Retrieved</strong> displays the number of images retrieved from the selected folder.</p>
