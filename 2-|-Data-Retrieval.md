@@ -27,6 +27,7 @@
 <p>A start and end date must be selected from the corresponding dropdown menus, as seen in the image below. Leaving the start and end time at 0 pulls all available images and data from each day in the selected time range.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-NEON-Download-Manager-Ex2.PNG" width="90%">
 <p>To download the images, choose a file path using the Browse button, and then click <strong>Download</strong>.</p>
+<p><em><strong>Note:</strong> USGS image files may be named with Coordinated Universal Time (UTC), rather than the current time when an image was taken. Therefore, a use may need to adjust times specified for image retrieval or manually remove images that are downloaded from outside of the target time range.</em></p>
 
 
 <a id='2.4'></a><h2>Local Files</h2>
