@@ -30,7 +30,7 @@
 
 <a id="6.2"></a><h2>COCO Generation</h2>
 
-<p>The <strong>COCO Generation</strong> tab allows a user to generate a COCO mask using a folder of images.</p>
+<p>The <strong>COCO Generation</strong> tab allows a user to generate a COCO file for a folder of images.</p>
 
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/model-training-segmentimages-tab3-screenshot.png" width="70%">
 
