@@ -2,7 +2,7 @@
 <p><em>Below are the tools associated with model deployment in GRIME AI:</em></p>
 <ul>
 <li><a href="#6.0">Segment Images</a></li>
-<li><a href="#6.1">Model Training</a></li>
+<li><a href="#6.1">Model Building</a></li>
 <li><a href="#6.2">COCO Generation</a></li>
 </ul>
 
