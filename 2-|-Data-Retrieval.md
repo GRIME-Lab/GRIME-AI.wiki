@@ -1,18 +1,18 @@
 <h2>Data Retrieval Index</h2>
 <p><em>Below are the tools associated with data retrieval in GRIME AI:</em></p>
 <ul>
-<li><a href="#2.1">NEON Downloader</a></li>
-<li><a href="#2.2">USGS Downloader</a></li>
+<li><a href="#2.1">NEON Sites</a></li>
+<li><a href="#2.2">USGS Sites</a></li>
 <li><a href="#2.3">How to use Downloaders</a></li>
 <li><a href="#2.4">Local Files</a></li>
 </ul>
 
-<a id='2.1'></a><h2>NEON Downloader</h2>
+<a id='2.1'></a><h2>NEON Sites</h2>
 <p>The <strong>NEON Sites</strong> tab allows you to select from one of dozens of NEON sites and select its corresponding data for local download.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png" width="65%">
 
-<a id='2.2'></a><h2>USGS Downloader</h2>
-<p>The <strong>USGS Sites</strong> tab allows you to select a site for image and data product extraction from dozens of sites on the USGS HIVIS network.</p><br>
+<a id='2.2'></a><h2>USGS Sites</h2>
+<p>The <strong>USGS Sites</strong> tab allows a user to select a site for image and data product extraction from hundreds of sites on the USGS HIVIS network. If available, corresponding discharge and gage height are automatically downloaded to a Data folder.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-USGS_Sites-Tab-Ex.png" width="65%">
 
 <a id='2.3'></a><h2>How to use Downloaders</h2>
