@@ -25,7 +25,9 @@
     <h2 id="section2">Overview</h2>
     <p>GRIME-AI is an open-source software package developed to support ecohydrological research and education. The software leverages ground-based time-lapse imagery to provide scientists and researchers with efficient workflows for data retrieval, preparation, exploration, and model building. </p>
 <h2 id="section2">Wiki Note</h2>
-    <p>Many of the headers in this Wiki will have a green icon next to them, like so: <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Circle_Green.png' width="2.5%"> This means that the Tool can be found in the main GRIME-AI navigation bar. <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME_AI_Navbar_Thumbnails.png' width="30%"></p>
+    <p>Many of the headers in this Wiki will have a green icon next to them, like so: <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Circle_Green.png' width="2.5%"> This means that the Tool can be found in the main GRIME-AI navigation bar. <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME_AI_Navbar_Thumbnails.png' width="30%">
+
+Most of the wiki was created during GRIME-AI Version: 0.0.5.11d. The exception is the Model Deployment page, which was updated during GRIME-AI release Version 0.0.6.0 (beta 4).</p>
 </div>
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
