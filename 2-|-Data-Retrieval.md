@@ -17,6 +17,7 @@
 
 <a id='2.3'></a><h2>How to use Downloaders</h2>
 <p>After selecting a site to extract images from using either the NEON or USGS sites list, go to to the corresponding Download Manager tab.</p>
+<p>The <strong>USGS Download Manager</strong> tab allows a user to specify start and end dates and times for image retrieval.</p>
 <p>Below is an example of the <strong>NEON Download Manager</strong>.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG" width="45%">
 
