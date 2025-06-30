@@ -1,5 +1,5 @@
 <h2>Data Preparation Index</h2>
-<p><em>Below are the tools associated with data preparation in GRIME-AI:</em></p>
+<p><em>Below are the tools associated with data preparation in GRIME AI:</em></p>
 <ul>
 <li><a href="#3.0">Fetch Image List</a></li>
 <li><a href="#3.1">Create GIF</a></li>
@@ -12,7 +12,7 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="80%">
 
 <a id="3.0"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Navigation_Nav_Thumb.png' width="4%"> Fetch Image List</h2>
-<p><strong>Fetch Image List</strong> grabs a chosen folder to be used for several processes within GRIME-AI.</p>
+<p><strong>Fetch Image List</strong> grabs a chosen folder to be used for several processes within GRIME AI.</p>
 <p>After selecting a folder and hitting Fetch Image List, a progress bar should appear. When the progress bar is completed, the following window should appear:</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Image-Navigation-Tab-Ex.png" width="35%">
 <p><strong>Image Index</strong> corresponds to the current image within the folder. To preview the image of the selected index, go to the Image Analysis tab <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_ImageAnalysisTab_Closeup.png'>, located on the navigation bar.</p>
