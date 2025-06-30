@@ -21,7 +21,7 @@
 <p>Below is an example of the <strong>NEON Download Manager</strong>.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Download-Manager.PNG" width="45%">
 
-<p>When using the NEON Download Manager, data from the rightmost column on the NEON tab can be selected. See the below image for the steps involved in NEON site downloading.</p>
+<p>When using the NEON Download Manager, data from the NEON Site Products column on the NEON tab can be selected. See the below image for the steps involved in NEON site downloading.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_NEON_FullWindow_Visual.jpg" width="90%">
 <p>Next, proceed to the <strong>NEON Download Manager</strong> tab, where a date and time range must be selected.</p>
 <p>A start and end date must be selected from the corresponding dropdown menus, as seen in the image below. Leaving the start and end time at 0 pulls all available images and data from each day in the selected time range.</p>
@@ -31,7 +31,7 @@
 
 
 <a id='2.4'></a><h2>Local Files</h2>
-<p>Certain features of GRIME AI allow the user to upload their own images for data analysis- like the Data Exploration tool, which is explained in the next page of the document. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%7C-Data-Preparation">Click here</a> to go there.</p><br>
+<p>Certain features of GRIME AI allow the user to upload their own images for data analysis, such as the Data Exploration tool, which is explained in the next page of the document. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%7C-Data-Preparation">Click here</a> to go there.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="90%">
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
