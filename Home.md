@@ -5,11 +5,6 @@
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png" width="60%">
 <p><em>(Latest GRIME AI Version: 0.0.6.0 (beta 4))</em></p>
 
-<div class="content">
-    <h2 id="section1">Overview</h2>
-<p>GRIME AI is an open-source software package developed to support ecohydrological research and education. The software leverages ground-based time-lapse imagery to provide users with efficient workflows for data retrieval, preparation, exploration, and model building. </p>
-<p>GRIME AI is the result of a collaboration with the University of Nebraska-Lincoln (UNL), University of Nebraska at Kearney (UNK), and the United States Geological Survey (USGS). It was started as the PhD project of John Stranzl. The development team includes specialists in hydrology, biology, computer science, and communication.</p>
-
 
 <div class="toc">
 
@@ -24,6 +19,11 @@
 </ul>
 
 </div>
+
+<div class="content">
+    <h2 id="section1">Overview</h2>
+<p>GRIME AI is an open-source software package developed to support ecohydrological research and education. The software leverages ground-based time-lapse imagery to provide users with efficient workflows for data retrieval, preparation, exploration, and model building. </p>
+<p>GRIME AI is the result of a collaboration with the University of Nebraska-Lincoln (UNL), University of Nebraska at Kearney (UNK), and the United States Geological Survey (USGS). It was started as the PhD project of John Stranzl. The development team includes specialists in hydrology, biology, computer science, and communication.</p>
 
 <h2 id="section2">Wiki Note</h2>
     <p>Many of the headers in this Wiki will have a green icon next to them, like so: <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/Circle_Green.png' width="2.5%"> This means that the Tool can be found in the main GRIME-AI navigation bar. <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME_AI_Navbar_Thumbnails.png' width="30%">
