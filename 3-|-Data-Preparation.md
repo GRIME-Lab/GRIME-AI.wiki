@@ -23,26 +23,28 @@
 <p><strong>Close</strong> exits the current window.</p>
 
 <a id="3.1"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Folder_Operations_Nav_Thumb.png' width="4%"> Create GIF</h2>
-<p>The <strong>Create GIF</strong> button makes a GIF using the folder that's selected under the Images Folder path.</p>
+<p>The <strong>Create GIF</strong> button makes a GIF using images from the selected folder.</p>
+<p>The GIF will be in a Videos folder that is created the first time the Create GIF or Create Videos button is used.</p>
 <p>The below GIF was created from a folder of 104 images using this feature.</p>
 [[https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_creategifbutton_ex_infiniteloop.gif]]
 
 <a id="3.2"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Folder_Operations_Nav_Thumb.png' width="4%"> Create Video</h2>
 <p>The <strong>Create Video</strong> button automatically creates a timelapse video using the images in the Images Folder path.</p>
-<p>The video can be found in the <em>Videos</em> folder, which is created after the first time the button is used. The new folder will be located in the Images Folder path.</p>
+<p>The video will be in a Videos folder that is created the first time the Create GIF or Create Videos button is used.</p>
+
 
 <a id="3.3"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Folder_Operations_Nav_Thumb.png' width="4%"> Composite Slice</h2>
 <p>The <strong>Composite Slice</strong> tool allows a user to slice a folder full of site images into thin columns. This can be helpful in many ways, like as a first approach to analyzing a site over time, or for extracting color data from different time periods.</p>
-<p>After clicking the Composite Slice button on the Data Exploration window, you should be met with the window below.</p>
+<p>After clicking the Composite Slice button on the Data Exploration window, a window similar to the following will appear.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Composite-Slice-Ex1.png" width="50%">
 
-<p>After choosing the position to create columns from, and the width of the slices, you can export the image.</p>
+<p>After choosing the position to create columns from, and the width of the slices, click Generate and the composite image will be exported.</p>
 <p>Below is an example of an image created using the Composite Slice feature, with the column in the center of the image.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg" width="70%">
 
 <a id="3.4"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Image_Triage_Nav_Thumb.png' width="4%"> Image Triage</h2>
 <p><strong>Image Triage</strong> allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
-<p>Image Triage can be found using the <strong>Folder Operations</strong> button in the Navbar, as previously mentioned, found by using its corresponding button on the navigation bar (see this section's header icon), or found under the <strong>Tools</strong> option on the top of the GRIME-AI window (see below image).</p>
+<p>Image Triage can be found using its associated button on the navigation bar, in the <strong>Data Exploration</strong> window, or under the <strong>Tools</strong> option on the top of the GRIME-AI window (see below image).</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Triage_Images_Tools_Screenshot.png" width="20%">
 <p>The below window should be seen when opening Image Triage.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Triage-Window-Ex.png" width="60%">
