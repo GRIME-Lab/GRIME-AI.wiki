@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-## Welcome to the GRIME Lab wiki!
+## Welcome to the GRIME-AI wiki!
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png" width="60%">
 <p><em>(GRIME-AI Version: 0.0.5.11d)</em></p>
 
