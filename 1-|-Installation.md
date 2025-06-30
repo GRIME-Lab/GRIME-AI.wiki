@@ -13,6 +13,7 @@
 <p>Currently there is not a publicly available build of GRIME AI.</p>
 
 <a id='2.2'></a><h2>Install Wizard</h2>
+<p>Before a new installation of GRIME AI, ensure previous versions are uninstalled from the machine.</p>
 <p>Select the language in which you would like the installer to use during the installation process.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Install_Ex1.png" width="40%">
 <p>The installation is password-protected. Enter the required password in the provided field and click Next to proceed.</p>
