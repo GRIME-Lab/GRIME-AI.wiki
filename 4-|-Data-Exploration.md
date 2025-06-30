@@ -14,11 +14,10 @@
 <hr>
 <p>This window has several options, which will be broken down into detail, starting with the <strong>Define ROI</strong> field.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_select_features_top_portion.PNG" width="30%">
-<p>A ROI is a <em>region of interest</em> used for visual analysis. Any number of ROIs can be created, to analyze different sections of an image.</p>
+<p>A ROI is a <em>region of interest</em> used for visual analysis. Any number of ROIs can be created to analyze different sections of an image.</p>
 <p>Each ROI should be given a name, to be typed into the <strong>Name</strong> field. Although the names are arbitrary, descriptive names are recommended.</p>
 <p><strong>Color Clusters</strong>, located to the right of the Name field, are used to find average colors within the ROI. By increasing or decreasing the amount, more or fewer color clusters will be shown.</p>
-<p>The <strong>Shape</strong> field changes the shape of the ROI to be used. Currently there are two options: Rectangle, and Ellipse. These are self explanatory, and one can be chosen per ROI.</p>
-<p>The final fields are for quality of life.</p>
+<p>The <strong>Shape</strong> field changes the shape of the ROI to be used. Currently there are two options: Rectangle and Ellipse, and one can be chosen per ROI.</p>
 <p><strong>Display ROIs</strong> displays an outline of the ROI on the left window of the Image Analysis tab. <strong>Display ROI Colors</strong> displays the colors from the color cluster in the right window of the Image Analysis tab. <strong>Delete All ROIs</strong> wipes all current ROIs.<p>
 
 <hr>
@@ -40,7 +39,7 @@
 <li><strong>GCC (Greenness Index)</strong></li>
 <li><strong>GLI (Green Leaf Index)</strong></li>
 <li><strong>ExG (Excess Green Index)</strong></li>
-<li><strong>NDVI (Norm. Dif. Veg. Index)</strong></li>
+<li><strong>NDVI (Normalized Difference Vegetation Index)</strong></li>
 </ol>
 </ul>
 <p><strong>Build Feature File</strong> creates a CSV with all selected features after being analyzed.</p>
@@ -53,7 +52,7 @@
 <p><strong>Canny</strong> is the standard edge detection algorithm. It has a high computing cost, but can be more accurate than Sobel. It works by first applying a Gaussian filter to an image, and then finding edges by comparing gradients of pixels in the image.</p>
 <p>Three values are adjustable under the Canny edge detection method: HIGH Threshold, Low Threshold, and Order of Kernel.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_canny_window_screenshot.png">
-<p>The process of finding the upper and lower thresholds is called <em>hysteresis</em>. It's also the final process in Canny edge detection.</p>
+<p>The process of finding the upper and lower thresholds is called <em>hysteresis</em>. It is also the final process in Canny edge detection.</p>
 <p>From the OpenCV official documentation:<ul>
 <li><strong>HIGH Threshold: </strong>If a pixel gradient is higher than the upper threshold, the pixel is accepted as an edge.</li>
 <li><strong>Low Threshold: </strong>If a pixel gradient value is below the lower threshold, then it is rejected.</li>
