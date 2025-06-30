@@ -2,7 +2,7 @@
 <p><em>Below are the tools associated with model deployment in GRIME AI:</em></p>
 <ul>
 <li><a href="#6.0">Segment Images</a></li>
-<li><a href="#6.1">Model Building</a></li>
+<li><a href="#6.1">Model Training</a></li>
 <li><a href="#6.2">COCO Generation</a></li>
 </ul>
 
@@ -18,8 +18,8 @@
 </ul>
 </ul>
 
-<a id="6.1"></a><h2>Model Building</h2>
-<p>The <strong>Model Building</strong> tab allows for the building of automatic image segmentation models using a ground truth annotation file (in COCO format).</p>
+<a id="6.1"></a><h2>Model Training</h2>
+<p>The <strong>Model Training</strong> tab allows for the building of automatic image segmentation models using a ground truth annotation file (in COCO format).</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/model-training-grimeai-screenshot.png" width="70%">
 <ul>
 <li>A user can enter a file path to a folder using the top navigation bar. The directory can have one or more folders with images.</li>
