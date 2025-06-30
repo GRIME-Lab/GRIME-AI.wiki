@@ -56,7 +56,7 @@
 <a id='2.5'></a><h2>Uninstalling GRIME AI</h2>
 <p>To uninstall GRIME AI and all of its components, start by going to 'Add or Remove Programs'.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Uninstall_Ex1.png" width="40%">
-<p>Next, in the search bar, type in 'GRIME-AI'.</p>
+<p>Next, in the search bar, type in 'GRIME AI'.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Uninstall_Ex2.png" width="60%">
 <p>On the right side of the GRIME AI icon, select the icon with three dots. This should prompt a dropdown menu. From there, click 'uninstall'.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Uninstall_Ex3.png" width="40%">
