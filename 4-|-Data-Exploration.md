@@ -1,5 +1,5 @@
 <h2>Data Exploration Index</h2>
-<p><em>Below are the tools associated with data exploration in GRIME-AI:</em></p>
+<p><em>Below are the tools associated with data exploration in GRIME AI:</em></p>
 <ul>
 <li><a href="#4.1">Color Segmentation</a></li>
 <li><a href="#4.2">Edge Detection</a></li>
