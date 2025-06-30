@@ -1,5 +1,5 @@
 <h2>Data Retrieval Index</h2>
-<p><em>Below are the tools associated with data retrieval in GRIME-AI:</em></p>
+<p><em>Below are the tools associated with data retrieval in GRIME AI:</em></p>
 <ul>
 <li><a href="#2.1">USGS Downloader</a></li>
 <li><a href="#2.2">NEON Downloader</a></li>
@@ -29,7 +29,7 @@
 
 
 <a id='2.4'></a><h2>Local Files</h2>
-<p>Certain features of GRIME-AI allow the user to upload their own images for data analysis- like the Data Exploration tool, which is explained in the next page of the document. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%7C-Data-Preparation">Click here</a> to go there.</p><br>
+<p>Certain features of GRIME AI allow the user to upload their own images for data analysis- like the Data Exploration tool, which is explained in the next page of the document. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%7C-Data-Preparation">Click here</a> to go there.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Data-Exploration-Tab.png" width="90%">
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
