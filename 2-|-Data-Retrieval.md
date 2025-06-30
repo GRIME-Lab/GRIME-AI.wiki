@@ -8,7 +8,7 @@
 </ul>
 
 <a id='2.1'></a><h2>NEON Sites</h2>
-<p>The <strong>NEON Sites</strong> tab allows you to select from one of dozens of NEON sites and select its corresponding data for local download.</p><br>
+<p>The <strong>NEON Sites</strong> tab allows a user select from one of dozens of NEON sites and select its corresponding data for local download.</p><br>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI-Neon-Tab-Ex.png" width="65%">
 
 <a id='2.2'></a><h2>USGS Sites</h2>
