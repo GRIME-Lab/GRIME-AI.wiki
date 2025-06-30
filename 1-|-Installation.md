@@ -63,3 +63,5 @@
 <p>By clicking the uninstall button, GRIME AI's native uninstaller will open.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Uninstall_Ex4.png" width="40%">
 <p>Finally, select 'Yes' when asked whether to uninstall GRIME AI.</p>
+
+<br><p><a href="#start-of-content">Back to Top</a></p>
