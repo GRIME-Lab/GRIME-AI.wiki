@@ -11,11 +11,11 @@
 <h2>Table of Contents</h2>
 <ul>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki">Home</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%7C-Installation">1 | Installation</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%7C-Data-Retrieval">2 | Data Retrieval</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%7C-Data-Preparation">3 | Data Preparation</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-%7C-Data-Exploration">4 | Data Exploration</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-%7C-Model-Building">5 | Model Building</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%7C-Installation">1 -- Installation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%7C-Data-Retrieval">2 -- Data Retrieval</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%7C-Data-Preparation">3 -- Data Preparation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-%7C-Data-Exploration">4 -- Data Exploration</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-%7C-Model-Building">5 -- Model Building</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-%7C-Model-Deployment">6 | Model Deployment</a></li>
 </ul>
 
