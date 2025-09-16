@@ -2,7 +2,7 @@
 <html lang="en">
 
 ## Welcome to the GRIME AI wiki!
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI%20Logo.png" width="60%">
+<img src="graphics/GRIME-AI%20Logo.png" width="60%">
 <p><em>(Latest GRIME AI Version: 0.0.6.0 (beta 4))</em></p>
 
 
