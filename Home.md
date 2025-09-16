@@ -27,7 +27,7 @@
 <p>GRIME AI is the result of a collaboration with the University of Nebraska-Lincoln (UNL), University of Nebraska at Kearney (UNK), and the United States Geological Survey (USGS). It was started as the PhD project of John Stranzl. The development team includes specialists in hydrology, biology, computer science, and communication.</p>
 
 <h2 id="section2">Wiki Notes</h2>
-    <p>Some headers in this wiki will have a green icon in front of them. This means that the tool can be found in the main GRIME AI navigation bar. <img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME_AI_Navbar_Thumbnails.png' width="30%">
+    <p>Some headers in this wiki will have a green icon in front of them. This means that the tool can be found in the main GRIME AI navigation bar. <img style='vertical-align:middle;' src='graphics/GRIME_AI_Navbar_Thumbnails.png' width="30%">
 
 Most of the wiki was created during GRIME AI Version: 0.0.5.11d. The exception is the Model Deployment page, which was updated during GRIME AI release Version 0.0.6.0 (beta 4).</p>
 </div>
