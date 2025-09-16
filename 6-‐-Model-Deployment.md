@@ -6,10 +6,10 @@
 <li><a href="#6.2">COCO Generation</a></li>
 </ul>
 
-<a id="6.0"></a><h2><img style='vertical-align:middle;' src='https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Green_Brain_Nav_Thumb.png' width="4%">Segment Images</h2>
+<a id="6.0"></a><h2><img style='vertical-align:middle;' src='graphics/GRIME-AI_Green_Brain_Nav_Thumb.png' width="4%">Segment Images</h2>
 
 <p>The <strong>Segment Images</strong> tab allows for automatic segmentation of images using locally stored machine learning models. Currently two model related file formats are supported: <em>.torch</em> and <em>.pth</em></p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/model-training-segmentimages-screenshot.png" width="70%">
+<img src="graphics/model-training-segmentimages-screenshot.png" width="70%">
 
 <ul>
 <li>Two <strong>Options</strong> are available for the labeling process</li>
@@ -20,7 +20,7 @@
 
 <a id="6.1"></a><h2>Model Training</h2>
 <p>The <strong>Model Training</strong> tab allows for the building of automatic image segmentation models using a ground truth annotation file (in COCO format).</p>
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/model-training-grimeai-screenshot.png" width="70%">
+<img src="graphics/model-training-grimeai-screenshot.png" width="70%">
 <ul>
 <li>A user can enter a file path to a folder using the top navigation bar. The directory can have one or more folders with images.</li>
 <li>Available image folders will be displayed on the left column. To begin training a model, the desired folders should be moved to the right column using the Move to Right button.</li>
@@ -32,7 +32,7 @@
 
 <p>The <strong>COCO Generation</strong> tab allows a user to generate a COCO file for a folder of images.</p>
 
-<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/model-training-segmentimages-tab3-screenshot.png" width="70%">
+<img src="graphics/model-training-segmentimages-tab3-screenshot.png" width="70%">
 
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
