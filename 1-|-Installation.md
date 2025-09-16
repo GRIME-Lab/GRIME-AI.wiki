@@ -14,9 +14,10 @@
 
 <a id='2.2'></a><h2>Install Wizard</h2>
 <p>Before a new installation of GRIME AI, ensure previous versions are uninstalled from the machine.</p>
+<p>At this time we STRONGLY RECOMMEND using all default directory settings when installing.</p>
 <p>Select the language for the installer to use.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/GRIME-AI_Install_Ex1.png" width="40%">
-<p>The installation may be password-protected. Enter the required password in the provided field and click Next to proceed.</p>
+
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_4.jpg" width="50%">
 <p>Choose any optional tasks, such as creating a desktop shortcut. If not needed, leave unchecked and click Next.</p>
 <img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/grime_install_5.jpg" width="50%">
