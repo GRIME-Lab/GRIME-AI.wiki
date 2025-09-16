@@ -6,8 +6,15 @@
 <li><a href="#5.3">Mask Editor</a></li>
 </ul>
 
-<a id="5.1"></a><h2>Train Model</h2>
-<p>The <strong>Train Model</strong> feature can accessed via the "Brain" (Deep Learning) Icon.</p>
+<a id="5.1"></a><h2>Model Training</h2>
+<p>The <strong>Model Training</strong> tab allows for the building of automatic image segmentation models using a ground truth annotation file (in COCO format).</p>
+<img src="https://github.com/JohnStranzl/GRIME-AI/blob/main/graphics/model-training-grimeai-screenshot.png" width="70%">
+<ul>
+<li>A user can enter a file path to a folder using the top navigation bar. The directory can have one or more folders with images.</li>
+<li>Available image folders will be displayed on the left column. To begin training a model, the desired folders should be moved to the right column using the Move to Right button.</li>
+<li>Several training parameters can be adjusted on the leftmost column to influence the outcome of the training.</li>
+<li>When all desired images and parameters are set, clicking the Train button will initiate the model training.</li>
+</ul>
 
 <a id="5.2"></a><h2>Extract Masks</h2>
 <p>The <strong>Extract COCO Masks</strong> feature can be found under the Tools option at the top of GRIME AI.</p>
