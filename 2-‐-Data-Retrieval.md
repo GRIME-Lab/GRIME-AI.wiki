@@ -1,4 +1,3 @@
-<h2>2 | Data Retrieval</h2>
 <p><em>Below are the tools associated with data retrieval in GRIME AI:</em></p>
 <ul>
 <li><a href="#2.1">NEON Sites</a></li>

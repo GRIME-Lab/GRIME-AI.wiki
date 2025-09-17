@@ -1,4 +1,3 @@
-<h2>3 | Data Preparation</h2>
 <p><em>Below are the tools associated with data preparation in GRIME AI:</em></p>
 <ul>
 <li><a href="#3.0">Fetch Image List</a></li>

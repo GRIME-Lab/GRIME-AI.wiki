@@ -1,4 +1,3 @@
-<h2>6 | Model Deployment</h2>
 <p><em>Below are the tools associated with model deployment in GRIME AI:</em></p>
 <ul>
 <li><a href="#6.0">Segment Images</a></li>

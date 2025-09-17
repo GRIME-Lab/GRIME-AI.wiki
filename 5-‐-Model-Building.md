@@ -1,4 +1,3 @@
-<h2>5 | Model Building</h2>
 <p><em>Below are the tools associated with model building in GRIME AI:</em></p>
 
 <ul>
