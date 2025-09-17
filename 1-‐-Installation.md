@@ -25,7 +25,7 @@
 <img src="graphics/grime_install_7.jpg" width="50%">
 
 <a id='2.3'></a><h2>Installing R</h2>
-<p>R is a free, open-source programming language for statistical analysis, data visualization, and machine learning. The GRIME AI installation requires R for Windows. Read the information provided and click Next.</p>
+<p>R is a free, open-source programming language for statistical analysis, data visualization, and machine learning. The GRIME AI installation requires R for Windows. The GRIME AI installer comes with the required version of R embedded in it. Read the information provided and click Next to install R.</p>
 <img src="graphics/grime_install_8.jpg" width="50%">
 <p>The default installation location for R is shown. If a different location is desired, browse and select a folder, then click Next.</p>
 <img src="graphics/grime_install_9.jpg" width="50%">
