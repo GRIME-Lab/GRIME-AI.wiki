@@ -46,11 +46,16 @@ If not needed, leave unchecked and click Next.</p>
 
 
 <a id='2.4'></a><h2>Launching GRIME AI</h2>
-<p>The GRIME AI installation finishes. Click Finish to exit, and then start GRIME AI. Or check 'Launch GRIME AI' and click Finish.</p>
+<p>The GRIME AI installation finishes. Click Finish to exit, and then start GRIME AI. 
+Or check 'Launch GRIME AI' and click Finish.</p>
 <img src="graphics/grime_install_18.jpg" width="50%">
 <p>GRIME AI starts, displaying a terminal window and the startup logo.</p>
 <img src="graphics/grime_install_19.jpg" width="60%">
 <p>The software interface appears, allowing access to various tools and datasets.</p>
+<p>NOTE: If you are working on a high-resolution screen and the sizing of various 
+GRIME AI components (e.g., buttons, text boxes) seem disproportionately large or small, 
+try dragging GRIME AI onto a lower-resolution external monitor. This often resolves resizing issues.
+</p>
 <img src="graphics/grime_install_20.jpg" width="60%">
 <p>Congratulations, GRIME AI has been installed!</p>
 
