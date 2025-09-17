@@ -2,8 +2,7 @@
 <p><em>Below are the tools associated with model deployment in GRIME AI:</em></p>
 <ul>
 <li><a href="#6.0">Segment Images</a></li>
-<li><a href="#6.1">Model Training</a></li>
-<li><a href="#6.2">COCO Generation</a></li>
+<li><a href="#6.1">COCO Generation</a></li>
 </ul>
 
 <a id="6.0"></a><h2><img style='vertical-align:middle;' src='graphics/GRIME-AI_Green_Brain_Nav_Thumb.png' width="4%">Segment Images</h2>
@@ -18,17 +17,7 @@
 </ul>
 </ul>
 
-<a id="6.1"></a><h2>Model Training</h2>
-<p>The <strong>Model Training</strong> tab allows for the building of automatic image segmentation models using a ground truth annotation file (in COCO format).</p>
-<img src="graphics/model-training-grimeai-screenshot.png" width="70%">
-<ul>
-<li>A user can enter a file path to a folder using the top navigation bar. The directory can have one or more folders with images.</li>
-<li>Available image folders will be displayed on the left column. To begin training a model, the desired folders should be moved to the right column using the Move to Right button.</li>
-<li>Several training parameters can be adjusted on the leftmost column to influence the outcome of the training.</li>
-<li>When all desired images and parameters are set, clicking the Train button will initiate the model training.</li>
-</ul>
-
-<a id="6.2"></a><h2>COCO Generation</h2>
+<a id="6.1"></a><h2>COCO Generation</h2>
 
 <p>The <strong>COCO Generation</strong> tab allows a user to generate a COCO file for a folder of images.</p>
 
