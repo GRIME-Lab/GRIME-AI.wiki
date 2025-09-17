@@ -11,15 +11,16 @@
 </ul>
 
 <a id='2.1'></a><h2>Downloading GRIME AI</h2>
-<p>Currently there is not a publicly available build of GRIME AI.</p>
+<p>The publicly available build of GRIME AI is available via:</p>
 
 <a id='2.2'></a><h2>Install Wizard</h2>
 <p>Before a new installation of GRIME AI, ensure previous versions are uninstalled from the machine.</p>
 <p>At this time we STRONGLY RECOMMEND using all default directory settings when installing.</p>
 <p>Select the language for the installer to use.</p>
 <img src="graphics/GRIME-AI_Install_Ex1.png" width="40%">
-<p>Choose any optional tasks, such as creating a desktop shortcut. If not needed, leave unchecked and click Next.</p>
-<img src="graphics/grime_install_5.jpg" width="50%">
+<p>Choose any optional tasks, such as install R and creating a desktop shortcut. 
+If not needed, leave unchecked and click Next.</p>
+<img src="graphics/GRIME-AI-Setup-Options-Including-R.png" width="50%">
 <p>The setup confirms that everything is ready for installation. Click Install to begin the process.</p>
 <img src="graphics/grime_install_6.jpg" width="50%">
 <p>The setup will extract and install files for GRIME AI. Wait for the progress bar to complete.</p>
