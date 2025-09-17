@@ -1,4 +1,4 @@
-<h2>4 | Data Exploration Index</h2>
+<h2>4 | Data Exploration</h2>
 <p><em>Below are the tools associated with data exploration in GRIME AI:</em></p>
 <ul>
 <li><a href="#4.1">Color Segmentation</a></li>

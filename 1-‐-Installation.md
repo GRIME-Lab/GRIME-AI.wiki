@@ -1,5 +1,4 @@
-<h1>1 | Installation</h1>
-<h2>Installation Index</h2>
+<h2>1 | Installation</h2>
 <p><em>Below are the steps involved with installing GRIME AI:</em></p>
 <ul>
 <li><a href="#2.1">Downloading GRIME AI</a></li>
