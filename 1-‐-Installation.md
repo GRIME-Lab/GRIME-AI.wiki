@@ -90,7 +90,7 @@ sequentially, as shown below.
 <img src="graphics/Splash_007.jpg" width="40%">
 <img src="graphics/GRIME-AI Logo.png" width="30%">
 
-Then the GRIME AI interface should appear. If activity in the terminal 
+After the splash screens, the GRIME AI interface will appear. If activity in the terminal 
 stops for several minutes and you do not see the GRIME AI interface, check whether 
 the interface opened behind the terminal or on another screen.
 
@@ -100,10 +100,9 @@ Sage can be launched using the following command:
 ```
 sage
 ```
-GRIME AI and SAGE shortcuts are created during the installation process. 
-These can be used to launch GRIME AI and SAGE.
-
-<img src="graphics/GRIME-AI-and-SAGE-shortcuts.jpg" width="40%">
+GRIME AI and SAGE shortcuts are created during the installation 
+process and can be found on your desktop. 
+These can also be used to launch GRIME AI and SAGE.
 
 </p>
 
