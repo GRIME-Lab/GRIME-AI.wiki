@@ -103,7 +103,7 @@ sage
 GRIME AI and SAGE shortcuts are created during the installation process. 
 These can be used to launch GRIME AI and SAGE.
 
-<img src="graphics/GRIME AI and SAGE shortcuts.png" width="40%">
+<img src="graphics/GRIME-AI-and-SAGE-shortcuts.jpg" width="40%">
 
 </p>
 
