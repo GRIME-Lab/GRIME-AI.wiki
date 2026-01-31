@@ -3,8 +3,9 @@
 <li><a href="#2.1">Hardware Requirements</a></li>
 <li><a href="#2.2">Preparing for Installation</a></li>
 <li><a href="#2.3">Installing GRIME AI</a></li>
-<li><a href="#2.4">Updating GRIME AI</a></li>
-<li><a href="#2.5">Troubleshooting</a></li>
+<li><a href="#2.4">Launching GRIME AI</a></li>
+<li><a href="#2.5">Updating GRIME AI</a></li>
+<li><a href="#2.6">Troubleshooting</a></li>
 
 </ul>
 
@@ -42,7 +43,7 @@ the GRIME AI package.
 
 <a id='2.3'></a><h2>Installing GRIME AI</h2>
 <p>GRIME AI can be installed on Windows, Mac or Linux. As a free, open-source
-product, compatibility with all hardware configurations and processors.
+product, not all hardware configurations and processors are supported.
 
 NOTE: Some of the steps below could take <b>several minutes to complete.</b>
 
@@ -68,22 +69,45 @@ conda activate Insert_Desired_Environment_Name_Here
 download-sam2-checkpoints
 ```
 
-4. After SAM2 installation checkpoints are completed, run the following to start GRIME AI:
+4. After SAM2 installation checkpoints are completed, you can launch GRIME AI
+using Anaconda Prompt or using shortcuts installed on your desktop.
+
+</p>
+
+<a id='2.4'></a><h2>Launching GRIME AI</h2>
+<p>
+To launch GRIME AI in Anaconda Prompt, use the following:
 
 ```
 grime-ai
 ```
 
-As GRIME AI starts up, you should see activity in the terminal (Anaconda prompt) as GRIME AI loads and performs diagnostics on the public repository connections. Within 30 seconds to a couple minutes, you should see two splash screens appear sequentially. Then the GRIME AI interface should appear. If activity in the terminal stops for several minutes and you do not see the GRIME AI interface, check whether the interface opened behind the terminal or on another screen.
+As GRIME AI starts up, you should see activity in the terminal (Anaconda prompt) as 
+GRIME AI loads and performs diagnostics on the public repository connections. 
+Within 30 seconds to a couple minutes, you should see two splash screens appear 
+sequentially, as shown below. 
 
-5. In the future, you may want to update to the latest version of GRIME AI. To do so, run the following in Anaconda prompt:
+<img src="graphics/Splash_007.jpg" width="40%">
+<img src="graphics/GRIME-AI Logo.png" width="30%">
+
+Then the GRIME AI interface should appear. If activity in the terminal 
+stops for several minutes and you do not see the GRIME AI interface, check whether 
+the interface opened behind the terminal or on another screen.
+
+The GRIME AI installation also includes Segmentation and Annotation for Geospatial Ecohydrology (SAGE). 
+Sage can be launched using the following command:
 
 ```
-conda update grime-ai
+sage
 ```
+GRIME AI and SAGE shortcuts are created during the installation process. 
+These can be used to launch GRIME AI and SAGE.
+
+<img src="graphics/GRIME AI and SAGE shortcuts.png" width="40%">
+
 </p>
 
-<a id='2.4'></a><h2>Updating GRIME AI</h2>
+<a id='2.5'></a><h2>Updating GRIME AI</h2>
 
 <p>
 In the future, you may want to update to the latest version of GRIME AI. To do so, run the following in Anaconda prompt:
@@ -97,7 +121,7 @@ this update command may differ.
 
 </p>
 
-<a id='2.5'></a><h2>Troubleshooting and FAQs</h2>
+<a id='2.6'></a><h2>Troubleshooting and FAQs</h2>
 <p>
 <b>Important note on GPU detection:</b>
 
