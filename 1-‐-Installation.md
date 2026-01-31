@@ -56,14 +56,23 @@ conda config --add channels conda-forge
 conda config --add channels grimelab
 conda create -n Insert_Desired_Environment_Name_Here grime-ai
 ```
+While the process may start slowly, you should see the following activity in the terminal.
 
-2. Then, activate your environment:
+<img src="graphics/conda-install-terminal-01.png" width="40%">
+<img src="graphics/conda-install-terminal-02.png" width="40%">
+
+Select "y" to continue.
+
+<img src="graphics/conda-install-terminal-03.png" width="80%">
+<img src="graphics/conda-install-terminal-05.png" width="80%">
+
+2. Following the instructions on the screen, first activate your environment:
 
 ```
 conda activate Insert_Desired_Environment_Name_Here
 ```
 
-3. With GRIME AI environment activated, run the command to install checkpoints:
+3. With the GRIME AI environment activated, run the command to install checkpoints, as described in the terminal:
 
 ```
 download-sam2-checkpoints
