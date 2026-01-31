@@ -115,7 +115,7 @@ In the future, you may want to update to the latest version of GRIME AI. To do s
 conda update grime-ai
 ```
 
-If you have added channels (see Step 1 of installation), 
+If you have not added channels (see Step 1 of installation), 
 this update command may differ.
 
 </p>
