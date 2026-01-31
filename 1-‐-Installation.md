@@ -1,17 +1,140 @@
-<p><em>Below are the steps involved with installing GRIME AI:</em></p>
+<p><h1>GRIME AI Installation</h1></p>
 <ul>
-<li><a href="#2.1">Downloading GRIME AI</a></li>
-<li><a href="#2.2">Install Wizard</a></li>
-<li><a href="#2.3">Installing R</a></li>
-<li><a href="#2.4">Launching GRIME AI</a></li>
-<li><a href="#2.5">Uninstalling GRIME AI</a></li>
+<li><a href="#2.1">Hardware Requirements</a></li>
+<li><a href="#2.2">Preparing for Installation</a></li>
+<li><a href="#2.3">Installing GRIME AI</a></li>
+<li><a href="#2.4">Updating GRIME AI</a></li>
+<li><a href="#2.5">Troubleshooting</a></li>
 
 </ul>
 
-<a id='2.1'></a><h2>Downloading GRIME AI</h2>
-<p>The publicly available build of GRIME AI is available via:</p>
+<a id='2.1'></a><h2>Hardware Requirements</h2>
+<p>Taking full advantage of AI capabilities of GRIME AI requires a GPU 
+with at least <b>16GB of VRAM (or equivalent for Mac)</b>. 
 
-<a id='2.2'></a><h2>Install Wizard</h2>
+Data downloads and other basic GRIME AI functions can be completed with 
+lower-powered GPUs, but the process may be slow and AI-related tasks 
+like tuning segmentation models may not work or will take a prohibitively 
+long time.</p>
+
+<a id='2.2'></a><h2>Preparing for Installation</h2>
+<p>The latest versions of GRIME AI are available as a Conda package:
+
+https://anaconda.org/channels/GRIMELab/packages/grime-ai/overview 
+
+GRIME AI installation requires Anaconda.
+
+If you do not have Anaconda, you will need to install Miniconda or 
+the full Anaconda version before installing GRIME AI. We recommend 
+installing the full version unless you are already using Miniconda.
+
+You can download Miniconda or Anaconda Distribution here: 
+https://www.anaconda.com/download/success. 
+
+For simplicity, we will assume you have access to an Anaconda Prompt 
+after installing Anaconda. In Windows, this can be found by searching 
+Programs for “Anaconda prompt.” For OS X, you may need to use 
+the OS X terminal if Anaconda prompt is not available.
+
+Then, use the Anaconda Prompt and the instructions below to install 
+the GRIME AI package. 
+</p>
+
+<a id='2.3'></a><h2>Installing GRIME AI</h2>
+<p>GRIME AI can be installed on Windows, Mac or Linux. As a free, open-source
+product, compatibility with all hardware configurations and processors.
+
+NOTE: Some of the steps below could take <b>several minutes to complete.</b>
+
+1. Open the Anaconda prompt and paste in the following commands.
+These commands set configurations, create an environment 
+(with the name of your choice), and installs the GRIME AI Conda package.
+
+```
+conda config --add channels conda-forge
+conda config --add channels grimelab
+conda create -n Insert_Desired_Environment_Name_Here grime-ai
+```
+
+2. Then, activate your environment:
+
+```
+conda activate Insert_Desired_Environment_Name_Here
+```
+
+3. With GRIME AI environment activated, run the command to install checkpoints:
+
+```
+download-sam2-checkpoints
+```
+
+4. After SAM2 installation checkpoints are completed, run the following to start GRIME AI:
+
+```
+grime-ai
+```
+
+As GRIME AI starts up, you should activity in the terminal (Anaconda prompt) as GRIME AI loads and performs diagnostics on the public repository connections. Within 30 seconds to a couple minutes, you should see two splash screens appear sequentially. Then the GRIME AI interface should appear. If activity in the terminal stops for several minutes and you do not see the GRIME AI interface, check whether the interface opened behind the terminal or on another screen.
+
+5. In the future, you may want to update to the latest version of GRIME AI. To do so, run the following in Anaconda prompt:
+
+```
+conda update grime-ai
+```
+</p>
+
+<a id='2.4'></a><h2>Updating GRIME AI</h2>
+
+<p>
+In the future, you may want to update to the latest version of GRIME AI. To do so, run the following in Anaconda prompt:
+
+```
+conda update grime-ai
+```
+
+If you have added channels (see Step 1 of installation), 
+this update command may differ.
+
+</p>
+
+<a id='2.5'></a><h2>Troubleshooting and FAQs</h2>
+<p>
+<b>Important note on GPU detection:</b>
+
+Conda tries to detect if an environment has a GPU card or not. 
+If not, it will prefer to install CPU-only versions of packages 
+(i.e. PyTorch, etc.). If you need GPU support, you want to 
+double-check that it’s installing the GPU-enabled versions of 
+PyTorch and the related packages. Conda will print the list of 
+packages it intends to install – you can verify it’s using the 
+GPU versions by looking at the version string. For example:
+
+```
+pytorch conda-forge/linux-64::pytorch-2.8.0-cuda129_mkl_py312_had1c889_302
+```
+
+Notice the “cuda” in the string. That indicates GPU support. If it’s missing or says “cpu” instead then it’s the wrong version. In some cases, you may need to force conda to install the GPU variants. This can be done by using an alternate create command. Note that this exact command should work if you have run the “conda config” steps in Step 1 of installation (above).
+
+```
+CONDA_OVERRIDE_CUDA=12.9 conda create -n Insert_Desired_Environment_Name_Here grime-ai 'pytorch=*=cuda*'
+```
+</p>
+
+<p><h1>[DEPRECATED] Steps required to use the Windows Installer:</h1></p>
+<ul>
+<li><a href="#2.11">Downloading GRIME AI</a></li>
+<li><a href="#2.12">Install Wizard</a></li>
+<li><a href="#2.13">Installing R</a></li>
+<li><a href="#2.14">Launching GRIME AI</a></li>
+<li><a href="#2.15">Uninstalling GRIME AI</a></li>
+
+</ul>
+
+<a id='2.11'></a><h2>Downloading GRIME AI</h2>
+<p>The publicly available Windows installer for GRIME AI is available via request, 
+for special testing circumstances.</p>
+
+<a id='2.12'></a><h2>Install Wizard</h2>
 <p>Before a new installation of GRIME AI, ensure previous versions are uninstalled from the machine.</p>
 <p>At this time we STRONGLY RECOMMEND using all default directory settings when installing.</p>
 <p>Select the language for the installer to use.</p>
@@ -24,7 +147,7 @@ If not needed, leave unchecked and click Next.</p>
 <p>The setup will extract and install files for GRIME AI. Wait for the progress bar to complete.</p>
 <img src="graphics/grime_install_7.jpg" width="50%">
 
-<a id='2.3'></a><h2>Installing R</h2>
+<a id='2.13'></a><h2>Installing R</h2>
 <p>R is a free, open-source programming language for statistical analysis, data visualization, and machine learning. 
 The GRIME AI installation requires R for Windows. The GRIME AI installer already comes with the required version of R to install. 
 Read the information provided and click Next.</p>
@@ -45,7 +168,7 @@ Read the information provided and click Next.</p>
 <img src="graphics/grime_install_15.jpg" width="50%">
 
 
-<a id='2.4'></a><h2>Launching GRIME AI</h2>
+<a id='2.14'></a><h2>Launching GRIME AI</h2>
 <p>The GRIME AI installation finishes. Click Finish to exit, and then start GRIME AI. 
 Or check 'Launch GRIME AI' and click Finish.</p>
 <img src="graphics/grime_install_18.jpg" width="50%">
@@ -59,7 +182,7 @@ try dragging GRIME AI onto a lower-resolution external monitor. This often resol
 <img src="graphics/grime_install_20.jpg" width="60%">
 <p>Congratulations, GRIME AI has been installed!</p>
 
-<a id='2.5'></a><h2>Uninstalling GRIME AI</h2>
+<a id='2.15'></a><h2>Uninstalling GRIME AI</h2>
 <p>To uninstall GRIME AI and all of its components, start by going to 'Add or Remove Programs'.</p>
 <img src="graphics/GRIME-AI_Uninstall_Ex1.png" width="40%">
 <p>Next, in the search bar, type in 'GRIME AI'.</p>
