@@ -74,7 +74,7 @@ download-sam2-checkpoints
 grime-ai
 ```
 
-As GRIME AI starts up, you should activity in the terminal (Anaconda prompt) as GRIME AI loads and performs diagnostics on the public repository connections. Within 30 seconds to a couple minutes, you should see two splash screens appear sequentially. Then the GRIME AI interface should appear. If activity in the terminal stops for several minutes and you do not see the GRIME AI interface, check whether the interface opened behind the terminal or on another screen.
+As GRIME AI starts up, you should see activity in the terminal (Anaconda prompt) as GRIME AI loads and performs diagnostics on the public repository connections. Within 30 seconds to a couple minutes, you should see two splash screens appear sequentially. Then the GRIME AI interface should appear. If activity in the terminal stops for several minutes and you do not see the GRIME AI interface, check whether the interface opened behind the terminal or on another screen.
 
 5. In the future, you may want to update to the latest version of GRIME AI. To do so, run the following in Anaconda prompt:
 
