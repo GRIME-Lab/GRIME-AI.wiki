@@ -1,0 +1,1 @@
+Page with info to check hardware
