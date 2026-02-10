@@ -13,7 +13,7 @@
 <p>Taking full advantage of AI capabilities of GRIME AI requires a GPU 
 with at least 8GB of VRAM, <b>preferrably 16 GB VRAM</b> (dedicated GPU RAM, 
 or equivalent for Mac). 
-<a href="https://github.com/JohnStranzl/GRIME-AI.wiki/blob/01b93db0bf01621ca204acf927e7e2ab4e16eebe/8-%E2%80%90-FAQ.md">Instructions for checking VRAM on Windows</a>.
+<a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-%E2%80%90-FAQ#8.0">Instructions for checking VRAM on Windows</a>.
 
 Data downloads and other basic GRIME AI functions can be completed with 
 lower-powered GPUs, but the process may be slow and AI-related tasks 
