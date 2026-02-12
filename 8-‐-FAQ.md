@@ -1,4 +1,5 @@
-<p><em>Below are the tools associated with SAGE [under construction]:</em></p>
+<p><em>Below are links to frequently asked questions (FAQs) and answers.</em></p>
+
 <ul>
 <li><a href="#8.0">How do I check GPU VRAM on Windows?</a></li>
 </ul>
