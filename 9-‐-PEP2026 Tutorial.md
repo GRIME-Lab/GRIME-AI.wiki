@@ -1,10 +1,43 @@
 <p><em>COMING SOON: A brief tutorial for PEP2026 Participants!</em></p>
 
-<h3>If you're already curious and adventurous, you can follow the Wiki links below!</h3>
+<h3>If you're already curious and adventurous, you can follow the Wiki links and undeveloped instructions below!</h3>
 
 <ul>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%E2%80%90-Data-Retrieval#2.1">Try downloading images from NEON/Phenocam Sites</a>.</li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.0">Load your downloaded images in GRIME AI</a>.</li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.3">Create a Composite Slice image</a>.</li>
+<li><a href="#9.0">Tune a SAM2 Model</a>.</li>
 </ul>
+
+<a id="9.0"></a><h2>How tune a SAM2 model with GRIME AI</h2>
+
+<p>First, <a href="https://gaugecam.org/wp-content/uploads/PEP2026_sample_data/NEON.D13.COMO_TRAIN_data_only.zip">
+download a sample model training dataset</a>. Unzip the sample training data files, noting the location (file path) 
+of the uncompressed folder.</p>
+
+<p><img src="graphics/GRIME-AI_Green_Brain_Nav_Thumb.png" width="8%">
+Click the Deep Learning ("brain") icon on the GRIME AI toolbar.</p>
+
+<p>Use the browse button to navigate to the folder containing the uncompressed training data folder. <br>
+<img src="graphics/PEP2026_demo_select_model_training_data.png" width="100%"></p>
+
+<p>Move the training data folder into the Selected Images Folders window. 
+Be sure to select "Staff" from the dropdown label selector. For the first run, we
+suggest choosing <12 epochs in case model training is slow on your computer. Then, to 
+train a model, click the "Train" button.<br>
+<img src="graphics/PEP2026_demo_select_model_parameters.png" width="100%"></p>
+
+<p>After a few moments, a status wheel should appear. 
+Watch the debug terminal (black screen) to see the modeling process proceed. Please send us any errors you encounter!</p>
+
+<p>Once the model is complete, you should find it in the Documents folder on your computer. 
+There will also be model diagnostic plots and subfolders with example model outputs (image overlays).
+Check to see if the model was successful in identifying the staff gauge in these images!
+An example directory path is "C:\Users\tgilmore10\Documents\GRIME-AI\Models\sam2\20260121_114911_TEST_01".</p>
+
+
+
+
+
+
 
