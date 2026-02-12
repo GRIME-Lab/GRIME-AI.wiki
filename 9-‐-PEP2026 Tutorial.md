@@ -33,7 +33,7 @@ Watch the debug terminal (black screen) to see the modeling process proceed. Ple
 <p>Once the model is complete, you should find it in the Documents folder on your computer. 
 There will also be model diagnostic plots and subfolders with example model outputs (image overlays).
 Check to see if the model was successful in identifying the staff gauge in these images!
-An example directory path is "C:\Users\tgilmore10\Documents\GRIME-AI\Models\sam2\20260121_114911_TEST_01".</p>
+An example directory path is "C:\Users\computerusername\Documents\GRIME-AI\Models\sam2\20260121_114911_TEST_01".</p>
 
 
 
