@@ -15,17 +15,17 @@
 download a sample model training dataset</a>. Unzip the sample training data files, noting the location (file path) 
 of the uncompressed folder.</p>
 
-<p><img src="graphics/GRIME-AI_Green_Brain_Nav_Thumb.png" width="8%">
+<p><img src="graphics/GRIME-AI_Green_Brain_Nav_Thumb.png" width="3%">
 Click the Deep Learning ("brain") icon on the GRIME AI toolbar.</p>
 
 <p>Use the browse button to navigate to the folder containing the uncompressed training data folder. <br>
-<img src="graphics/PEP2026_demo_select_model_training_data.png" width="100%"></p>
+<img src="graphics/PEP2026_demo_select_model_training_data.png" width="80%"></p>
 
 <p>Move the training data folder into the Selected Images Folders window. 
 Be sure to select "Staff" from the dropdown label selector. For the first run, we
 suggest choosing <12 epochs in case model training is slow on your computer. Then, to 
 train a model, click the "Train" button.<br>
-<img src="graphics/PEP2026_demo_select_model_parameters.png" width="100%"></p>
+<img src="graphics/PEP2026_demo_select_model_parameters.png" width="80%"></p>
 
 <p>After a few moments, a status wheel should appear. 
 Watch the debug terminal (black screen) to see the modeling process proceed. Please send us any errors you encounter!</p>
