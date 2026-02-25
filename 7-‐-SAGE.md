@@ -198,9 +198,7 @@
 
 <a id="9.0"></a><h2>Extract Masks (Legacy – GRIME-AI Module)</h2>
 <img src="graphics/Disclaimer.png" width="20px" style="vertical-align:middle; margin-right:6px;">
-<strong>Note:</strong> The features below are currently part of GRIME-AI.
-
-They are being documented here because they are planned to be integrated into **SAGE** in future releases.
+<strong>Note:</strong> The features below are currently part of GRIME-AI.  They are being documented here because they are planned to be integrated into **SAGE** in future releases.
 
 <p>The <strong>Extract COCO Masks</strong> feature can be found under the Tools option at the top of GRIME AI.</p>
 <img src="graphics/GRIME-AI_Extract_Masks_Tool_Dropdown_Screenshot.png" width="20%">
