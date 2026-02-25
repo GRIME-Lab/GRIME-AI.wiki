@@ -17,6 +17,9 @@
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-%E2%80%90-Data-Exploration">4 - Data Exploration</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-%E2%80%90-Model-Building">5 - Model Building</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-%E2%80%90-Model-Deployment">6 - Model Deployment</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/7-%E2%80%90-SAGE">7 - SAGE</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-%E2%80%90-FAQ">8 - FAQ</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/9-%E2%80%90-PEP2026-Tutorial">9 - PEP2026 Tutorial</a></li>
 </ul>
 
 </div>
