@@ -197,7 +197,9 @@
 <hr>
 
 <a id="9.0"></a><h2>Extract Masks (Legacy – GRIME-AI Module)</h2>
-<img style='vertical-align:middle;' img src="graphics/Disclaimer.png" width="4%">**Note:** The features below are currently part of GRIME-AI.
+<img src="graphics/Disclaimer.png" width="20px" style="vertical-align:middle; margin-right:6px;">
+<strong>Note:</strong> The features below are currently part of GRIME-AI.
+
 They are being documented here because they are planned to be integrated into **SAGE** in future releases.
 
 <p>The <strong>Extract COCO Masks</strong> feature can be found under the Tools option at the top of GRIME AI.</p>
@@ -208,7 +210,8 @@ They are being documented here because they are planned to be integrated into **
 <p><strong>Annotation Images</strong> corresponding to the correct annotation file are also needed. A folder with the associated images should be selected.</p>
 
 <a id=""></a><h2><img style='vertical-align:middle;' src='graphics/GRIME-AI_Mask_Nav_Thumb.png' width="4%"> Mask Editor (Legacy – GRIME-AI Module)</h2>
-<img style='vertical-align:middle;' img src="graphics/Disclaimer.png" width="4%">**Note:** This editor exists in GRIME-AI and will eventually be unified within SAGE’s labeling framework.
+<img src="graphics/Disclaimer.png" width="20px" style="vertical-align:middle; margin-right:6px;">
+<strong>Note:</strong> This editor exists in GRIME-AI and will eventually be unified within SAGE’s labeling framework.
 
 <p>The mask editor allows for rudimentary segmentation of images. The popup window for the Mask tool can be seen below.</p>
 <img src="graphics/GRIME-AI-Mask-Editor-Tab.png" width="40%">
