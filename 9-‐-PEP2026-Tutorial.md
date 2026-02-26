@@ -3,17 +3,17 @@
 
 <p> When requesting your virtual desktop resources, enter the following settings:
 <ul>
-<li>Request RAM in GBs: 16 GB
-<li>Partition selection = gpu
-<li>GRES = gpu
+<li>Request RAM in GBs: 16 GB</li>
+<li>Partition selection = gpu</li>
+<li>GRES = gpu</li>
 </ul>
 </p>
 
 <p> Once the virtual desktop is launched, open the terminal (terminal emulator) and enter the following commands:
 <ul>
-<li>module purge
-<li>module load grime-ai
-<li>grime-ai
+<li>module purge</li>
+<li>module load grime-ai</li>
+<li>grime-ai</li>
 </ul>
 After a few seconds, you should see text appearing in the terminal window. After perhaps a minute, you should see the GRIME AI interface appear.
 </p>
@@ -24,6 +24,7 @@ After a few seconds, you should see text appearing in the terminal window. After
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%E2%80%90-Data-Retrieval#2.1">Try downloading images from NEON/Phenocam Sites</a>.</li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.0">Load your downloaded images in GRIME AI</a>.</li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.3">Create a Composite Slice image</a>.</li>
+[Optional, using sample data in ~/Documents/GRIME-AI/SAMPLE_DATASETS]
 <li><a href="#9.0">Tune a SAM2 Model</a>.</li>
 </ol>
 
