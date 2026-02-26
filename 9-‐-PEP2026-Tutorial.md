@@ -24,7 +24,7 @@ After a few seconds, you should see text appearing in the terminal window. After
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%E2%80%90-Data-Retrieval#2.1">Try downloading images from NEON/Phenocam Sites</a>.</li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.0">Load your downloaded images in GRIME AI</a>.</li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.3">Create a Composite Slice image</a>.</li>
-<li>**[Optional]**<a href="#9.0">Tune a SAM2 Model</a>.</li>
+<li>**[Optional]** <a href="#9.0">Tune a SAM2 Model</a>.</li>
 </ol>
 
 <a id="9.0"></a><h2>How to tune a SAM2 model with GRIME AI</h2>
