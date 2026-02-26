@@ -11,15 +11,15 @@
 <h2>Table of Contents</h2>
 <ul>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki">Home</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-%E2%80%90-Installation">1 - Installation</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%E2%80%90-Data-Retrieval">2 - Data Retrieval</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation">3 - Data Preparation</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-%E2%80%90-Data-Exploration">4 - Data Exploration</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-%E2%80%90-Model-Building">5 - Model Building</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-%E2%80%90-Model-Deployment">6 - Model Deployment</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/7-%E2%80%90-SAGE">7 - SAGE</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-%E2%80%90-FAQ">8 - FAQ</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/9-%E2%80%90-PEP2026-Tutorial">9 - PEP2026 Tutorial</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-Installation">1 - Installation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-Data-Retrieval">2 - Data Retrieval</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-Data-Preparation">3 - Data Preparation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-Data-Exploration">4 - Data Exploration</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-Model-Building">5 - Model Building</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment">6 - Model Deployment</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/7-SAGE">7 - SAGE</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-FAQ">8 - FAQ</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/9-PEP2026-Tutorial">9 - PEP2026 Tutorial</a></li>
 </ul>
 
 </div>
@@ -45,3 +45,4 @@ Most of the wiki was created during GRIME AI Version: 0.0.5.11d. The exception i
 <br><p><a href="#start-of-content">Back to Top</a></p>
 
 </html>
+
