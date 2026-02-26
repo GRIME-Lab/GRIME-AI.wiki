@@ -1,6 +1,6 @@
 
-<h3>If you are using browser-based computing resources, you can use your guest credentials and instructions at <a href="https://hcc.unl.edu/docs/open_ondemand/"> HCC OnDemand - HCC-DOCS </a> to log in and access your virtual desktop. 
-Note that guest credentials will not use Duo authentication.</h3>
+**If you are using browser-based computing resources, you can use your guest credentials and instructions at <a href="https://hcc.unl.edu/docs/open_ondemand/"> HCC OnDemand - HCC-DOCS </a> to log in and access your virtual desktop. **
+**Note that guest credentials will not use Duo authentication.**
 
 <ol>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%E2%80%90-Data-Retrieval#2.1">Try downloading images from NEON/Phenocam Sites</a>.</li>
