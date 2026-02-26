@@ -24,12 +24,12 @@ After a few seconds, you should see text appearing in the terminal window. After
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%E2%80%90-Data-Retrieval#2.1">Try downloading images from NEON/Phenocam Sites</a>.</li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.0">Load your downloaded images in GRIME AI</a>.</li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.3">Create a Composite Slice image</a>.</li>
-<li><a href="#9.0">**[Optional]** Tune a SAM2 Model</a>.</li>
+<li>**[Optional]**<a href="#9.0">Tune a SAM2 Model</a>.</li>
 </ol>
 
-<a id="9.0"></a><h2>How tune a SAM2 model with GRIME AI</h2>
+<a id="9.0"></a><h2>How to tune a SAM2 model with GRIME AI</h2>
 
-<p>First, <a href="https://gaugecam.org/wp-content/uploads/PEP2026_sample_data/NEON.D13.COMO_TRAIN_data_only.zip">
+<p>First, if using a virtual desktop, look in ~/Documents/GRIME-AI/SAMPLE_DATASETS to find a sample model training dataset. Or, if on your own computer, <a href="https://gaugecam.org/wp-content/uploads/PEP2026_sample_data/NEON.D13.COMO_TRAIN_data_only.zip">
 download a sample model training dataset</a>. Unzip the sample training data files, noting the location (file path) 
 of the uncompressed folder.</p>
 
