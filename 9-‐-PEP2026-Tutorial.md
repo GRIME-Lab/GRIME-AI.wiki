@@ -9,12 +9,13 @@
 </ul>
 </p>
 
-<p> When requesting your virtual desktop resources, enter the following settings:
+<p> Once the virtual desktop is launched, open the terminal (terminal emulator) and enter the following commands:
 <ul>
-<li>
-<li>
-<li>
+<li>module purge
+<li>module load grime-ai
+<li>grime-ai
 </ul>
+After a few seconds, you should see text appearing in the terminal window. After perhaps a minute, you should see the GRIME AI interface appear.
 </p>
 
 </a><h1>Try these steps to test out GRIME AI</h1>
