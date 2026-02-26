@@ -3,7 +3,7 @@
 
 <p> When requesting your virtual desktop resources, enter the following settings:
 <ul>
-<li>Request RAM in GBs: 16 GB</li>
+<li>Request RAM in GB: 16 GB</li>
 <li>Partition selection = gpu</li>
 <li>GRES = gpu</li>
 </ul>
