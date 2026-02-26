@@ -15,7 +15,7 @@ with at least 8GB of VRAM, <b>preferrably 16 GB VRAM</b> (dedicated GPU RAM on W
 Mac systems have shared RAM and likely require 24-32 GB of total RAM. 
 Note that we have not tested GRIME AI extensively on Mac at this time.
 
-<a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-%E2%80%90-FAQ#8.0">
+<a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-FAQ#8.0">
 Instructions for checking the amount of VRAM on Windows are included in our FAQ page</a>.
 
 Data downloads and other basic GRIME AI functions can be completed with 
