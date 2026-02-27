@@ -21,10 +21,10 @@ After a few seconds, you should see text appearing in the terminal window. After
 </a><h1>Try these steps to test out GRIME AI</h1>
 
 <ol>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-%E2%80%90-Data-Retrieval#2.1">Try downloading images from NEON/Phenocam Sites</a>.</li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.0">Load your downloaded images in GRIME AI</a>.</li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%E2%80%90-Data-Preparation#3.3">Create a Composite Slice image</a>.</li>
-<li>**[Optional]** <a href="#9.0">Tune a SAM2 Model</a>.</li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-Data-Retrieval#2.3">Try downloading images from NEON/Phenocam Sites</a>.</li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-Data-Preparation#3.0">Load your downloaded images in GRIME AI</a>.</li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-Data-Preparation#3.3">Create a Composite Slice image</a>.</li>
+<li>**[Optional]** <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-Model-Building">Tune a SAM2 Model</a>.</li>
 </ol>
 
 <a id="9.0"></a><h2>How to tune a SAM2 model with GRIME AI</h2>
@@ -53,7 +53,7 @@ There will also be model diagnostic plots and subfolders with example model outp
 Check to see if the model was successful in identifying the staff gauge in these images!
 An example directory path is "C:\Users\computerusername\Documents\GRIME-AI\Models\sam2\20260121_114911_TEST_01".</p>
 
-<p>More details about the model training and deployment can be found in <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-%E2%80%90-Model-Building"> GRIME-AI Model Building </a> and <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-%E2%80%90-Model-Deployment"> GRIME-AI Model Deployment </a>.
+<p>More details about the model training and deployment can be found in <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-Model-Building"> GRIME-AI Model Building </a> and <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment"> GRIME-AI Model Deployment </a>.
 
 
 

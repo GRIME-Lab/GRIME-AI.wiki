@@ -30,7 +30,7 @@
 
 
 <a id='2.4'></a><h2>Local Files</h2>
-<p>Certain features of GRIME AI allow the user to upload their own images for data analysis, such as the Data Exploration tool, which is explained in the next page of the document. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-%7C-Data-Preparation">Click here</a> to go there.</p><br>
+<p>Certain features of GRIME AI allow the user to upload their own images for data analysis, such as the Data Exploration tool, which is explained in the next page of the document. <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-Data-Preparation">Click here</a> to go there.</p><br>
 <img src="graphics/GRIME-AI-Data-Exploration-Tab.png" width="90%">
 
 <br><p><a href="#start-of-content">Back to Top</a></p>

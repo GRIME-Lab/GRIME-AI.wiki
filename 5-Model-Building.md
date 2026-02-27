@@ -46,7 +46,7 @@ a single period (".") may appear in the available image folders.</li>
 <li>The new models can be found in a folder named ‘sam2’ under ‘Models’ within the GRIME-AI folder. </li>
 <img src="graphics/GRIME-AI-ML-New-Model-location-Screenshot.png" width="75%">
 
-To begin using these new models see <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-%E2%80%90-Model-Deployment"> GRIME-AI Model Deployment </a> 
+To begin using these new models see <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment"> GRIME-AI Model Deployment </a> 
 </ul>
 
 
