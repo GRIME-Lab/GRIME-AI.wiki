@@ -9,7 +9,7 @@
 </ul>
 </p>
 
-<img src="graphics/Disclaimer.png" width="20px" style="vertical-align:middle; margin-right:6px;">
+<img src="graphics/Disclaimer.png" width="20px" style="vertical-align:bottom; margin-right:6px;">
 <strong>Note:</strong> The "Reservation = PEP2026" is not active yet, so when trying before workshop, you will not enter that info when requesting resources.
 It will be available during the workshop.
 
