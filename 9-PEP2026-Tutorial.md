@@ -2,7 +2,7 @@
 <p> If you are using browser-based computing resources, you can use your guest credentials and instructions at <a href="https://hcc.unl.edu/docs/Events/2026/pep2026/"> HCC OnDemand - HCC-DOCS </a> to log in and access your virtual desktop. Note that guest credentials will not use Duo authentication. Once logged in, proceed to the HCC OnDemand directions for starting up a virtual desktop. </p>
 
 <img src="graphics/Disclaimer.png" width="20px" style="vertical-align:bottom; margin-right:6px;">
-<strong>Note:</strong> The "Reservation = PEP2026" is not active yet, so when trying before workshop, you will not enter that info when requesting resources.
+<strong>Note:</strong> The "Reservation = pep2026" is not active yet, so when trying before workshop, you will not enter that info when requesting resources.
 It will be available during the workshop.
 
 <p> Once the virtual desktop is launched, open the terminal (terminal emulator) and enter the following commands:
