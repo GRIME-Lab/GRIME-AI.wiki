@@ -123,7 +123,7 @@ These can also be used to launch GRIME AI and SAGE.
 <a id='2.5'></a><h2>Updating GRIME AI</h2>
 
 <p>
-In the future, you may want to update to the latest version of GRIME AI. To do so, run the following in Anaconda prompt:
+In the future, you may want to update to the latest version of GRIME AI. To do so, run the following in Anaconda prompt (within the activated custom conda environment):
 
 ```
 conda update grime-ai
