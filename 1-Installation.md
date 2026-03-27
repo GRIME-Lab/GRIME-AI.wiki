@@ -1,3 +1,19 @@
+<p><h1>Deciding on a GRIME AI Version</h1>
+
+<p>GRIME AI is available as a Conda package, as described below. GRIME AI development 
+is active and ongoing, so there are two versions to consider. 
+
+<p>The <b>recommended version</b> is 
+the stable build, which can be installed using <a href="#2.3">Installing GRIME AI</a> instructions.
+
+<p>The nightly version is the development build, which is an untested version of GRIME AI. 
+Users may wish to use the development build to access or test new features. 
+The nightly version can be installed using <a href="#2.6">Installing GRIME AI Development Version</a> instructions.
+
+<p> For University of Nebraska affiliates using virtual resources, see 
+<a href="https://hcc.unl.edu/docs/applications/app_specific/running_grimeai/">
+instructions for accessing GRIME AI on high performance computing resources.</a>.
+
 <p><h1>GRIME AI Installation</h1></p>
 <ul>
 <li><a href="#2.1">Hardware Requirements</a></li>
@@ -5,7 +21,8 @@
 <li><a href="#2.3">Installing GRIME AI</a></li>
 <li><a href="#2.4">Launching GRIME AI</a></li>
 <li><a href="#2.5">Updating GRIME AI</a></li>
-<li><a href="#2.6">Troubleshooting</a></li>
+<li><a href="#2.6">Installing GRIME AI Development Version</a></li>
+<li><a href="#2.7">Troubleshooting</a></li>
 
 </ul>
 
@@ -123,7 +140,7 @@ These can also be used to launch GRIME AI and SAGE.
 <a id='2.5'></a><h2>Updating GRIME AI</h2>
 
 <p>
-In the future, you may want to update to the latest version of GRIME AI. To do so, run the following in Anaconda prompt (within the activated custom conda environment):
+In the future, you may want to update to the latest stable version of GRIME AI. To do so, run the following in Anaconda prompt (within the activated custom conda environment):
 
 ```
 conda update grime-ai
@@ -134,7 +151,46 @@ this update command may differ.
 
 </p>
 
-<a id='2.6'></a><h2>Troubleshooting and FAQs</h2>
+<a id='2.6'></a><h2>Installing GRIME AI Development Version</h2>
+
+<p>
+To install the nightly (development) version of GRIME AI, open the Anaconda Prompt and run the following command. 
+Note that "GRIME-AI-NIGHTLY" is a virtual environment name. This name can be changed to your preferred name, but it 
+should be different than the virtual environment used for the stable build of GRIME AI.
+
+```
+conda create -p GRIME-AI-NIGHTLY -c grimelab grimelab/label/dev::grime-ai 'pytorch=*=cuda*' python=3.12
+```
+
+Be sure to follow the instructions to download the SAM2 checkpoint files.
+
+Once installed, use one of the following commands to run GRIME AI or SAGE:
+
+```
+grime-ai
+```
+
+```
+sage
+```
+
+In subsequent sessions, you can run this version of GRIME AI using the following commands (substitute your virtual environment name as needed):
+
+```
+conda activate GRIME-AI-NIGHTLY
+grime-ai
+```
+
+If you want to update to the latest nightly version, use the following:
+
+```
+conda activate GRIME-AI-NIGHTLY
+conda install grimelab/label/dev::grime-ai
+```
+
+</p>
+
+<a id='2.7'></a><h2>Troubleshooting and FAQs</h2>
 <p>
 <b>Important note on GPU detection:</b>
 
