@@ -185,7 +185,7 @@ If you want to update to the latest nightly version, use the following:
 
 ```
 conda activate GRIME-AI-NIGHTLY
-conda install grimelab/label/dev::grime-ai
+conda update -c grimelab/label/dev grime-ai
 ```
 
 </p>
