@@ -8,7 +8,7 @@ python -m GRIME_AI.main <command> [options]
 
 This page documents two commands: [`segment`](#segment) and [`train`](#train).
 
-## segment
+## Segment
 
 Run inference with a trained GRIME AI model on a single image or a folder of images, writing masks and/or overlays to an output folder.
 
@@ -57,7 +57,7 @@ python -m GRIME_AI.main segment ^
   --threshold 0.35
 ```
 
-## train
+## Train
 
 Train or fine-tune a model from a site configuration, headless. All hyperparameters (learning-rate sweep, epochs, optimizer, splits, hold-out seasons, and so on) are read from the site config JSON, so the command itself takes only the config path and the model type.
 
