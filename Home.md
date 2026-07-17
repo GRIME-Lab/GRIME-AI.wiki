@@ -20,6 +20,7 @@
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/7-SAGE">7 - SAGE</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-FAQ">8 - FAQ</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/9-PEP2026-Tutorial">9 - PEP2026 Tutorial</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/10-Command-Line-Interface">1 - Command Line Interface (CLI)</a></li>
 </ul>
 
 </div>
