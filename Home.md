@@ -11,14 +11,14 @@
 <h2>Table of Contents</h2>
 <ul>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki">Home</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-Installation">1 - Installation</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-Data-Retrieval">2 - Data Retrieval</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-Data-Preparation">3 - Data Preparation</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-Data-Exploration">4 - Data Exploration</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-Model-Building">5 - Model Building</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment">6 - Model Deployment</a></li>
-<li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/10-Command-Line-Interface-(CLI)">7 - Command Line Interface (CLI)</a><li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/7-SAGE">8 - SAGE</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-FAQ">9 - FAQ</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-Installation">01 - Installation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-Data-Retrieval">02 - Data Retrieval</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-Data-Preparation">03 - Data Preparation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-Data-Exploration">04 - Data Exploration</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-Model-Building">05 - Model Building</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment">06 - Model Deployment</a></li>
+<li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/10-Command-Line-Interface-(CLI)">07 - Command Line Interface (CLI)</a><li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/7-SAGE">08 - SAGE</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-FAQ">09 - FAQ</a></li>
 <li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/Appendix-1-PEP2026-Tutorial">Appendix A - PEP2026 Tutorial</a></li>
 </li>
 </ul>
