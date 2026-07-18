@@ -19,8 +19,8 @@
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment">6 - Model Deployment</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/7-SAGE">7 - SAGE</a></li>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-FAQ">8 - FAQ</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/9-PEP2026-Tutorial">9 - PEP2026 Tutorial</a></li>
-<li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/10-Command-Line-Interface-(CLI)">10 - Command Line Interface (CLI)</a></li>
+<li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/10-Command-Line-Interface-(CLI)">10 - Command Line Interface (CLI)</a><li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/Appendix-1-PEP2026-Tutorial">Appendix A -- PEP2026 Tutorial</a></li>
+</li>
 </ul>
 
 </div>
