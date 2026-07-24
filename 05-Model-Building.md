@@ -66,12 +66,12 @@ The <b>Additional Parameters</b> section provides model-specific settings that c
 
 <div style="text-align:center; width:48%;">
 <b>Blob Filter</b><br><br>
-<img src="graphics/GRIME-AI-ML-Image-Processing-Blob-Filter-Screenshot.png" width="100%">
+<img src="graphics/GRIME-AI-ML-Image-Processing-Blob-Filter-Screenshot.png" width="30%">
 </div>
 
 <div style="text-align:center; width:48%;">
 <b>LoRA Hyperparameters</b><br><br>
-<img src="graphics/GRIME-AI-ML-Image-Processing-LoRA-Hyperparameters-Screenshot.png" width="100%">
+<img src="graphics/GRIME-AI-ML-Image-Processing-LoRA-Hyperparameters-Screenshot.png" width="30%">
 </div>
 
 </div>
