@@ -3,10 +3,10 @@
 <p>GRIME AI is available as a Conda package, as described below. GRIME AI development 
 is active and ongoing, so there are two versions to consider: stable build or nightly build. 
 
-<p>The stable build can be installed using <a href="#2.3">Installing GRIME AI</a> instructions.
+<p><b>NOTE: The nightly version is recommended to access the latest GRIME AI features,</b> 
+given the rapid development of GRIME AI at this time.
 
-<p><b>NOTE:</b> Given the rapid development of GRIME AI at this time, 
-<b> the nightly version is recommended to access the latest GRIME AI features.</b>
+<p>The stable build can be installed using the detailed <a href="#2.3">Installing GRIME AI</a> instructions.
 
 <p>The nightly version is the development build, which is an untested version of GRIME AI. 
 Users may wish to use the development build to access or test new features. 
