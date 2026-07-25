@@ -166,7 +166,15 @@ conda create -p GRIME-AI-NIGHTLY -c grimelab grimelab/label/dev::grime-ai 'pytor
 
 Be sure to follow the instructions to download the SAM2 checkpoint files.
 
-Once installed, use one of the following commands to run GRIME AI or SAGE:
+With the GRIME-AI-NIGHTLY environment activated, run the command to install checkpoints, 
+as described in the terminal:
+
+```
+download-sam2-checkpoints
+```
+
+Once installed, use one of the following commands to run GRIME AI or SAGE. SAGE can also
+be launched from the Tools menu in GRIME AI.
 
 ```
 grime-ai
