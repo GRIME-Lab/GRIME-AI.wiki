@@ -10,15 +10,15 @@
 <a id='2.1'></a><h2>NEON Sites</h2>
 <p>The <strong>NEON Sites</strong> tab allows a user to select a site for image/data retrieval 
 from one of dozens of NEON sites.</p><br>
-<img src="graphics/Data Retrieval - NEON Overview.jpg" width="65%">
+<img src="graphics/Data Retrieval - NEON Overview.jpg" width="85%">
 
 <a id='2.2'></a><h2>USGS Sites</h2>
 <p>The <strong>USGS Sites</strong> tab allows a user to select a site for image retrieval from hundreds of sites on the USGS HIVIS network.</p><br>
-<img src="graphics/Data Retrieval - USGS Overview.jpg" width="65%">
+<img src="graphics/Data Retrieval - USGS Overview.jpg" width="85%">
 
 <a id='2.3'></a><h2>PhenoCam Sites</h2>
 <p>The <strong>PhenoCam Sites</strong> tab allows a user to select a site for image retrieval from hundreds of sites on the PhenoCam network.</p><br>
-<img src="graphics/Data Retrieval - PhenoCam Overview.jpg" width="65%">
+<img src="graphics/Data Retrieval - PhenoCam Overview.jpg" width="85%">
 
 <a id='2.4'></a><h2>How to Use Downloaders</h2>
 <p>After selecting a camera site to download images/data from NEON, USGS or PhenoCam Site lists, 
@@ -30,8 +30,6 @@ provider site, and other data that is available. This information is provided fo
 <p>The <strong>Download Manager</strong> on each Site tab allows a user to specify start and end dates 
 and filter by time of day for image retrieval and other site products (for NEON sites). 
 For USGS sites, corresponding discharge and gage height are automatically downloaded to a Data folder.</p>
-<p>Below is an example of the <strong>NEON Download Manager</strong>.</p>
-<img src="graphics/GRIME-AI-Neon-Download-Manager.PNG" width="45%">
 
 <p>When using the NEON Download Manager, multiple NEON Site Products column on the NEON tab can be selected. 
 The image below shows multiple Site Products selected, a date range, and time of day filter (11:00-13:00) 
