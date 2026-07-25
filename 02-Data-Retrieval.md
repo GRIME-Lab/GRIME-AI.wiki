@@ -31,7 +31,7 @@ provider site, and other data that is available. This information is provided fo
 and filter by time of day for image retrieval and other site products (for NEON sites). 
 For USGS sites, corresponding discharge and gage height are automatically downloaded to a Data folder.</p>
 
-<p>When using the NEON Download Manager, multiple NEON Site Products column on the NEON tab can be selected. 
+<p>When using the NEON Download Manager, multiple NEON Site Products can be selected. 
 The image below shows multiple Site Products selected, a date range, and time of day filter (11:00-13:00) 
 entered in the NEON Download Manager.</p>
 <img src="graphics/Data Retrieval - NEON Download.jpg" width="90%">
