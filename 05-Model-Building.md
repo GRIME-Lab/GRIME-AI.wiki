@@ -99,7 +99,6 @@ Upon successful completion, the trained model and its associated metadata are au
 <img src="graphics/GRIME-AI-ML-New-Model-location-Screenshot.png" width="75%">
 
 To begin using these new models see <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment"> GRIME-AI Model Deployment </a> 
-</ul>
 
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
