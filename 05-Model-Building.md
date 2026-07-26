@@ -10,7 +10,7 @@ segmentation models using a ground truth annotation file (in COCO format) and
 original images listed in the annotation file. Open the Deep Learning tab by clicking the <img src="graphics/GRIME-AI_Green_Brain_Nav_Thumb.png" width="3%"> symbol on the navigation bar. 
 The ML image Processing page will open. </p>
 
-<img src="graphics/GRIME-AI-ML-Image-Processing-Train-Model-Screenshot.png" width="70%">
+<img src="graphics/GRIME-AI-ML-Image-Processing-Train-Model-Screenshot.png" width="100%">
 
 <h3>1. Select the Dataset Directory</h3>
 

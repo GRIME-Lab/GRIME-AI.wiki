@@ -10,7 +10,7 @@
 The <strong>Segment Images</strong> tab allows a user to perform image segmentation using previously trained machine learning models. GRIME-AI currently supports <em>.torch</em> model files and provides several options for configuring the segmentation workflow and output.
 </p>
 
-<img src="graphics/GRIME-AI-ML-Image-Processing-Segment-Images.png" width="70%">
+<img src="graphics/GRIME-AI-ML-Image-Processing-Segment-Images.png" width="100%">
 
 <h3>1. Select a Model Architecture</h3>
 

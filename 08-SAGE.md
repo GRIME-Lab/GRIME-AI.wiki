@@ -24,7 +24,7 @@
 SAGE is designed for environmental and geospatial imagery, including fixed-camera monitoring data, ecological time series, river imagery, and other field-based image datasets. A user can create multiple label classes, annotate several images, review existing masks, and save the completed dataset in COCO 1.0 format.
 </p>
 
-<img src="graphics/SAGE_Overview.png" width="90%">
+<img src="graphics/SAGE_Overview.png" width="100%">
 
 <a id="8.1"></a>
 <h2>1. Load an Image Dataset</h2>
