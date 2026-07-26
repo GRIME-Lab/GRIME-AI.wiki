@@ -40,6 +40,11 @@ A user can select one of the available model architectures:
 </p>
 <img src="graphics/GRIME-AI-ML-Image-Processing-Model-Selection-Screenshot.png" width="30%">
 
+<p>
+<img style="vertical-align:middle;" src="graphics/Disclaimer.png" width="4%">
+<b>Note:</b> While GRIME-AI supports training SAM2, SegFormer with LoRA, and YOLOv11-seg models, only the SAM2 training workflow has been extensively tested and validated. Support for SegFormer with LoRA and YOLOv11-seg is currently considered experimental and may contain bugs or incomplete functionality.
+</p>
+
 <h3>3. Select the Label</h3>
 <p>
 Before running the training, it is important to use the dropdown on the Label Selection to ensure it is set to the desired category.

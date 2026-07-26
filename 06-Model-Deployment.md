@@ -18,6 +18,11 @@ The <strong>Segment Images</strong> tab allows a user to perform image segmentat
 A user can select the desired model architecture under the <b>Model Selection</b> section. The available options currently include <b>SAM2</b>, <b>SegFormer</b>, and <b>YOLOv11-seg</b>. The selected architecture determines which trained model will be loaded for segmentation.
 </p>
 
+<p>
+<img style="vertical-align:middle;" src="graphics/Disclaimer.png" width="4%">
+<b>Note:</b> GRIME-AI currently supports image segmentation using SAM2, SegFormer, and YOLOv11-seg models. However, only the SAM2 deployment workflow has been extensively tested and validated. Support for SegFormer and YOLOv11-seg is still under active development and may not provide the same level of stability or functionality.
+</p>
+
 <h3>2. Configure Output Options (Optional)</h3>
 
 <p>

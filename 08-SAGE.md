@@ -13,7 +13,6 @@
     <li><a href="#8.9">Save COCO Annotations</a></li>
 </ol>
 
-
 <a id="8.0"></a>
 <h2>SAGE Overview</h2>
 
@@ -26,7 +25,6 @@ SAGE is designed for environmental and geospatial imagery, including fixed-camer
 </p>
 
 <img src="graphics/SAGE_Overview.png" width="90%">
-
 
 <a id="8.1"></a>
 <h2>1. Load an Image Dataset</h2>
@@ -49,7 +47,6 @@ The original image files are not modified during annotation.
 
 <img src="graphics/SAGE_load_image_dataset.png" width="75%">
 
-
 <a id="8.2"></a>
 <h2>2. Configure Mask Display</h2>
 
@@ -63,7 +60,6 @@ The controls at the top of the SAGE window determine how segmentation masks are 
     <li><b>Flash</b> – Briefly flashes a mask when it is selected, helping the user identify the corresponding region on the image.</li>
     <li><b>Display Other</b> – Displays a temporary preview of all pixels that are not covered by a defined mask. This preview is not stored as an annotation unless the <b>Mask Unlabeled</b> function is used.</li>
 </ul>
-
 
 <a id="8.3"></a>
 <h2>3. Manage Label Classes</h2>
@@ -283,7 +279,7 @@ SAGE also attempts to create a label from the imported mask filename. Common suf
 This feature is especially useful for time-series imagery in which a similar region of interest appears in approximately the same location across many images.
 </p>
 
-<img src="graphics/SAGE-Import-Mask-Screenshot.png" width="40%">
+<img src="graphics/SAGE_Import_Mask.gif" width="100%">
 
 
 <a id="8.7"></a>
