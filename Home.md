@@ -3,7 +3,7 @@
 
 ## Welcome to the GRIME AI wiki!
 <img src="graphics/GRIME-AI-Logo.png" width="60%">
-<p><em>(Latest GRIME AI Version: 1.0.0.0 (Official))</em></p>
+<p><em>(Latest GRIME AI Version: 2.1.4.6 (Nightly))</em></p>
 
 
 <div class="toc">
@@ -11,16 +11,16 @@
 <h2>Table of Contents</h2>
 <ul>
 <li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki">Home</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/1-Installation">01 - Installation</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/2-Data-Retrieval">02 - Data Retrieval</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/3-Data-Preparation">03 - Data Preparation</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/4-Data-Exploration">04 - Data Exploration</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/5-Model-Building">05 - Model Building</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment">06 - Model Deployment</a></li>
-<li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/10-Command-Line-Interface-(CLI)">07 - Command Line Interface (CLI)</a><li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/7-SAGE">08 - SAGE</a></li>
-<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/8-FAQ">09 - FAQ</a></li>
-<li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/Appendix-1-PEP2026-Tutorial">Appendix A - PEP2026 Tutorial</a></li>
-</li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/01-Installation">01 - Installation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/02-Data-Retrieval">02 - Data Retrieval</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/03-Data-Preparation">03 - Data Preparation</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/04-Data-Exploration">04 - Data Exploration</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/05-Model-Building">05 - Model Building</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/06-Model-Deployment">06 - Model Deployment</a></li>
+<li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/10-Command-Line-Interface-(CLI)">07 - Command Line Interface (CLI)</a>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/07-SAGE">08 - SAGE</a></li>
+<li><a href="https://github.com/JohnStranzl/GRIME-AI/wiki/08-FAQ">09 - FAQ</a></li>
+<li><a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/Appendix-A-‐-PEP2026-Tutorial">Appendix A - PEP2026 Tutorial</a></li>
 </ul>
 
 </div>
