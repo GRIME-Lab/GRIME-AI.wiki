@@ -17,12 +17,16 @@
 <h2>SAGE Overview</h2>
 
 <p>
-<b>SAGE</b> (Segmentation &amp; Annotation for Geospatial Ecohydrology) is an interactive annotation application developed within the GRIME-AI ecosystem. It combines AI-assisted segmentation using SAM2 with manual drawing tools for creating and editing segmentation masks.
+<b>SAGE</b> (Segmentation &amp; Annotation for Geospatial Ecohydrology) is an interactive annotation 
+application developed within the GRIME-AI ecosystem. It combines AI-assisted segmentation using SAM2 
+with manual drawing tools for creating and editing segmentation masks.
 </p>
 
 <p>
 SAGE is designed for environmental and geospatial imagery, including fixed-camera monitoring data, ecological time series, river imagery, and other field-based image datasets. A user can create multiple label classes, annotate several images, review existing masks, and save the completed dataset in COCO 1.0 format.
 </p>
+
+<p>SAGE can be launched via the Tools menu in GRIME AI or by typing "sage" after activating your Conda environment.</p>
 
 <img src="graphics/SAGE_Overview.png" width="100%">
 
