@@ -1,59 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Command Line Interface (CLI)</h1>
-<p>GRIME AI exposes several subcommands through its command-line interface. Run them from the <code>src</code> folder as a module so the <code>GRIME_AI</code> package resolves:</p>
-<pre><code class="language-bat">python -m GRIME_AI.main &lt;command&gt; [options]
-</code></pre>
-<p><strong>Commands</strong></p>
-<ul>
-<li><a href="https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#triage"><code>triage</code></a> — image quality control (brightness, blur, rotation)</li>
-<li><a href="https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#slice"><code>slice</code></a> — extract a horizontal slice band from each image</li>
-<li><a href="https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#coco"><code>coco</code></a> — build a COCO annotation file from images and masks</li>
-<li><a href="https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#segment"><code>segment</code></a> — run inference with a trained model</li>
-<li><a href="https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#train"><code>train</code></a> — train / fine-tune a model from a site config (headless)</li>
-<li><a href="https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#roi"><code>roi</code></a> — ROI feature extraction on image/mask pairs</li>
-<li><a href="https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#site-config-editor-standalone">Site Config Editor</a> — standalone config script (not a <code>main.py</code> subcommand)</li>
-</ul>
-<h2>triage</h2>
-<p>Screen a folder of images for quality problems: brightness out of range, blur, and (optionally) rotation relative to a reference image. Flagged images can be moved to a subfolder and a report generated.</p>
-<p><strong>Usage</strong></p>
-<pre><code class="language-bat">python -m GRIME_AI.main triage --folder &lt;dir&gt; [options]
-</code></pre>
-<p><strong>Arguments</strong></p>
-
-Option | Required | Default | Description
--- | -- | -- | --
--f, --folder | Yes | — | Folder of images to process.
--m, --min | No | 65.0 | Minimum brightness.
--x, --max | No | 180.0 | Maximum brightness.
--b, --blurthreshold | No | 17.5 | Blur threshold for the FFT check.
--s, --shift | No | 60 | FFT shift size for blur estimation.
--a, --alignment | No | False | Correct rotated images.
--d, --delta | No | 0.25 | Rotation tolerance for over/under-rotation.
--i, --image | No | — | Image used as ground truth for the rotation angle.
--p, --poly | No | False | Save polyline images.
--r, --report | No | True | Generate a report.
--v, --move | No | True | Move flagged images to a subfolder.
-
-
-</li>
-<li>
-<p><strong>Training label</strong> — a drop-down of the categories found across the selected folders, with a status line reporting the canonical dataset, coverage gaps, and any conflicts.</p>
-</li>
-</ul>
-<p><strong>Right column — training parameters</strong></p>
-<p>All parameters from the table above, in a scrolling form.</p>
-<p><strong>Save / Save As… / Close</strong> write <code>segmentation_images_path</code>, <code>available_folders</code>, <code>selected_folders</code>, the <code>Path</code> section, <code>train_model.TRAINING_CATEGORIES</code>, and the parameter values. Saving warns if no folders are selected, if no label is selected, or if a selected folder's annotation file has gone missing.</p>
-<h3>SAM2-only restrictions in the GUI</h3>
-<p>SAM2 is currently the only supported training model, so in the graphical editor:</p>
-<ul>
-<li><strong><code>yolo_base_weights</code> and all LoRA fields are shown but disabled.</strong> Their existing values remain visible and are written back unchanged — nothing is silently dropped from a config that already has them.</li>
-<li><strong>Use LoRA is forced off</strong> on load and saves as <code>false</code>, whatever the file contained.</li>
-<li><strong>Blob radius mode is normalized to <code>Computed</code></strong> on load.</li>
-</ul>
-<p>These restrictions apply to the GUI only. The command-line flags (<code>--use-lora</code>, <code>--lora-rank</code>, <code>--yolo-weights</code>, <code>--blob-mode Manual</code>, and so on) still accept and write these values, so a config can be prepared for SegFormer or YOLO from the CLI.</p></body></html><!--EndFragment-->
-</body>
-</html># Command Line Interface (CLI)
+# Command Line Interface (CLI)
 
 GRIME AI exposes several subcommands through its command-line interface. Run them from the `src` folder as a module so the `GRIME_AI` package resolves:
 
@@ -61,15 +6,39 @@ GRIME AI exposes several subcommands through its command-line interface. Run the
 python -m GRIME_AI.main <command> [options]
 ```
 
+Running `python -m GRIME_AI.main` with no arguments launches the GUI.
+
 **Commands**
 
-- [`[triage](https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#triage)`](#triage) — image quality control (brightness, blur, rotation)
-- [`[slice](https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#slice)`](#slice) — extract a horizontal slice band from each image
-- [`[coco](https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#coco)`](#coco) — build a COCO annotation file from images and masks
-- [`[segment](https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#segment)`](#segment) — run inference with a [train](https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#train)ed model
+- [`triage`](#triage) — image quality control (brightness, blur, rotation)
+- [`slice`](#slice) — extract a horizontal slice band from each image
+- [`coco`](#coco) — build a COCO annotation file from images and masks
+- [`segment`](#segment) — run inference with a trained model
 - [`train`](#train) — train / fine-tune a model from a site config (headless)
-- [`[roi](https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#roi)`](#roi) — ROI feature extraction on image/mask pairs
-- [[Site Config Editor](https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#site-config-editor-standalone)](#site-config-editor-standalone) — standalone config script (not a `main.py` subcommand)
+- [`roi`](#roi) — ROI feature extraction on image/mask pairs
+- [Site Config Editor](#site-config-editor-standalone) — standalone config script (not a `main.py` subcommand)
+
+## Global options
+
+These are accepted on the top-level parser, alongside or independently of any subcommand.
+
+| Option | Description |
+| --- | --- |
+| `-v`, `--version` | Print the version and exit. `-v` prints the bare version string; `--version` prints version, release, build date, commit SHA, and Python version. |
+| `-h`, `--help` | Print the global help followed by the help for the `triage`, `slice`, `segment`, and `roi` subcommands, then exit. |
+
+**API keys (session-only)**
+
+Keys supplied here are applied for the current run only and are never written to `api_keys.ini`. Use these for CI jobs and batch scripts where storing a key on disk is undesirable.
+
+| Option | Description |
+| --- | --- |
+| `--neon-token <TOKEN>` | NEON API token. |
+| `--neon-token-file <PATH>` | Path to a `.txt` file containing the NEON API token. |
+| `--usgs-api-key <KEY>` | USGS Water Data API key. |
+| `--usgs-api-key-file <PATH>` | Path to a `.txt` file containing the USGS Water Data API key. |
+
+`--neon-token` and `--neon-token-file` are mutually exclusive, as are `--usgs-api-key` and `--usgs-api-key-file`. If a key cannot be applied, a `[WARN]` is printed and the run continues.
 
 ## triage
 
@@ -161,7 +130,7 @@ python -m GRIME_AI.main coco ^
 
 ## segment
 
-Run inference with a trained GRIME AI model on a single image or a folder of images, writing masks and/or overlays to an output folder.
+Run inference with a trained GRIME AI model on a single image or a folder of images, writing masks, probability maps, diagnostic panels, and/or copies of the source images to an output folder.
 
 **Usage**
 
@@ -176,14 +145,44 @@ python -m GRIME_AI.main segment --model <checkpoint> (--image <file> | --folder 
 | `--model` | Yes | — | Path to the trained model checkpoint (`.torch`). |
 | `--image` | One of `--image` / `--folder` | — | Path to a single input image. |
 | `--folder` | One of `--image` / `--folder` | — | Path to a folder of images. |
-| `--output` | Yes | — | Output folder for results. |
+| `--output` | Yes | — | Output folder for results. Created if it does not exist. |
 | `--mode` | Yes | — | Segmentation model type: `sam2` or `segformer`. |
 | `--category-id` | No | `1` | Label category ID to segment. |
 | `--category-name` | No | `Vegetation` | Label category name. |
 | `--model-cfg` | No | `sam2.1_hiera_l.yaml` | SAM2 model config YAML. |
 | `--threshold` | No | `0.2` | Probability threshold for the SegFormer mask. |
-| `--no-mask` | No | off | Skip saving the binary mask PNG. |
-| `--no-copy` | No | off | Skip copying the original image into the output folder. |
+
+The command exits with status `1` if `--model` does not point to an existing file. Inference runs on CUDA when available, otherwise on CPU.
+
+### Output options
+
+These four toggles mirror the **Output Options** group box in the ML Image Processing dialog's Segment tab, and all four default to on, matching the GUI defaults.
+
+| Option | Default | Description |
+| --- | --- | --- |
+| `--save-masks` / `--no-save-masks` | on | Save predicted binary mask PNGs. |
+| `--save-probability-maps` / `--no-save-probability-maps` | on | Save per-pixel probability maps. |
+| `--copy-original-images` / `--no-copy-original-images` | on | Copy each source image into the output folder. |
+| `--save-diagnostic-panels` / `--no-save-diagnostic-panels` | on | Save side-by-side diagnostic panel images. |
+
+The resolved settings are echoed at startup:
+
+```
+[GRIME AI] Output options:
+[GRIME AI]   Save predicted masks:    True
+[GRIME AI]   Save probability maps:   True
+[GRIME AI]   Copy original images:    True
+[GRIME AI]   Save diagnostic panels:  True
+```
+
+### Deprecated flags
+
+| Deprecated | Replacement |
+| --- | --- |
+| `--no-mask` | `--no-save-masks` |
+| `--no-copy` | `--no-copy-original-images` |
+
+Both are still accepted so existing scripts and batch jobs keep working, and an explicit deprecated flag still wins. Each prints a `NOTE:` line when used. Use the new names in new work.
 
 **Examples**
 
@@ -197,7 +196,7 @@ python -m GRIME_AI.main segment ^
   --mode sam2
 ```
 
-Segment a whole folder with a SegFormer model at a custom threshold:
+Segment a whole folder with a SegFormer model at a custom threshold, masks only:
 
 ```bat
 python -m GRIME_AI.main segment ^
@@ -205,17 +204,20 @@ python -m GRIME_AI.main segment ^
   --folder "D:\images\pecos" ^
   --output "D:\results\pecos" ^
   --mode segformer ^
-  --threshold 0.35
+  --threshold 0.35 ^
+  --no-save-probability-maps ^
+  --no-save-diagnostic-panels ^
+  --no-copy-original-images
 ```
 
 ## train
 
-Train or fine-tune a model from a site configuration, headless. Hyperparameters (learning-rate sweep, epochs, optimizer, splits, hold-out seasons, and so on) and the dataset selection are read from the site config JSON. The training label may also come from the config, or be overridden on the command line with `--label`.
+Train or fine-tune a model from a site configuration, headless. Hyperparameters (learning-rate sweep, epochs, optimizer, splits, hold-out seasons, and so on) and the dataset selection are read from the site config JSON. The training label, validation overlay behavior, and learning-rate scheduler settings may come from the config or be overridden on the command line.
 
 **Usage**
 
 ```bat
-python -m GRIME_AI.main train --config <site_config.json> --mode <sam2|segformer> [--label <label>]
+python -m GRIME_AI.main train --config <site_config.json> --mode <sam2|segformer> [options]
 ```
 
 **Arguments**
@@ -226,7 +228,59 @@ python -m GRIME_AI.main train --config <site_config.json> --mode <sam2|segformer
 | `--mode` | Yes | — | Model type to train: `sam2` or `segformer`. |
 | `--label` | No | config value | Training category to train against, overriding `train_model.TRAINING_CATEGORIES` in the config. Accepts `'id - name'`, a bare name, or a bare id. Required when the config does not already specify one. |
 
-**About `--label`**
+The command exits with status `1` if `--config` does not point to an existing file.
+
+### Validation overlay options
+
+| Option | Required | Default | Description |
+| --- | --- | --- | --- |
+| `--validation-overlay-mode` | No | config value, else `last` | When to write validation overlay PNGs. One of `last`, `every`, `interval`. |
+| `--validation-overlay-interval` | No | config value, else `5` | Write overlays every N epochs. Only used when the mode is `interval`. Must be >= 1. |
+| `--validation-overlay-samples` | No | config value, else `5` | Number of validation images to write overlays for on each overlay-writing epoch. Must be >= 1. |
+
+`--validation-overlay-mode` takes a keyword, not a number:
+
+| Value | Behavior |
+| --- | --- |
+| `last` | Final epoch only. This is the default when neither the flag nor the config sets a mode. |
+| `every` | Every epoch. |
+| `interval` | Every N epochs, where N comes from `--validation-overlay-interval`. |
+
+Overlays are written at least once regardless of the mode, even if training stops early.
+
+To write overlays on every epoch:
+
+```bat
+python -m GRIME_AI.main train ^
+  --config "site_config.json" --mode sam2 ^
+  --validation-overlay-mode every
+```
+
+Passing an interval or sample count below `1` prints an `[ERROR]` and exits with status `1`.
+
+### Learning-rate scheduler options
+
+| Option | Required | Default | Description |
+| --- | --- | --- | --- |
+| `--lr-scheduler` | No | config value | Enable the ReduceLROnPlateau scheduler. |
+| `--no-lr-scheduler` | No | config value | Disable the scheduler and hold the learning rate fixed. |
+| `--lr-scheduler-factor` | No | config value | Multiply the learning rate by this on each plateau. |
+| `--lr-scheduler-patience` | No | config value | Epochs without improvement before the learning rate drops. Keep this below `--patience` in the config. |
+| `--lr-scheduler-min-lr` | No | config value | Floor for the learning rate, e.g. `1e-7`. |
+
+### How overrides are applied
+
+Every option in the two tables above overrides the corresponding key in the site config, and **only when the flag is passed**. An unflagged run uses whatever the config already specifies, so a config prepared in the GUI can be reused unchanged. Each override is echoed at startup, followed by the resolved overlay settings:
+
+```
+[GRIME AI] Training mode: SAM2
+[GRIME AI] Config:        site_config.json
+[GRIME AI] Site:          Pecos
+[GRIME AI] Override:      validation_overlay_mode = every
+[GRIME AI] Overlays:      mode=every interval=5 samples=5
+```
+
+### About `--label`
 
 The label is resolved against the annotation files (`instances_default.json`) in the config's `selected_folders`, so only categories that actually exist in the selected datasets are accepted. Three forms are equivalent:
 
@@ -241,7 +295,7 @@ Resolution happens before the model is initialized, so an invalid label fails im
 - the label is not found in the selected datasets, or
 - no `--label` is given **and** the config does not set `train_model.TRAINING_CATEGORIES`.
 
-Use [`[--list-labels](https://claude.ai/chat/baa1c7de-5800-4665-8b56-21d86516222b#training-label)`](#training-label) on the Site Config Editor to see the valid categories for a config.
+Use [`--list-labels`](#training-label) on the Site Config Editor to see the valid categories for a config.
 
 **Examples**
 
@@ -270,9 +324,33 @@ python -m GRIME_AI.main train ^
   --mode segformer
 ```
 
+Overlays every epoch, eight samples per epoch, with a scheduler:
+
+```bat
+python -m GRIME_AI.main train ^
+  --config "site_config.json" ^
+  --mode sam2 ^
+  --validation-overlay-mode every ^
+  --validation-overlay-samples 8 ^
+  --lr-scheduler ^
+  --lr-scheduler-patience 3 ^
+  --lr-scheduler-min-lr 1e-7
+```
+
+Overlays every third epoch, scheduler explicitly off:
+
+```bat
+python -m GRIME_AI.main train ^
+  --config "site_config.json" ^
+  --mode sam2 ^
+  --validation-overlay-mode interval ^
+  --validation-overlay-interval 3 ^
+  --no-lr-scheduler
+```
+
 ## roi
 
-Run ROI (region-of-interest) feature extraction on image/mask pairs. In `analyze` mode it prints metrics for a single pair; in `extract` mode it batches every pair in the folder and writes CSV/XLSX output.
+Run ROI (region-of-interest) feature extraction on image/mask pairs. In `analyze` mode it prints metrics for a single pair; in `extract` mode it batches every pair in the folder and writes CSV, XLSX, and optional aligned XLSX output.
 
 **Usage**
 
@@ -321,6 +399,8 @@ The site config editor is a **standalone script**, not a `main.py` subcommand. I
 
 It covers three things: training **parameters**, the training **datasets**, and the training **label**.
 
+> **Note on flag names.** The editor writes the same config keys the `train` subcommand reads, but a few flags are spelled differently between the two tools. Most notably, the editor's `--overlay-samples` sets the same `validation_overlay_samples` key that `train` exposes as `--validation-overlay-samples`. The editor does not currently expose the overlay mode or interval; set those in `train` or edit the config directly.
+
 **Usage**
 
 ```bat
@@ -360,7 +440,7 @@ The positional path is optional; when omitted the editor uses the site config in
 | `--blob-radius` | `blob_filter_radius` | Blob-filter radius fraction. |
 | `--blob-mode` | `blob_radius_mode` | Blob radius mode: `Computed` or `Manual`. |
 | `--num-clusters` | `num_clusters` | Number of clusters. |
-| `--overlay-samples` | `validation_overlay_samples` | Validation overlay sample count. |
+| `--overlay-samples` | `validation_overlay_samples` | Validation overlay sample count. Same key as `train --validation-overlay-samples`. |
 | `--yolo-weights` | `yolo_base_weights` | YOLO base-weights filename. |
 | `--use-lora` | `use_lora` | Enable LoRA (`true`/`false`). |
 | `--lora-rank` | `lora_rank` | LoRA rank. |
