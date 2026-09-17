@@ -400,7 +400,12 @@ python -m GRIME_AI.main roi ^
 
 Run Color Segmentation feature extraction headless. This is the same extraction as **Build Feature File** in the Color Segmentation dialog, and it writes the same pair of output files: `TrainingData_<YYYYMMDD_HHMMSS>.csv` and `TrainingData_<YYYYMMDD_HHMMSS>.xlsx`.
 
-Features are measured over the whole image, over ROIs, or both. ROIs come from an **ROI_Masks (COCO 1.0)** file exported by the dialog's *Export ROI Masks* button, so a GUI session defines the ROIs once and any number of batch runs reuse them. Each ROI keeps its name, shape (rectangle, polygon, or free-form), and geometry, and only pixels inside the ROI are measured.
+Features are measured over the whole image, over a region, or both. A region can be defined two ways:
+
+- **Fixed ROIs** (`--rois`), from an **ROI_Masks (COCO 1.0)** file exported by the dialog's *Export ROI Masks* button. The same ROIs apply to every image, so a GUI session defines them once and any number of batch runs reuse them. Each ROI keeps its name, shape (rectangle, polygon, or free-form), and geometry.
+- **Per-image masks** (`--masks`), one mask file per image. Use this when the region changes from image to image, for example a water surface whose extent varies with stage. See [Per-image masks](#per-image-masks).
+
+Either way, only pixels inside the region are measured, texture included.
 
 **Usage**
 
@@ -414,15 +419,50 @@ python -m GRIME_AI.main colorseg --folder <dir> [options]
 | --- | --- | --- | --- |
 | `--folder` | Yes | — | Folder containing the images to analyze. |
 | `--recursive` | No | off | Include images in sub-folders. |
-| `--rois <file>` | Only when ROIs are used | — | ROI_Masks (COCO 1.0) JSON file holding the ROIs. Required unless `--region whole`. |
-| `--region` | No | `both` with `--rois`, else `whole` | Which regions to measure: `whole`, `roi`, or `both`. Mirrors **Region Select** in the dialog. |
+| `--rois <file>` | Only when fixed ROIs are used | — | ROI_Masks (COCO 1.0) JSON file holding fixed ROIs used for every image. Mutually exclusive with `--masks`. |
+| `--masks <dir>` | Only when per-image masks are used | — | Folder of per-image masks. Mutually exclusive with `--rois`. |
+| `--mask-name <name>` | With `--masks` | — | Column prefix for the masked region, for example `water`. |
+| `--mask-value <N>` | No | — | Class index to select in a class-index mask. Omit for a binary mask. |
+| `--region` | No | `both` with `--rois` or `--masks`, else `whole` | Which regions to measure: `whole`, `roi`, or `both`. `roi` means the fixed ROIs or the per-image mask, whichever was given. Mirrors **Region Select** in the dialog. |
 | `--features` | No | `intensity,entropy,hsv` | Comma-separated list of `intensity`, `entropy`, `hsv`. `all` and `none` are also accepted. |
 | `--texture` | No | `none` | Comma-separated list of `glcm`, `gabor`, `lbp`, `wavelet`, `fourier`. `all` and `none` are also accepted. |
 | `--greenness` | No | `all` | Comma-separated list of `gcc`, `gli`, `ndvi`, `exg`, `rgi`. `all` and `none` are also accepted. |
-| `--clusters` | No | `4` | Number of dominant HSV color clusters, applied to the whole image and to every ROI. |
+| `--clusters` | No | `4` | Number of dominant HSV color clusters, applied to the whole image and to every region. |
 | `--output` | No | `--folder` | Output folder for the CSV/XLSX feature files. Created if it does not exist. |
 
 Texture is off by default because it is the slowest part of the run. Listing any method with `--texture` turns it on.
+
+### Per-image masks
+
+`--masks` points at a folder holding one mask per image. The folder is not searched recursively.
+
+| Item | Rule |
+| --- | --- |
+| Filename | The image filename with `_mask` appended, so `PBT_20240601_1200.jpg` pairs with `PBT_20240601_1200_mask.png`. `.png`, `.jpg`, `.jpeg`, `.tif`, `.tiff`, and `.bmp` are accepted. |
+| Polarity (binary) | Every non-zero pixel is **inside** the region; zero is outside. This is the computer-vision convention: white marks the region of interest. Note that PhenoCam masks are the opposite and would need inverting first. |
+| Polarity (class index) | With `--mask-value N`, only pixels **equal to N** are inside. Use this for label images that encode several classes in one file, for example 1 = water, 2 = sandbar. |
+| Bit depth and channels | Any. Color masks are converted to grayscale before the rule above is applied. |
+| Dimensions | The mask must match its image exactly. |
+| Region name | `--mask-name` sets the column prefix, so `--mask-name water` produces `water: Intensity`, `water: GCC`, and so on. |
+
+**Area columns.** A per-image mask adds two columns the fixed-ROI path does not have:
+
+| Column | Meaning |
+| --- | --- |
+| `<name>: Area_px` | Number of pixels inside the mask. |
+| `<name>: Area_frac` | That count as a fraction (0–1) of the whole image. |
+
+The masked area changes from image to image, and that change alone shifts texture statistics and cluster coverage. Record these columns alongside any comparison of whole-image and masked features.
+
+**When a mask cannot be used.** The image keeps its row and every masked column is written as `-999`, so a time series stays aligned. The console names the image and the reason:
+
+```
+[feature-export] PBT_20240601_1200.jpg: no mask file 'PBT_20240601_1200_mask.*'; writing -999.
+[feature-export] PBT_20240601_1230.jpg: mask is empty; writing -999.
+[feature-export] PBT_20240601_1300.jpg: mask is 800x600, image is 1600x1200; writing -999.
+```
+
+A mask holding fewer pixels than the cluster count requires is reported the same way.
 
 ### Output
 
@@ -431,10 +471,10 @@ Both files hold the same values; the XLSX splits them across sheets for readabil
 | Sheet | Contents |
 | --- | --- |
 | `Whole Image` | Every whole-image feature: intensity, entropy, texture scalars, greenness indices, and the HSV clusters with their coverage. |
-| `ROI Features` | Intensity and entropy per ROI. |
-| `ROI Texture` | Texture scalars per ROI. |
-| `ROI Greenness` | Greenness indices per ROI. |
-| `ROI Colors` | HSV clusters and coverage per ROI. |
+| `ROI Features` | Intensity and entropy per region, plus the area columns for a per-image mask. |
+| `ROI Texture` | Texture scalars per region. |
+| `ROI Greenness` | Greenness indices per region. |
+| `ROI Colors` | HSV clusters and coverage per region. |
 
 Sheets with no columns are omitted, so a `--region whole` run produces only the `Whole Image` sheet. Every sheet begins with Image (a link to the file), Date, and Time, with one row per image, and a gray separator column divides each region. The CSV carries the same columns in one wide row per image, with a blank column between regions.
 
@@ -443,7 +483,7 @@ Notes on the values:
 - **Hue** is reported on the 0–360 color-space scale, not OpenCV's internal 0–180.
 - **Coverage** is the fraction (0–1) of that region's pixels belonging to each color cluster; clusters are ordered largest first.
 - **Texture scalars** are one value per method, computed on a grayscale copy whose longest side is reduced to 512 px. Pixels outside an ROI never contribute.
-- **`-999`** marks a value that could not be computed, for example an ROI that falls outside an image or is too small for a texture method.
+- **`-999`** marks a value that could not be computed, for example an ROI that falls outside an image, a mask that could not be used, or a region too small for a texture method.
 
 ### Performance
 
@@ -451,9 +491,9 @@ Images are processed in parallel across CPU cores, with one process per core min
 
 ### Errors and warnings
 
-The command exits with status `1` when the folder does not exist, no images are found, `--rois` is missing while ROIs are requested, the ROI file cannot be read, or an option lists an unknown value (the message names the valid choices).
+The command exits with status `1` when the folder does not exist, no images are found, both `--rois` and `--masks` are given, neither is given while a region is requested, the mask folder does not exist, `--mask-name` is missing with `--masks`, the ROI file cannot be read, or an option lists an unknown value (the message names the valid choices).
 
-A warning is printed, and the run continues, when the ROI file was built for a different image size than the first image, since the ROI coordinates may not line up.
+A warning is printed, and the run continues, when the ROI file was built for a different image size than the first image, since the ROI coordinates may not line up. Per-image mask problems are reported per image, as described above, and never stop the run.
 
 **Examples**
 
@@ -486,6 +526,28 @@ python -m GRIME_AI.main colorseg ^
   --region roi ^
   --features intensity,entropy ^
   --greenness none
+```
+
+Per-image binary masks, whole image and masked region side by side:
+
+```bat
+python -m GRIME_AI.main colorseg ^
+  --folder "D:\images\pecos" ^
+  --masks "D:\results\pecos\masks" ^
+  --mask-name water ^
+  --texture glcm ^
+  --output "D:\results\pecos"
+```
+
+Per-image class-index masks, measuring class 2 only:
+
+```bat
+python -m GRIME_AI.main colorseg ^
+  --folder "D:\images\pecos" ^
+  --masks "D:\results\pecos\labels" ^
+  --mask-name sandbar ^
+  --mask-value 2 ^
+  --region roi
 ```
 
 ## Site Config Editor (standalone)
