@@ -16,6 +16,7 @@ Running `python -m GRIME_AI.main` with no arguments launches the GUI.
 - [`segment`](#segment) — run inference with a trained model
 - [`train`](#train) — train / fine-tune a model from a site config (headless)
 - [`roi`](#roi) — ROI feature extraction on image/mask pairs
+- [`colorseg`](#colorseg) — Color Segmentation feature extraction (headless)
 - [Site Config Editor](#site-config-editor-standalone) — standalone config script (not a `main.py` subcommand)
 
 ## Global options
@@ -25,7 +26,7 @@ These are accepted on the top-level parser, alongside or independently of any su
 | Option | Description |
 | --- | --- |
 | `-v`, `--version` | Print the version and exit. `-v` prints the bare version string; `--version` prints version, release, build date, commit SHA, and Python version. |
-| `-h`, `--help` | Print the global help followed by the help for the `triage`, `slice`, `segment`, and `roi` subcommands, then exit. |
+| `-h`, `--help` | Print the global help followed by the help for the `triage`, `slice`, `segment`, `roi`, and `colorseg` subcommands, then exit. |
 
 **API keys (session-only)**
 
@@ -352,6 +353,8 @@ python -m GRIME_AI.main train ^
 
 Run ROI (region-of-interest) feature extraction on image/mask pairs. In `analyze` mode it prints metrics for a single pair; in `extract` mode it batches every pair in the folder and writes CSV, XLSX, and optional aligned XLSX output.
 
+> **Not the same as [`colorseg`](#colorseg).** `roi` works from image/mask pairs and the ROI Analyzer path. `colorseg` runs the Color Segmentation feature set (intensity, entropy, HSV clusters, texture, greenness) over whole images and/or ROIs read from an ROI_Masks file.
+
 **Usage**
 
 ```bat
@@ -391,6 +394,98 @@ python -m GRIME_AI.main roi ^
   --mode extract ^
   --output "D:\roi\pecos\results" ^
   --clustering gmm --clusters 4
+```
+
+## colorseg
+
+Run Color Segmentation feature extraction headless. This is the same extraction as **Build Feature File** in the Color Segmentation dialog, and it writes the same pair of output files: `TrainingData_<YYYYMMDD_HHMMSS>.csv` and `TrainingData_<YYYYMMDD_HHMMSS>.xlsx`.
+
+Features are measured over the whole image, over ROIs, or both. ROIs come from an **ROI_Masks (COCO 1.0)** file exported by the dialog's *Export ROI Masks* button, so a GUI session defines the ROIs once and any number of batch runs reuse them. Each ROI keeps its name, shape (rectangle, polygon, or free-form), and geometry, and only pixels inside the ROI are measured.
+
+**Usage**
+
+```bat
+python -m GRIME_AI.main colorseg --folder <dir> [options]
+```
+
+**Arguments**
+
+| Option | Required | Default | Description |
+| --- | --- | --- | --- |
+| `--folder` | Yes | — | Folder containing the images to analyze. |
+| `--recursive` | No | off | Include images in sub-folders. |
+| `--rois <file>` | Only when ROIs are used | — | ROI_Masks (COCO 1.0) JSON file holding the ROIs. Required unless `--region whole`. |
+| `--region` | No | `both` with `--rois`, else `whole` | Which regions to measure: `whole`, `roi`, or `both`. Mirrors **Region Select** in the dialog. |
+| `--features` | No | `intensity,entropy,hsv` | Comma-separated list of `intensity`, `entropy`, `hsv`. `all` and `none` are also accepted. |
+| `--texture` | No | `none` | Comma-separated list of `glcm`, `gabor`, `lbp`, `wavelet`, `fourier`. `all` and `none` are also accepted. |
+| `--greenness` | No | `all` | Comma-separated list of `gcc`, `gli`, `ndvi`, `exg`, `rgi`. `all` and `none` are also accepted. |
+| `--clusters` | No | `4` | Number of dominant HSV color clusters, applied to the whole image and to every ROI. |
+| `--output` | No | `--folder` | Output folder for the CSV/XLSX feature files. Created if it does not exist. |
+
+Texture is off by default because it is the slowest part of the run. Listing any method with `--texture` turns it on.
+
+### Output
+
+Both files hold the same values; the XLSX splits them across sheets for readability.
+
+| Sheet | Contents |
+| --- | --- |
+| `Whole Image` | Every whole-image feature: intensity, entropy, texture scalars, greenness indices, and the HSV clusters with their coverage. |
+| `ROI Features` | Intensity and entropy per ROI. |
+| `ROI Texture` | Texture scalars per ROI. |
+| `ROI Greenness` | Greenness indices per ROI. |
+| `ROI Colors` | HSV clusters and coverage per ROI. |
+
+Sheets with no columns are omitted, so a `--region whole` run produces only the `Whole Image` sheet. Every sheet begins with Image (a link to the file), Date, and Time, with one row per image, and a gray separator column divides each region. The CSV carries the same columns in one wide row per image, with a blank column between regions.
+
+Notes on the values:
+
+- **Hue** is reported on the 0–360 color-space scale, not OpenCV's internal 0–180.
+- **Coverage** is the fraction (0–1) of that region's pixels belonging to each color cluster; clusters are ordered largest first.
+- **Texture scalars** are one value per method, computed on a grayscale copy whose longest side is reduced to 512 px. Pixels outside an ROI never contribute.
+- **`-999`** marks a value that could not be computed, for example an ROI that falls outside an image or is too small for a texture method.
+
+### Performance
+
+Images are processed in parallel across CPU cores, with one process per core minus one. If the parallel path cannot start, the run falls back to a serial pass and says so. Progress is printed to the console, so no display is required.
+
+### Errors and warnings
+
+The command exits with status `1` when the folder does not exist, no images are found, `--rois` is missing while ROIs are requested, the ROI file cannot be read, or an option lists an unknown value (the message names the valid choices).
+
+A warning is printed, and the run continues, when the ROI file was built for a different image size than the first image, since the ROI coordinates may not line up.
+
+**Examples**
+
+Whole-image features only, with all greenness indices:
+
+```bat
+python -m GRIME_AI.main colorseg ^
+  --folder "D:\images\pecos" ^
+  --output "D:\results\pecos"
+```
+
+Whole image and ROIs, with three texture methods:
+
+```bat
+python -m GRIME_AI.main colorseg ^
+  --folder "D:\images\pecos" ^
+  --rois "D:\images\pecos\ROI_Masks_20260916_101530.json" ^
+  --texture glcm,lbp,wavelet ^
+  --clusters 5 ^
+  --output "D:\results\pecos"
+```
+
+ROIs only, intensity and entropy, no greenness, recursing sub-folders:
+
+```bat
+python -m GRIME_AI.main colorseg ^
+  --folder "D:\images\pecos" ^
+  --recursive ^
+  --rois "D:\images\pecos\ROI_Masks_20260916_101530.json" ^
+  --region roi ^
+  --features intensity,entropy ^
+  --greenness none
 ```
 
 ## Site Config Editor (standalone)
