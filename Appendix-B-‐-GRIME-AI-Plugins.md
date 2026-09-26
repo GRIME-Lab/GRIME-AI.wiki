@@ -1,5 +1,3 @@
-# Appendix B - GRIME AI Plugins
-
 A plugin is a single Python file that GRIME AI discovers at run time and shows either
 as a tab in the ML Image Processing dialog or as an entry in **Tools > Plugins**.
 Nothing is compiled in, nothing is registered, and GRIME AI does not have to be
