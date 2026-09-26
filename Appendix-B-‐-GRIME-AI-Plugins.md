@@ -294,14 +294,7 @@ feature extraction and sensor correlation settings do.
 
 ---
 
-## 11. Worked example
-
-`image_timestamp_sidecar.py` is a full example of a `tools` plugin: a worker
-thread with cancel, its own settings file, an optional OCR dependency with
-consent before downloading, results in a table, and a `__main__` block so it
-also runs standalone. Read it alongside this chapter.
-
-## 12. Distribution
+## 11. Distribution
 
 How plugins are distributed has not been decided. For now a plugin is installed
 by copying its `.py` file, and any `.ui` file beside it, into the plugins
