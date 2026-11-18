@@ -3,7 +3,7 @@
 
 ## Welcome to the GRIME AI wiki!
 <img src="graphics/GRIME-AI-Logo.png" width="60%">
-<p><em>(Latest GRIME AI Version: 2.1.4.6 (Nightly))</em></p>
+<p><em>(Latest GRIME AI Version: 2.2.2.7 (Nightly))</em></p>
 
 
 <div class="toc">
@@ -29,8 +29,8 @@
 <div class="content">
     <h2 id="section1">Overview</h2>
 <p>GRIME AI is an open-source software package developed to support ecohydrological research 
-and education. The software leverages ground-based time-lapse imagery to provide users with 
-efficient workflows for data retrieval, preparation, exploration, and model building. </p>
+and education. The software leverages time-lapse imagery to provide users with 
+efficient workflows for data retrieval, preparation, exploration, annotation, model building, and model deployment. </p>
 <p>GRIME AI is the result of a collaboration with the University of Nebraska-Lincoln (UNL), 
 University of Nebraska at Kearney (UNK), and the United States Geological Survey (USGS). 
 It was started as the PhD project of John Stranzl. The development team includes specialists 
@@ -41,7 +41,7 @@ in hydrology, biology, computer science, and communication.</p>
 This means that the tool can be found in the main GRIME AI navigation bar. 
 <img style='vertical-align:middle;' src='graphics/GRIME_AI_Navbar_Thumbnails.png' width="30%">
 
-Most of the wiki was created during GRIME AI Version: 0.0.5.11d. The exception is the Model Deployment page, which was updated during GRIME AI release Version 0.0.6.0 (beta 4).</p>
+The wiki is being updated for GRIME AI 2.2. The Data Retrieval, Data Preparation and Model Building pages describe version 2.2.2.7. Other pages may show earlier versions of the GRIME AI windows.</p>
 </div>
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
