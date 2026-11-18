@@ -15,7 +15,7 @@
 <li><strong>Site list</strong> (left): a search field at the top, the list of sites, and a line showing how many sites are listed and how many are checked. Click the arrow next to a site to see its details and links to the provider's site. Links open in your web browser.</li>
 <li><strong>Site Preview</strong> (top right): a midday image from the highlighted site (each tab's section below says how it is chosen). If no midday image is found, the most recent image is shown and the title reads <em>Site Preview (last available image)</em>. If there is no image, the panel reads <em>No image available.</em>, or <em>No internet available.</em> when the internet can't be reached. Use the <strong>+</strong>, <strong>&minus;</strong>, <strong>100%</strong> and <strong>Fit</strong> buttons or the mouse wheel to zoom, and drag to pan.</li>
 <li><strong>Download table</strong> (bottom right): one row for each checked site (one row for each checked data product on the NEON tab). The first row, <strong>All checked sites</strong>, sets the start date, end date and time window for every row below it. Any row can then be changed on its own. When a site's images do not cover the range, the range is moved to fit the site's record.</li>
-<li><strong>Folder row</strong> (bottom): the download folder, <strong>Browse...</strong> to choose it, and the download button.</li>
+<li><strong>Folder row</strong> (bottom): the download folder, <strong>Browse</strong> to choose it, and the download button.</li>
 </ul>
 <p>Drag the borders between the site list, the preview and the table to resize them. GRIME AI remembers the sizes.</p>
 <p>When more than one site is checked, each site downloads into its own subfolder, named for the site, inside the download folder.</p>
