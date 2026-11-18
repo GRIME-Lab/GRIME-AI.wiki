@@ -5,18 +5,15 @@
 </ul>
 
 <a id="5.1"></a><h2>Train Model</h2>
-<p>The <strong>Train Model</strong> tab allows for the building of automatic image 
-segmentation models using a ground truth annotation file (in COCO format) and 
-original images listed in the annotation file. Open the Deep Learning tab by clicking the <img src="graphics/GRIME-AI_Green_Brain_Nav_Thumb.png" width="3%"> symbol on the navigation bar. 
-The ML image Processing page will open. </p>
+<p>The <strong>Train Model</strong> tab trains image segmentation models from a ground truth annotation file (in COCO format) and the original images listed in that file. Click the <img src="graphics/GRIME-AI_Green_Brain_Nav_Thumb.png" width="3%"> symbol on the navigation bar to open the <strong>ML Image Processing</strong> window.</p>
 
 <img src="graphics/GRIME-AI-ML-Image-Processing-Train-Model-Screenshot.png" width="100%">
 
 <h3>1. Select the Dataset Directory</h3>
 
 <ul>
-<li>A user can enter a file path to a folder using the top navigation bar. 
-The directory can have one or more (training) image folder. The following illustrates
+<li>Enter the path to a folder at the top of the window, or click <b>Browse</b>.
+The folder can hold one or more (training) image folders. The following illustrates
 the recommended file structure.</li>
 
 <img src="graphics/GRIME-AI-Train-Folder-Structure.png" width="30%">
@@ -26,71 +23,94 @@ images listed in the annotation file in order to be detected by GRIME AI.</li>
 
 <img src="graphics/GRIME-AI-Train-Model-Train-Folder.png" width="30%">
 
-<li>GRIME AI searches recursively and all available image folders will be 
-displayed on the Available Image Folders column. If you have selected the 
+<li>GRIME AI searches the folder and its subfolders, and lists every image folder it finds under <b>Available Image Folders</b>. Expand a folder to see its image count and the labels in its annotation file. If you have selected the 
 exact image folder that contains only an annotation file and images, 
 a single period (".") may appear in the available image folders.</li>
-<li>The detected datasets will appear under Available Image Folders. The desired dataset(s) can then be moved to the Selected Image Folders panel using the <b>Move to Right</b> button. The <b>Validate</b> button may be used to verify the selected dataset before training, while <b>Reset</b> clears the current selection.</li>
+<li>Move the folders you want to train on to <b>Selected Image Folders</b> with the <b>Move to Right</b> button, and back with <b>Move to Left</b>. <b>Validate</b> checks the selected folders before training. <b>Reset</b> clears the selection.</li>
 <img src="graphics/GRIME-AI-ML-Image-Processing-Selected-Image-Screenshot.png" width="70%">
 </ul>
 
 <h3>2. Select the Model Architecture</h3>
 <p>
-A user can select one of the available model architectures:
+Select one of the available model architectures under <b>Model Selection</b>:
 </p>
 <img src="graphics/GRIME-AI-ML-Image-Processing-Model-Selection-Screenshot.png" width="30%">
 
 <p>
 <img style="vertical-align:middle;" src="graphics/Disclaimer.png" width="4%">
-<b>Note:</b> While GRIME-AI supports training SAM2, SegFormer with LoRA, and YOLOv11-seg models, only the SAM2 training workflow has been extensively tested and validated. Support for SegFormer with LoRA and YOLOv11-seg is currently considered experimental and may contain bugs or incomplete functionality.
+<b>Note:</b> While GRIME AI supports training SAM2, SegFormer with LoRA, and YOLOv11-seg models, only the SAM2 training workflow has been extensively tested and validated. Support for SegFormer with LoRA and YOLOv11-seg is currently considered experimental and may contain bugs or incomplete functionality.
 </p>
 
 <h3>3. Select the Label</h3>
 <p>
-Before running the training, it is important to use the dropdown on the Label Selection to ensure it is set to the desired category.
+Before running the training, use the dropdown under <b>Label Selection</b> to choose the category the model will learn to segment.
 </p>
 <img src="graphics/GRIME-AI-ML-Image-Processing-Label-Selection-Screenshot.png" width="30%">
 
 <h3>4. Configure Holdout Seasons (Optional)</h3>
 <p>
-A user may optionally designate one or more seasons as holdout datasets to evaluate model performance under unseen seasonal conditions.
+A user may optionally designate one or more seasons as holdout datasets to evaluate model performance under unseen seasonal conditions. Move a season from <b>Available</b> to <b>Hold-out</b> to hold it out.
 </p>
 <img src="graphics/GRIME-AI-ML-Image-Processing-Holdout-Seasons-Selection-Screenshot.png" width="30%">
 
 <h3>5. Configure Training Parameters</h3>
 <p>
-The Training Parameters section allows a user to customize how the model is trained. Before training begins, a unique <b>Site Name</b> should be provided. This name is used to identify the trained model and its associated output files. Additional settings include the learning rate, optimizer, weight decay, number of training epochs, batch size, validation frequency, model save frequency, early stopping, patience, and the computing device (CPU or GPU). These parameters control the training process and can influence model performance, training time, and resource usage. For most users, the default values provide a suitable starting point, while advanced users may adjust these settings to optimize training for their specific dataset.
+The <b>Training Parameters</b> section has two tabs that set the same values. <b>Advanced</b> shows every setting on one page. <b>Guided</b> walks through the settings in four steps and explains each one. Changes made on the Guided tab apply immediately and appear on the Advanced tab. For most users, the default values are a suitable starting point.
 </p>
-<img src="graphics/GRIME-AI-ML-Image-Processing-Training-Parameters-Screenshot.png" width="70%">
+<p>Training requires a GPU. AdamW is the optimizer for all training runs.</p>
 
-<h3>6. Configure Additional Parameters</h3>
+<h4>Advanced tab</h4>
+<img src="graphics/GRIME-AI-ML-Image-Processing-Training-Parameters-Screenshot.png" width="60%">
+<ul>
+<li><b>Model Name</b>: a name for this training run. It is used to name the trained model and its output files, so you can find them later.</li>
+<li><b>Learning Rates</b>: how big each adjustment to the model's weights is. Enter several values separated by commas to train one run per rate.</li>
+<li><b>Weight Decay</b>: mild regularization that discourages the model from memorizing the training images. 0.01 is a common default.</li>
+<li><b>Number of Epochs</b>: how many full passes are made through the training images.</li>
+<li><b>Batch Size</b>: how many images are processed at once. Larger is faster but uses more GPU memory; halve it if you run out of GPU memory.</li>
+<li><b>Early Stopping</b> and <b>Patience</b>: stop training when validation stops improving, after waiting this many epochs without improvement.</li>
+<li><b>Backbone Size</b> and <b>Loss Function</b>: model-specific settings.</li>
+<li><b>Validation Overlays</b>, <b>Overlay Interval (epochs)</b> and <b>Overlay Samples</b>: when overlay images (the model's predicted mask drawn on a validation image) are written, and how many. Overlay Interval is used only when Validation Overlays is set to every N epochs.</li>
+<li><b>LR Scheduler</b>, <b>LR Reduction Factor</b>, <b>LR Scheduler Patience</b> and <b>Minimum LR</b>: the scheduler lowers the learning rate when validation loss stops improving. The reduction factor sets how much (0.50 cuts it in half), the patience sets how many epochs it waits first, and the minimum is the lowest rate it will set. Keep the scheduler's patience below the early-stopping patience, or training stops before the rate is ever lowered.</li>
+<li><b>Best Checkpoints to Keep</b>: how many of the best-scoring model snapshots are kept. Older or worse snapshots are deleted to save disk space.</li>
+</ul>
+
+<h4>Guided tab</h4>
+<p>Click a step to open it. The line beside each step's title summarizes its current settings.</p>
+<table>
+<tr><td align="center"><b>1. Basics</b><br><img src="graphics/GRIME-AI-ML-Image-Processing-Guided-1-Basics.png" width="100%"></td>
+<td align="center"><b>2. Optimization</b><br><img src="graphics/GRIME-AI-ML-Image-Processing-Guided-2-Optimization.png" width="100%"></td></tr>
+<tr><td align="center"><b>3. LR schedule &amp; early stopping</b><br><img src="graphics/GRIME-AI-ML-Image-Processing-Guided-3-LR-Schedule.png" width="100%"></td>
+<td align="center"><b>4. Outputs &amp; checkpoints</b><br><img src="graphics/GRIME-AI-ML-Image-Processing-Guided-4-Outputs.png" width="100%"></td></tr>
+</table>
+<ul>
+<li><b>1. Basics</b>: the GPU GRIME AI will use, the model name, the number of epochs and the batch size.</li>
+<li><b>2. Optimization</b>: the learning rate(s) and weight decay.</li>
+<li><b>3. LR schedule &amp; early stopping</b>: the learning rate scheduler and early stopping.</li>
+<li><b>4. Outputs &amp; checkpoints</b>: validation overlays and the number of checkpoints to keep.</li>
+</ul>
+
+<h4>Blob Filter</h4>
 <p>
-The <b>Additional Parameters</b> section provides model-specific settings that can be used to further customize the training process. When training a <b>SegFormer with LoRA</b> model, users can configure LoRA hyperparameters such as the rank, alpha, dropout, bias, and target modules. These parameters control how the LoRA adapters are applied during fine-tuning and are primarily intended for advanced users. In addition, the <b>Blob Filter</b> can be used to remove small segmented regions or noise from the training masks by specifying a filtering radius manually or allowing GRIME-AI to compute an appropriate value automatically. For most users, the default settings are recommended unless a specific training workflow requires further customization.
+The <b>Blob Filter</b>, at the bottom of the Training Parameters section, removes segmented regions that are far from where the label appears in the training images. Select <b>Computed</b> to let GRIME AI compute the radius, or <b>Manual</b> to enter the <b>Radius</b> yourself.
 </p>
-<div style="display:flex; justify-content:space-between; gap:20px;">
+<img src="graphics/GRIME-AI-ML-Image-Processing-Blob-Filter-Screenshot.png" width="60%">
 
-<div style="text-align:center; width:48%;">
-<b>Blob Filter</b><br><br>
-<img src="graphics/GRIME-AI-ML-Image-Processing-Blob-Filter-Screenshot.png" width="30%">
-</div>
-
-<div style="text-align:center; width:48%;">
-<b>LoRA Hyperparameters</b><br><br>
+<h3>6. Configure LoRA Hyperparameters (SegFormer)</h3>
+<p>
+The <b>LoRA Hyperparameters</b> section applies when training a <b>SegFormer w/LoRA</b> model, and is grayed out for SAM2. LoRA is on by default; clear <b>Use LoRA</b> to train without it. The rank, alpha, dropout, bias and target modules control how the LoRA adapters are applied during fine-tuning and are primarily intended for advanced users.
+</p>
 <img src="graphics/GRIME-AI-ML-Image-Processing-LoRA-Hyperparameters-Screenshot.png" width="30%">
-</div>
-
-</div>
 
 <h3>7. Configure the Training Split</h3>
 
 <p>
-The Training Splits section allows a user to specify the percentage of the dataset allocated for training and validation. When the <b>Link</b> option is enabled, adjusting one percentage automatically updates the other so that the total always equals 100%. If the <b>Unlink</b> option is selected, the training and validation percentages can be adjusted independently, allowing the combined total to differ from 100%. In most cases, it is recommended to keep the values linked to ensure the entire dataset is allocated appropriately for model training and validation.
+The <b>Training Splits</b> section sets the percentage of the images used for training and for validation. Click the link button between the two values to link or unlink them. When they are linked, changing one percentage updates the other so the total is always 100%. When they are unlinked, each can be set on its own. In most cases, keep the values linked.
 </p>
 <img src="graphics/GRIME-AI-ML-Image-Processing-Training-Splits-Screenshot.png" width="30%">
 
 <h3>8. Train the Model</h3>
 <p>
-Once all training settings have been configured, a user can select the <b>Train</b> button, located beneath the <b>Holdout Seasons</b> section, to begin the model training process.
+Once all training settings have been configured, click the <b>Train</b> button, located beneath the <b>Holdout Seasons</b> section, to begin training.
 </p>
 
 <p>
@@ -99,12 +119,11 @@ A <b>Training in Progress</b> window will appear, displaying the current trainin
 <img src="graphics/GRIME-AI-ML-Image-Processing-Training-In-Progress-Screenshot.png" width="30%">
 
 <p>
-Upon successful completion, the trained model and its associated metadata are automatically saved within the Models directory of the GRIME-AI installation. Models are organized into architecture-specific subdirectories based on the selected training model. For example, newly trained SAM2models are saved in the "Models/sam2" folder.
+When training finishes, the trained model, its training report and its model card are saved in the <b>Models</b> folder of the active recipe. Each architecture has its own subfolder, and each training run gets its own folder named with the date and time of the run and the model name. For example, a SAM2 model named COMO is saved in <em>Models/sam2/&lt;date&gt;_&lt;time&gt;_COMO</em>.
 </p>
 <img src="graphics/GRIME-AI-ML-New-Model-location-Screenshot.png" width="75%">
 
-To begin using these new models see <a href="https://github.com/JohnStranzl/GRIME-AI/wiki/6-Model-Deployment"> GRIME-AI Model Deployment </a> 
+To begin using these new models see <a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/06-Model-Deployment"> GRIME AI Model Deployment </a> 
 
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
-
