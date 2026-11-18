@@ -43,37 +43,82 @@
 <img src="graphics/CompositeImage%20-%202025-01-21T13_28_26.935003-0.jpg" width="70%">
 
 <a id="3.4"></a><h2><img style='vertical-align:middle;' src='graphics/GRIME-AI_Image_Triage_Nav_Thumb.png' width="4%"> Image Triage</h2>
-<p><strong>Image Triage</strong> allows a user to selectively filter a folder of images, leaving only useful images for analysis.</p>
+<p><strong>Image Triage</strong> checks every image in a folder and marks the poor-quality ones (blurry, too dark, too bright, overexposed or with a dominant color cast), so only useful images go on to analysis.</p>
 <p><strong>Image Triage</strong> can be found using its associated button on the navigation bar <img style='vertical-align:middle;' src='graphics/GRIME-AI_Image_Triage_Nav_Thumb.png' width="2.5%">, in the <strong>Data Exploration</strong> <img style='vertical-align:middle;' src='graphics/GRIME-AI_Folder_Operations_Nav_Thumb.png' width="2.5%"> window, or under the <strong>Tools</strong> option on the top of the GRIME AI window (see below image).</p>
 <img src="graphics/GRIME-AI_Triage_Images_Tools_Screenshot.png" width="20%">
-<p>The below window should be seen when opening Image Triage.</p>
-<img src="graphics/GRIME-AI-Triage-Window-Ex.png" width="60%">
+<p>The <strong>Image Triage Options</strong> window below opens. Its default settings are shown. Click <strong>OK</strong> to run triage. If no poor-quality images are found, a message says so.</p>
+<img src="graphics/GRIME-AI_Image_Triage_Options_Dialog.png" width="45%">
 <hr>
-<p><strong>Triage Options</strong> gives a handful of options for the output of filtered images.</strong></p>
-<img src="graphics/GRIME-AI_Triage_Options_Screenshot.png" width="20%">
+<h3>Output</h3>
 <ul>
-<li><strong>Generate Report</strong> creates a CSV file with information on the visual characteristics of the images within the selected folder.</li>
-<img src="graphics/GRIME-AI_ImageTriage_Report_Ex.png" width="80%">
-<li><strong>Move Bad Images</strong> moves filtered images to a separate folder, rather than deleting them. If no 'bad' images are detected, a window will appear to inform the user.</li>
-<li><strong>Save Polylines</strong> saves the lines used in the processing of skewed images, for visual reference.</li>
+<li><strong>Generate report</strong> saves a report in the image folder: a CSV file and an Excel workbook with the scores for every image processed, and a JSON file with the triage settings used. See <a href="#3.4.1">Triage report</a> below.</li>
+<li><strong>Move bad images</strong> moves poor-quality images into a <em>MovedImages</em> subfolder so they are excluded from downstream processing. Nothing is deleted.</li>
+</ul>
+<hr>
+<h3>Alignment</h3>
+<ul>
+<li><strong>Correct alignment</strong> detects camera rotation and shift between each image and a reference image. Click <strong>Browse</strong> to select a known-good reference image from the same camera.</li>
+<li><strong>Rotation threshold (&deg;)</strong>: images rotated more than this many degrees from the reference get an aligned copy saved in a <em>warp</em> subfolder. The default is 0.25.</li>
+<li><strong>Save alignment overlays</strong> saves diagnostic images, in a <em>poly</em> subfolder, showing how each image was matched to the reference.</li>
+</ul>
 <img src="graphics/GRIME-AI_Polyline_Ex1.jpg" width="80%">
-<li><strong>Correct Alignment</strong> automatically un-skews images by rotating them. The default folder name for the images' location is <em>warp</em>.</li>
+<hr>
+<h3>Blur detection</h3>
+<p>GRIME AI has two blur detectors. They measure blur in different ways, so each catches cases the other can miss.</p>
+<ul>
+<li><strong>Blur detection (edge-based)</strong> measures how strong the edges in an image are. An image whose edge score is below the slider value is blurry. Moving the slider toward <em>More sensitive</em> marks more images as blurry. The range is 0 to 5000 and the default is 150. Use <strong>Calibrate</strong> to find the best value for your camera.</li>
+<li><strong>Blur detection (frequency-based)</strong> has no setting. It compares each image's fine detail with the median of all the images in the folder, and marks images far below the median as blurry. A calibration made with the same focus region keeps this comparison within limits set from your labeled images. Folders with fewer than 30 images use the edge-based detector only.</li>
+</ul>
+<p>When both detectors are on, an image is blurry only when both say so. Low-contrast scenes such as snow or fog lower the edge-based score even when the image is sharp; requiring both keeps those images. When only one detector runs, its result is used.</p>
+<hr>
+<h3>Brightness</h3>
+<p>Two sliders share one 0 to 255 brightness scale, which is the image's average brightness.</p>
+<ul>
+<li><strong>Too bright</strong> (orange, top): images brighter than this value are poor quality. The colored part of the bar, from the pointer to the right end, is the poor-quality range. Dragging left is more sensitive. The default is 215.</li>
+<li><strong>Too dark</strong> (blue, bottom): images darker than this value are poor quality. The colored part of the bar, from the left end to the pointer, is the poor-quality range. Dragging right is more sensitive. The default is 40.</li>
+</ul>
+<p>Images between the two values are kept. You can drag a pointer, click anywhere on a bar, or type a value in the box beside it. <strong>Too dark</strong> always stays below <strong>Too bright</strong>.</p>
+<hr>
+<h3>Exposure</h3>
+<ul>
+<li><strong>Check exposure</strong> marks an image as poor quality when a large part of it is overexposed (near pure white). <strong>Overexposed area limit</strong> sets how large: at the default of 40%, an image is poor quality when more than 40% of it is near pure white.</li>
+</ul>
+<p>This is different from <strong>Too bright</strong>, which looks at average brightness. Snow is bright on average but keeps its texture, so it stays under the overexposed area limit. With <strong>Check exposure</strong> on, <strong>Too bright</strong> can be set high to keep snow scenes while overexposed images are still caught.</p>
+<hr>
+<h3>Color balance</h3>
+<ul>
+<li><strong>Check color balance</strong> marks an image as poor quality when one color dominates it, such as sunrise or sunset lighting or a camera white balance problem. <strong>Dominant color limit</strong> sets how much: at the default of 50%, an image is poor quality when one color makes up more than 50% of its total color.</li>
 </ul>
 <hr>
-<p><strong>Image Transformation</strong> gives several options for parameters that Image Triage will follow.</p>
-<img src="graphics/GRIME-AI_Image_Transformation_Screenshot.png" width="35%">
-<p>Using <strong>Select Reference Image</strong>, an image from the selected folder must be used for calibration for all other images within that folder.</p>
-<ul><li><strong>Rotation Threshold</strong> sets the limits on how much rotation flags an image as 'bad'.</li></ul>
-<p><strong>Blur</strong> takes out blurry, obstructed images.</p>
+<h3>Calibrate and focus region</h3>
 <ul>
-<li><strong>Threshold</strong> refers to the acceptable amount of blur in an image. When trying to filter out images with moderate blur, water spots, or flare, the default parameters may not suffice. It may be valuable to opt for a value of 30-40 or higher.</li>
-<li><strong>Shift Size</strong> refers to the area of the blur. A higher value may help with filtering out images with only certain areas affected by blur, without having to boost Threshold.</li>
+<li><strong>Calibrate...</strong> opens the calibration tool, which sets the blur and brightness values from your own labeled images.</li>
+<li><strong>Use focus region</strong> restricts blur scoring to the focus region defined in Calibrate. It is enabled only after a focus region has been saved.</li>
 </ul>
-<p><strong>Brightness</strong> takes out over or under exposed images.</p>
+<hr>
+<a id="3.4.1"></a><h3>Triage report</h3>
+<p>With <strong>Generate report</strong> checked, each run saves three files in the image folder, named <em>ImageTriage_&lt;date&gt;_&lt;time&gt;</em>:</p>
 <ul>
-<li><strong>min</strong> is the minimum acceptable brightness.</li>
-<li><strong>MAX</strong> is the maximum acceptable brightness.</li>
+<li>a <strong>CSV</strong> file with one row per image,</li>
+<li>an <strong>Excel workbook</strong> with the same rows on a <em>Triage Results</em> worksheet (file names are clickable links) and the run's settings on a <em>Triage Settings</em> worksheet,</li>
+<li>a <strong>JSON</strong> file with the run's settings.</li>
 </ul>
-
+<p>The report columns are:</p>
+<table>
+<tr><th>Column</th><th>What it holds</th></tr>
+<tr><td>Blur Score (frequency-based)</td><td>Frequency-based blur score. Blank when that detector did not run.</td></tr>
+<tr><td>Blur Attrib.</td><td><em>Blurry</em> or <em>Nominal</em></td></tr>
+<tr><td>Blur Score (edge-based)</td><td>Edge-based blur score</td></tr>
+<tr><td>Brightness</td><td>Average brightness, 0 to 255</td></tr>
+<tr><td>Brightness Attrib.</td><td><em>Too Dark</em>, <em>Too Bright</em> or <em>Nominal</em></td></tr>
+<tr><td>Overexposed Area (%)</td><td>Percentage of the image that is near pure white. Blank when Check exposure is off.</td></tr>
+<tr><td>Overexposed Attrib.</td><td><em>Overexposed</em> or <em>Nominal</em></td></tr>
+<tr><td>Dominant Color (%)</td><td>Share of total color taken by the strongest color</td></tr>
+<tr><td>Color Balance Attrib.</td><td><em>Color Imbalance</em> or <em>Nominal</em></td></tr>
+<tr><td>Quality</td><td><em>Review</em> for a poor-quality image, otherwise <em>Nominal</em></td></tr>
+<tr><td>Rotation, H. Shift, V. Shift</td><td>Rotation and shift from the reference image, when Correct alignment is on</td></tr>
+<tr><td>Filename</td><td>The image file</td></tr>
+<tr><td>Moved</td><td><em>Y</em> if the image was moved to MovedImages, otherwise <em>N</em></td></tr>
+</table>
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
