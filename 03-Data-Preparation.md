@@ -6,7 +6,6 @@
 <li><a href="#3.3">Composite Slice</a></li>
 <li><a href="#3.4">Image Triage</a></li>
 </ul>
-<img width="490" height="701" alt="GRIME-AI_Image_Triage_Options_Dialog" src="https://github.com/user-attachments/assets/0373ee3f-4191-415b-81ef-ddaaa888093c" />
 
 <p>Most tools referenced on this page can be found in the <strong>Data Exploration</strong> window <img style='vertical-align:middle;' src='graphics/GRIME-AI_Folder_Operations_Nav_Thumb.png' width="2.5%"> , which can be accessed through the navigation bar. The Data Exploration window can be seen below.</p><br>
 <img src="graphics/GRIME-AI-Data-Exploration-Tab.png" width="80%">
