@@ -1,3 +1,5 @@
+# Appendix B - GRIME AI Plugins
+
 A plugin is a single Python file that GRIME AI discovers at run time and shows either
 as a tab in the ML Image Processing dialog or as an entry in **Tools > Plugins**.
 Nothing is compiled in, nothing is registered, and GRIME AI does not have to be
@@ -16,8 +18,28 @@ Documents\GRIME-AI\plugins\           (Windows)
 
 **Tools > Plugins > Open Plugins Folder** opens it and creates it if it is missing.
 
-Only files ending in `.py` are considered, and files whose names begin with `_` are
-skipped, so helper modules can live beside a plugin without being loaded as one.
+A plugin is either a single `.py` file in that folder, or a folder of its own
+holding the `.py` with its `.ui` files, data and anything else it needs. A folder
+is the better choice for anything beyond one file: installing is copying one
+folder, uninstalling is deleting it, and two plugins cannot collide over a file
+name.
+
+```
+Documents\GRIME-AI\plugins\
+    quick_tool.py                      a single-file plugin
+    image_timestamp_sidecar\           a plugin in its own folder
+        image_timestamp_sidecar.py
+        requirements.txt
+```
+
+In a folder, the plugin's entry point is the `.py` named like the folder, else
+`plugin.py`, else the only `.py` present. A folder with several `.py` files and
+no such name is skipped, so name the entry point one of those two ways. The
+plugin's folder is on `sys.path` while it is imported, so it can import its own
+modules by name.
+
+Files whose names begin with `_` or `.` are skipped, so helper modules can live
+beside a plugin without being loaded as one.
 The Tools menu is rebuilt each time it is opened, so a plugin can be added, edited
 or removed without restarting GRIME AI. Tab plugins are loaded when the ML Image
 Processing dialog opens.
@@ -294,7 +316,14 @@ feature extraction and sensor correlation settings do.
 
 ---
 
-## 11. Distribution
+## 11. Worked example
+
+`image_timestamp_sidecar.py` is a full example of a `tools` plugin: a worker
+thread with cancel, its own settings file, an optional OCR dependency with
+consent before downloading, results in a table, and a `__main__` block so it
+also runs standalone. Read it alongside this chapter.
+
+## 12. Distribution
 
 How plugins are distributed has not been decided. For now a plugin is installed
 by copying its `.py` file, and any `.ui` file beside it, into the plugins
