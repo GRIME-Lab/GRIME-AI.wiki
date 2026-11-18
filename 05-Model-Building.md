@@ -55,7 +55,7 @@ A user may optionally designate one or more seasons as holdout datasets to evalu
 
 <h3>5. Configure Training Parameters</h3>
 <p>
-The <b>Training Parameters</b> section has two tabs that set the same values. <b>Advanced</b> shows every setting on one page. <b>Guided</b> walks through the settings in four steps and explains each one. Changes made on the Guided tab apply immediately and appear on the Advanced tab. For most users, the default values are a suitable starting point.
+The <b>Training Parameters</b> section has two tabs that set the same values. <b>Advanced</b> shows every setting on one page. <b>Guided</b> walks through the settings in four steps and explains each one. Changes made on the Guided tab apply immediately and appear on the Advanced tab. The Guided tab opens first when no model name has been entered yet. Model-specific settings (Backbone Size, Loss Function, Blob Filter and LoRA) are set on the Advanced tab only. For most users, the default values are a suitable starting point.
 </p>
 <p>Training requires a GPU. AdamW is the optimizer for all training runs.</p>
 
@@ -67,8 +67,16 @@ The <b>Training Parameters</b> section has two tabs that set the same values. <b
 <li><b>Weight Decay</b>: mild regularization that discourages the model from memorizing the training images. 0.01 is a common default.</li>
 <li><b>Number of Epochs</b>: how many full passes are made through the training images.</li>
 <li><b>Batch Size</b>: how many images are processed at once. Larger is faster but uses more GPU memory; halve it if you run out of GPU memory.</li>
-<li><b>Early Stopping</b> and <b>Patience</b>: stop training when validation stops improving, after waiting this many epochs without improvement.</li>
-<li><b>Backbone Size</b> and <b>Loss Function</b>: model-specific settings.</li>
+<li><b>Early Stopping</b> and <b>Patience</b>: stop training when validation loss stops improving, after waiting this many epochs without improvement. An epoch counts as an improvement only when validation loss drops below its value at the last improvement by more than a set multiple of the noise, so random ups and downs do not keep training going. The noise is the scatter of validation loss around its trend, a decaying curve or a straight line, whichever fits better. The multiple is the <code>improvement_threshold_sigmas</code> setting in the site configuration. Until there are enough epochs to estimate the noise (5), any decrease counts.</li>
+<li><b>Backbone Size</b> (SegFormer only): the size of the SegFormer base model, from <b>b0</b> (smallest and fastest) to <b>b5</b> (largest). Larger sizes use more GPU memory and take longer to train. The base model is downloaded the first time a size is used. The size is saved in the trained model, and segmentation uses the same size automatically.</li>
+<li><b>Loss Function</b> (SegFormer only): how training measures the difference between the predicted mask and the annotation.
+<ul>
+<li><b>ce_dice</b> (default): cross-entropy plus Dice</li>
+<li><b>ce_focal</b>: cross-entropy plus focal loss</li>
+<li><b>ce_tversky</b>: cross-entropy plus Tversky loss</li>
+<li><b>focal</b>, <b>tversky</b> or <b>dice</b>: that loss alone</li>
+</ul>
+SAM2 training always uses its own fixed loss (BCE plus Dice plus a score term), whatever this setting shows.</li>
 <li><b>Validation Overlays</b>, <b>Overlay Interval (epochs)</b> and <b>Overlay Samples</b>: when overlay images (the model's predicted mask drawn on a validation image) are written, and how many. Overlay Interval is used only when Validation Overlays is set to every N epochs.</li>
 <li><b>LR Scheduler</b>, <b>LR Reduction Factor</b>, <b>LR Scheduler Patience</b> and <b>Minimum LR</b>: the scheduler lowers the learning rate when validation loss stops improving. The reduction factor sets how much (0.50 cuts it in half), the patience sets how many epochs it waits first, and the minimum is the lowest rate it will set. Keep the scheduler's patience below the early-stopping patience, or training stops before the rate is ever lowered.</li>
 <li><b>Best Checkpoints to Keep</b>: how many of the best-scoring model snapshots are kept. Older or worse snapshots are deleted to save disk space.</li>
@@ -83,7 +91,7 @@ The <b>Training Parameters</b> section has two tabs that set the same values. <b
 <td align="center"><b>4. Outputs &amp; checkpoints</b><br><img src="graphics/GRIME-AI-ML-Image-Processing-Guided-4-Outputs.png" width="100%"></td></tr>
 </table>
 <ul>
-<li><b>1. Basics</b>: the GPU GRIME AI will use, the model name, the number of epochs and the batch size.</li>
+<li><b>1. Basics</b>: the GPU GRIME AI will use, the model name, the number of epochs and the batch size. If no GPU is found, this step says so; training requires a GPU.</li>
 <li><b>2. Optimization</b>: the learning rate(s) and weight decay.</li>
 <li><b>3. LR schedule &amp; early stopping</b>: the learning rate scheduler and early stopping.</li>
 <li><b>4. Outputs &amp; checkpoints</b>: validation overlays and the number of checkpoints to keep.</li>
@@ -119,9 +127,29 @@ A <b>Training in Progress</b> window will appear, displaying the current trainin
 <img src="graphics/GRIME-AI-ML-Image-Processing-Training-In-Progress-Screenshot.png" width="30%">
 
 <p>
-When training finishes, the trained model, its training report and its model card are saved in the <b>Models</b> folder of the active recipe. Each architecture has its own subfolder, and each training run gets its own folder named with the date and time of the run and the model name. For example, a SAM2 model named COMO is saved in <em>Models/sam2/&lt;date&gt;_&lt;time&gt;_COMO</em>.
+When training finishes, the trained model, its training report and its model card are saved in the <b>models</b> folder of the active recipe. Each architecture has its own subfolder, and each training run gets its own folder named with the date and time of the run and the model name. For example, a SAM2 model named COMO is saved in <em>models/sam2/&lt;date&gt;_&lt;time&gt;_COMO</em>.
 </p>
 <img src="graphics/GRIME-AI-ML-New-Model-location-Screenshot.png" width="75%">
+
+<h3>9. Review the Training Results</h3>
+<p>Epochs are numbered starting at 1 in all training output. Each training run's folder holds:</p>
+<ul>
+<li><b>Checkpoints</b> (<em>.torch</em> files): the best-scoring models, ranked by lowest validation loss, up to the number set in <b>Best Checkpoints to Keep</b>. A checkpoint is saved every time validation loss reaches a new low, whether or not early stopping counts it as an improvement. Use the best checkpoint for segmentation.</li>
+<li><b>Run configuration</b> (<em>_configuration.txt</em>): the settings used for the run.</li>
+<li><b>Training report</b> (a PDF named <em>&lt;date&gt;_&lt;time&gt;_&lt;model name&gt;_Training_Report</em>, followed by the learning rate): an overall status (Good, Warning or Critical) and:
+<ul>
+<li>the saved best checkpoint and a summary of the final epoch</li>
+<li>the dataset, model parameters and annotation categories</li>
+<li><b>Findings</b>, such as overfitting, underfitting, a plateau or unstable validation results</li>
+<li>whether validation loss has levelled off, or how many more epochs are needed for the next meaningful decrease. This uses the same test as early stopping.</li>
+<li><b>Suggestions</b> and <b>Recommended Settings for Next Run</b></li>
+<li>the training graphs</li>
+</ul></li>
+<li><b><em>graphs</em> folder</b>: loss and accuracy curves, a confusion matrix, precision-recall, ROC and F1 curves, IoU and Dice curves, and the per-epoch metrics as CSV files.</li>
+<li><b><em>validation_overlays</em> folder</b>: the model's predictions drawn on validation images, written as set in <b>Validation Overlays</b>. Files marked <em>best_ep###</em> come from the saved model.<br><img src="graphics/GRIME-AI-ML-Validation-Overlays-Folder-Screenshot.png" width="70%"></li>
+<li><b><em>diagnostics</em> folder</b>: the split manifest, which lists every training and validation image with its SHA-256 hash, and a centroid diagnostic.</li>
+<li><b>Model card</b> (SAM2 models), as a Markdown file and a PDF. It records the base model, target category, training data (image counts, split, dates, months and times of day covered), training settings, validation results, limitations and the files in the model folder. The Markdown file follows the Hugging Face model card format; rename it to <em>README.md</em> to publish the model on Hugging Face. Fields the training run cannot know (who developed the model, the license of the source imagery, out-of-scope uses and the citation) are marked for the model author to complete.</li>
+</ul>
 
 To begin using these new models see <a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/06-Model-Deployment"> GRIME AI Model Deployment </a> 
 
