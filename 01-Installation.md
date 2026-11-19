@@ -32,6 +32,8 @@ instructions for accessing GRIME AI on high performance computing resources.</a>
 <p>Taking full advantage of AI capabilities of GRIME AI requires a GPU 
 with at least 8GB of VRAM, <b>preferrably 16 GB VRAM</b> (dedicated GPU RAM on Windows).
 Mac systems have shared RAM and likely require 24-32 GB of total RAM. 
+On Macs with Apple Silicon (M1 or later), GRIME AI uses the built-in GPU through 
+Apple's Metal Performance Shaders (MPS). Intel Macs run GRIME AI on the CPU only. 
 Note that we have not tested GRIME AI extensively on Mac at this time.
 
 <a href="https://github.com/GRIME-Lab/GRIME-AI/wiki/09-FAQ#8.0">
@@ -161,8 +163,13 @@ Note that "GRIME-AI-NIGHTLY" is a virtual environment name. This name can be cha
 should be different than the virtual environment used for the stable build of GRIME AI.
 
 ```
-conda create -p GRIME-AI-NIGHTLY -c grimelab grimelab/label/dev::grime-ai 'pytorch=*=cuda*' python=3.12
+conda create -p GRIME-AI-NIGHTLY -c grimelab grimelab/label/dev::grime-ai python=3.12
 ```
+
+This command is the same for Windows, Linux and Mac. Conda installs the GPU 
+version of PyTorch that matches your computer. If conda installs the CPU-only 
+version on a Windows or Linux computer with an NVIDIA GPU, see 
+<a href="#2.7">Troubleshooting</a>.
 
 Be sure to follow the instructions to download the SAM2 checkpoint files.
 
@@ -221,6 +228,25 @@ Notice the “cuda” in the string. That indicates GPU support. If it’s missi
 ```
 CONDA_OVERRIDE_CUDA=12.9 conda create -n Insert_Desired_Environment_Name_Here grime-ai 'pytorch=*=cuda*'
 ```
+
+<b>Mac users:</b> the CUDA steps above do not apply. On a Mac, the PyTorch version 
+string says "cpu", for example:
+
+```
+pytorch conda-forge/osx-arm64::pytorch-2.8.0-cpu_generic_py312_h05d1414_2
+```
+
+This is the correct version. On Apple Silicon it includes GPU support through MPS. 
+Do not use <code>CONDA_OVERRIDE_CUDA</code> or <code>'pytorch=*=cuda*'</code> on a Mac. 
+To confirm that the Apple Silicon GPU is available, run the following with the 
+GRIME AI environment activated:
+
+```
+python -c "import torch; print(torch.backends.mps.is_available())"
+```
+
+If this prints <code>True</code>, GRIME AI will use the GPU. If it prints <code>False</code>, 
+GRIME AI still runs, but uses the CPU, which is much slower for AI tasks.
 
 
 <br><p><a href="#start-of-content">Back to Top</a></p>
