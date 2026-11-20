@@ -163,7 +163,7 @@ Note that "GRIME-AI-NIGHTLY" is a virtual environment name. This name can be cha
 should be different than the virtual environment used for the stable build of GRIME AI.
 
 ```
-conda create -p GRIME-AI-NIGHTLY -c grimelab grimelab/label/dev::grime-ai python=3.12
+conda create -p GRIME-AI-NIGHTLY --override-channels -c grimelab/label/dev -c grimelab -c conda-forge grime-ai python=3.12
 ```
 
 This command is the same for Windows, Linux and Mac. Conda installs the GPU 
@@ -202,7 +202,7 @@ If you want to update to the latest nightly version, use the following:
 
 ```
 conda activate GRIME-AI-NIGHTLY
-conda update -c grimelab/label/dev grime-ai
+conda update --override-channels -c grimelab/label/dev -c grimelab -c conda-forge grime-ai
 ```
 
 </p>
